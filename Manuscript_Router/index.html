@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Proposed Framework · Hybrid routing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#162e46;font:15px/1.5 "Segoe UI",sans-serif}main,.wrap{max-width:1150px;width:93%;margin:auto}header{background:#102b42;color:white;padding:17px 0}header .wrap,.row,.actions,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.logo{font-size:20px;font-weight:650;display:flex;align-items:center;gap:12px}.logo svg{width:38px}.eyebrow{font:600 11px/1.4 Consolas,monospace;letter-spacing:1.3px;text-transform:uppercase;color:#147565}header small{color:#c4d7e7}main{padding:25px 0 40px}h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,3vw,30px);letter-spacing:-.7px;margin:2px 0 12px}h2{font-size:20px}small,.note{color:#526a7e;font-size:13px}section,details{background:white;border-radius:15px;border:1px solid #dae3ed;padding:21px 24px;margin:0 0 16px;box-shadow:0 3px 6px #23334a04}textarea,select,button,input{font:inherit}button,select,summary,input{cursor:pointer}button,select{border:1px solid #cad6e0;background:white;padding:8px 13px;border-radius:8px;font-weight:600;color:#22405c}button:hover{background:#ecf4f6}textarea{width:100%;display:block;padding:14px 15px;border:1px solid #a7bccb;resize:vertical;min-height:68px;border-radius:10px;color:#112f49;background:#f9fbfd;font-size:17px}textarea:focus,select:focus,button:focus-visible{outline:3px solid #82cacf;outline-offset:1px}nav{justify-content:start;gap:8px;margin:10px 0 19px}nav button{font-size:12px;padding:5px 11px;border-radius:20px;color:#345369}nav button.chosen{border-color:#6db3ac;color:#076653;background:#eaf8f3}.actions{justify-content:flex-start;font-size:14px;gap:18px}.actions label{display:flex;align-items:center;gap:6px;font-weight:500}input{accent-color:#007a69;width:17px;height:17px;margin:0}#go{margin-left:auto;background:#006d60;color:white;border-color:#006d60;padding:11px 23px}#go:disabled{opacity:.6}#hint{margin-top:10px}.resulthead{border-bottom:1px solid #e2eaf1;padding-bottom:15px}.pill{padding:6px 11px;background:#def4ea;color:#065643;font-size:13px;border-radius:7px;font-weight:600}.path{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:25px 0 20px}.node{font:600 15px Consolas,monospace;border-radius:50%;display:grid;place-items:center;width:55px;height:55px;background:#eaf1fa;border:1px solid #bcd0e2;color:#174a79}.air{background:#f4edff;border-color:#d4bef7;border-radius:13px;color:#683ea8}.seg{display:flex;align-items:center;gap:8px}.edge{min-width:58px;color:#235fb0;text-align:center;font-size:12px;font-weight:600}.edge i{display:block;border-top:2px solid;position:relative;margin:5px 0}.edge i:after{content:'';position:absolute;right:0;top:-5px;border-top:2px solid;border-right:2px solid;width:6px;height:6px;transform:rotate(45deg)}.edge.v{color:#007766}.v i{border-top-style:dashed}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:15px 0}.stat{border-radius:9px;background:#f2f6fa;padding:15px 16px}.stat b{font-size:24px;letter-spacing:-.6px;font-weight:600;font-variant-numeric:tabular-nums;display:block}.stat b small{font-weight:500}.foot{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-bottom:12px}.foot b{margin-left:6px}.warning{background:#fff3dc;color:#79441b;padding:12px 15px;border-radius:8px;margin:12px 0;font-size:14px}.error{color:#9d3024;font-weight:500}.scroll{overflow-x:auto;margin-top:13px}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:10px;border-bottom:1px solid #e1e9f2}th{font-size:12px;color:#506575;background:#f2f6fa}th:first-child,td:first-child{text-align:left}details{padding:16px 22px}summary{font-weight:600}details p{margin-top:10px}.muted{color:#667b91}.slim{font-size:13px;padding:6px 10px}.progress{border-radius:8px;background:#e6f5f5;padding:15px}#out{overflow-wrap:anywhere}.strong{color:#056956;font-weight:600}.note{margin-top:7px}.legend{font-size:13px;text-align:center;color:#526a7e}
+@media(max-width:820px){.stats{grid-template-columns:1fr 1fr}.actions{gap:13px}.actions #go{width:100%}section,details{padding:16px}header small{font-size:12px}.stat{padding:10px}.stat b{font-size:20px}.edge{min-width:42px}.node{width:43px;height:43px;font-size:13px}header .wrap{gap:3px}.foot{gap:7px 14px}}
+#confirm{background:#006d60;color:white;border-color:#006d60;padding:11px 23px}#confirm:disabled{opacity:.6}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.tag{background:#edf4fa;border-radius:7px;padding:7px 10px;font-size:14px;color:#183f62}.preview{border-left:4px solid #008573}.preview .row{gap:10px}.preview h2{margin:4px 0}.preview .note{margin-bottom:9px}
+@media(max-width:600px){#confirm{width:100%}.actions label{flex-wrap:wrap}nav small{width:100%}.path{justify-content:flex-start}.stats{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+</style></head><body>
+<header><div class="wrap"><div class="logo"><svg viewBox="0 0 40 35" aria-hidden="true"><path d="M5 28L19 6L35 28Z" stroke="#7ce3cc" stroke-width="2" fill="none"/><g fill="#7ce3cc"><circle cx="19" cy="6" r="5"/><circle cx="5" cy="28" r="5"/><circle cx="35" cy="28" r="5"/></g></svg>Proposed Framework</div><small>Hybrid RF / VLC &nbsp; · &nbsp; 100 vehicles &nbsp; · &nbsp; 3 UAVs &nbsp; · &nbsp; Simulated network</small></div></header>
+<main><section><div class="eyebrow">Natural language routing · Local simulation</div><h1>What would you like to send?</h1>
+<form id="ask"><textarea id="text" aria-label="Routing request" placeholder="Send a podcast from V3 to V47 in light traffic." rows="2" maxlength="500" required>Stream video from V64 to V85 via U2 in high congestion.</textarea>
+<nav aria-label="Example routes"><small>Examples</small><button type="button" class="chosen">Paper · Table 9</button><button type="button">Safety warning</button><button type="button">Emergency</button><button type="button">Telemetry</button><button type="button">Podcast</button></nav>
+<div class="actions"><label>Default congestion <select id="level"><option>Low</option><option>Medium</option><option selected>High</option></select></label><label><input type="checkbox" id="floor">Require PDR ≥ 90%</label><label><input type="checkbox" id="online" checked>Use MiniLM</label><button id="go">Review request &nbsp; →</button></div>
+<p class="note" id="hint"></p></form></section>
+<div id="review" aria-live="polite"></div><div id="out" aria-live="polite"></div>
+<details><summary>Model validation &amp; accuracy</summary>
+<p>Joint accuracy counts test links for which both traffic class and reliability were predicted correctly. The shared holdout contains 704 rows from 359 directed pairs excluded from both training stages per scenario.</p>
+<div class="scroll"><table><thead><tr><th>Congestion</th><th>Intent</th><th>Reliability</th><th>Joint accuracy</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note">Rebuilt from the manuscript training code and stored datasets. These percentages do not measure language understanding, route success or packet delivery. A declared class selects the corresponding Stage 2 gate, as in the paper’s routing evaluation.</p></details>
+<details><summary>How to ask and read a route</summary><p>Use V1–V100 and U1–U3. Mention a traffic class or describe the application. Add “via U2”, “RF only”, “ground only”, “lowest latency”, “under 8 ms”, “at least 5 Mbps”, “PDR ≥ 90%” or “at most 4 hops”. Congestion in the sentence overrides the menu. Check the parsed settings before relying on the output.</p><p>MiniLM compares your description to four sets of service examples on this computer. Check the proposed class before routing. “Hybrid” allows either link type. “Use both RF and VLC” requires both. Local rules check explicit terms and read endpoints and limits. The manuscript MLP gates, optical blockage thresholds and AHP route costs determine the path locally. Stricter limits trigger a bounded search if needed. Unsupported wording may be missed.</p><p>Delay adds hop latencies. Throughput is the slowest queue-adjusted hop. BER compounds bit error rates. PDR multiplies per-hop non-outage probabilities. It estimates packet delivery from a static model. Jitter here means the standard deviation of hop delays. Computation time excludes interpretation and is separate from network delay.</p></details>
+</main>
+<script>
+const $=id=>document.getElementById(id),examples=[$('text').value,'Send a collision warning from V3 to V47 with PDR ≥ 90%.','Send an ambulance alert from V22 to V99 in high congestion, PDR ≥ 90%.','Report battery readings from V11 to U3 in light traffic.','Play a podcast from V3 to V47 with delay under 0.01 seconds.']
+const pct=x=>(100*x).toFixed(2)+'%',num=x=>x.toFixed(2),exp=x=>x?x.toExponential(2):'0',esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let version=0
+function reset(){
+version++;$('review').innerHTML='';$('out').innerHTML='';$('go').disabled=false
+$('hint').textContent=($('online').checked?'Hugging Face MiniLM · Runs on this device.':'Using keyword rules only.')+' Enter V1–V100 or U1–U3. Completed searches save locally with interpreted settings.'
+document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('chosen',$('text').value===examples[i]))}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>{$('text').value=examples[i];$('floor').checked=false;reset();run()})
+$('ask').oninput=reset
+const stat=(a,b,c,d)=>'<div class="stat"><small>'+a+'</small><b>'+b+' <small>'+c+'</small></b><small>'+d+'</small></div>'
+function bounds(d){
+const r=d.request,l=d.limits
+const fmt=(k,label,v)=>label+' '+(r.strict.includes(k)?(['pdr','throughput'].includes(k)?'&gt;':'&lt;'):(['pdr','throughput'].includes(k)?'≥':'≤'))+' '+v
+return {delay:fmt('delay','Delay',l.delay+' ms'),throughput:fmt('throughput','Rate',l.throughput+' Mbps'),ber:fmt('ber','BER',l.ber),pdr:l.pdr===0&&!r.strict.includes('pdr')?'No PDR minimum':fmt('pdr','PDR',Number((100*l.pdr).toPrecision(12))+'%'),hops:fmt('hops','Hops',l.hops)}
+}
+function preview(d){
+const r=d.request,b=bounds(d),phrases=Object.entries(r.phrases).map(([k,v])=>'“'+esc(v)+'” → '+b[k])
+return '<section class="preview"><div class="eyebrow">Review the interpretation</div><h2>'+r.source+(r.via?' → '+r.via:'')+' → '+r.destination+' · '+r.intent+'</h2><p>'+r.scenario+' congestion · '+(r.both?'Both RF and VLC required':r.mode==='Hybrid'?'RF or VLC':r.mode+' only')+(r.ground?' · Ground only':'')+' · '+(r.fast?'Minimum delay':'Manuscript policy with constrained retry')+'</p><div class="tags">'+Object.values(b).map(t=>'<span class="tag">'+t+'</span>').join('')+'</div><p class="note">'+(phrases.length?phrases.join(' · ')+'<br>':'')+'Class limits remain in force. Edit the prompt if a requirement is missing.</p><div class="row"><small>'+esc(r.backend)+' · '+d.parse_ms+' ms to interpret</small><button id="confirm">Find route →</button></div></section>'
+}
+function render(d){
+let r=d.request,l=d.limits,m=d.metrics,b=bounds(d)
+let s='<section><div class="row resulthead"><div><h2>'+r.source+' → '+r.destination+(r.via?' via '+r.via:'')+' · '+r.intent+'</h2><small>'+r.scenario+' congestion · '+r.mode+(r.ground?' · Ground only':'')+' · '+r.backend+'</small></div>'+(m?'<span class="pill">✓ Meets applied limits</span>':'<span class="error">No confirmed route</span>')+'</div>'
+if(d.initial)s+='<div class="warning">Initial path '+d.initial.path.join(' → ')+' · '+pct(d.initial.metrics.pdr)+' PDR. Rechecked with constrained search. Failed limits: '+Object.keys(d.initial.checks).filter(k=>!d.initial.checks[k]).join(', ')+'.</div>'
+if(!m)return s+'<p class="warning">'+esc(d.message)+'</p><small>Run '+d.route_id+' · '+d.compute_ms+' ms to search</small></section>'
+let node=v=>'<span class="node '+(v[0]==='U'?'air':'')+'">'+v+'</span>'
+s+='<div class="path">'+node(r.source)+d.edges.map(e=>'<div class="seg"><span class="edge '+(e.link==='VLC'?'v':'')+'">'+e.link+'<i></i>'+num(e.delay)+' ms</span>'+node(e.v)+'</div>').join('')+'</div>'
+s+='<div class="legend">'+d.method+' · '+m.hops+' hops · '+b.hops+'</div><div class="stats">'+stat('End-to-end delay',num(m.delay_ms),'ms',b.delay)+stat('Bottleneck rate',num(m.throughput_mbps),'Mbps',b.throughput)+stat('End-to-end BER',exp(m.ber),'',b.ber)+stat('Estimated PDR',pct(m.pdr),'',b.pdr)+'</div>'
+s+='<div class="foot"><span>Jitter <b>'+m.jitter_ms.toFixed(3)+' ms</b></span><span>Mean AHP utility <b>'+m.utility.toFixed(4)+'</b></span><span>Local computation <b>'+d.compute_ms+' ms</b></span></div>'
+if(m.pdr<.9)s+='<div class="warning">Estimated delivery is below 90%. Model accuracy and packet delivery measure different outcomes. Enable the PDR requirement to test a stricter route.</div>'
+s+='<div class="row"><h3>Hop performance</h3><button class="slim" id="export">Save result ↓</button></div><div class="scroll"><table><thead><tr><th>Hop</th><th>Link</th><th>Delay (ms)</th><th>Rate (Mbps)</th><th>BER</th><th>Outage</th><th>Blockage</th><th>MLP score</th></tr></thead><tbody>'+d.edges.map(e=>'<tr><td>'+e.u+' → '+e.v+'</td><td>'+e.link+'</td><td>'+e.delay.toFixed(3)+'</td><td>'+num(e.throughput)+'</td><td>'+exp(e.ber)+'</td><td>'+pct(e.outage)+'</td><td>'+(e.link==='VLC'?pct(e.blockage):'—')+'</td><td>'+e.gate.toFixed(4)+'</td></tr>').join('')+'</tbody></table></div><p class="note">MLP score is the link classifier output. The acceptance threshold is 0.5. All metrics are estimates. Route ID '+d.route_id+'.</p></section>'
+return s}
+async function run(ticket,block=null,before=null){
+const n=++version
+$('go').disabled=true
+if($('confirm'))$('confirm').disabled=true
+$('out').innerHTML='<section class="progress">'+(ticket?'Checking links and service limits…':$('online').checked?'Interpreting your request locally. The first model load may take a moment…':'Checking your request…')+'</section>'
+try{
+const payload=ticket?(block?{ticket,block}:{ticket}):{text:$('text').value,level:$('level').value,model:$('online').checked,floor:$('floor').checked}
+const res=await fetch(ticket?'/route':'/preview',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+const d=await res.json()
+if(n!==version)return
+if(d.error){$('out').innerHTML='<section class="error">'+esc(d.error)+'</section>';return}
+if(!ticket){
+$('review').innerHTML=preview(d);$('out').innerHTML=''
+$('confirm').onclick=()=>run(d.ticket)
+$('confirm').focus({preventScroll:true})
+$('review').scrollIntoView({block:'nearest'})
+return
+}
+$('out').innerHTML=(d.log_error?'<p class="warning">This run could not be saved locally.</p>':'')+render(d)
+if(block){
+  const banner=document.createElement('p')
+  banner.className='warning'
+  banner.textContent='Simulated blockage of '+block[0]+' → '+block[1]+' (VLC). Recomputed from the source with the same limits. Find route restores the original snapshot.'
+  if(before&&d.metrics){
+    const change=(x,units)=> (x>0?'+':'')+num(x)+' '+units
+    banner.textContent+=' Compared with the original route, delay changed by '+change(d.metrics.delay_ms-before.metrics.delay_ms,'ms')+', rate by '+change(d.metrics.throughput_mbps-before.metrics.throughput_mbps,'Mbps')+' and estimated delivery by '+change((d.metrics.pdr-before.metrics.pdr)*100,'percentage points')+'.'
+  }
+  $('out').prepend(banner)
+}else{
+  const links=d.edges.filter(e=>e.link==='VLC')
+  if(links.length){
+    const box=document.createElement('section')
+    box.innerHTML='<h2>What if an optical link fails?</h2><p class="note">Block one directed VLC hop and recompute from the source on this snapshot. The RF link remains available.</p><div class="tags"></div>'
+    for(const e of links){
+      const btn=document.createElement('button')
+      btn.textContent='Block '+e.u+' → '+e.v
+      btn.onclick=()=>run(ticket,[e.u,e.v,'VLC'],d)
+      box.lastChild.append(btn)
+    }
+    $('out').append(box)
+  }
+}
+$('out').scrollIntoView({block:'start'})
+if($('export'))$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));a.download=d.path.join('-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+}catch(e){if(n===version)$('out').innerHTML='<section class="error">The router did not respond. Check the local server and try again.</section>'}finally{if(n===version){$('go').disabled=false;if($('confirm'))$('confirm').disabled=false}}}
+$('ask').onsubmit=e=>{e.preventDefault();run()}
+fetch('/validation').then(x=>x.json()).then(v=>$('scores').innerHTML=['Low','Medium','High'].map(i=>'<tr><td>'+i+'</td><td>'+pct(v[i].common_intent)+'</td><td>'+pct(v[i].common_gate)+'</td><td class="strong">'+pct(v[i].common_joint)+'</td></tr>').join(''))
+reset()
+</script></body></html>

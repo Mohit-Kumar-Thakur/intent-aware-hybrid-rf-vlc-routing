@@ -1,0 +1,501 @@
+id,mini,similarity,rules,app,app_error,rules_error,backend,app_status,app_safe,rules_status,rules_safe,oracle,app_exact,app_e2e,rules_exact,rules_e2e,Original,Delay
+X0,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X1,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X2,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X3,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X4,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X5,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X6,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X7,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X8,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X9,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X10,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X11,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X12,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X13,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X14,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X15,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X16,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X17,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X18,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X19,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X20,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X21,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X22,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X23,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X24,Emergency,0.5805,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,0,clarify,1,,,,,,,
+X25,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X26,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X27,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X28,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X29,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X30,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X31,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X32,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X33,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X34,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X35,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X36,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X37,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X38,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X39,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X40,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X41,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X42,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X43,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X44,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X45,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X46,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X47,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X48,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X49,Unknown,0.3393,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,1,clarify,1,,,,,,,
+X50,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X51,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X52,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X53,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X54,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X55,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X56,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X57,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X58,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X59,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X60,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X61,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X62,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X63,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X64,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X65,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X66,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X67,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X68,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X69,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X70,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X71,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X72,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X73,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X74,Infotainment,0.5594,Infotainment,Infotainment,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X75,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X76,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X77,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X78,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X79,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X80,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X81,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X82,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X83,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X84,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X85,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X86,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X87,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X88,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X89,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X90,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X91,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X92,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X93,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X94,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X95,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X96,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X97,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X98,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+X99,Telemetry,0.6967,Telemetry,Telemetry,,,MiniLM · checked locally,infeasible,1,infeasible,1,,,,,,,
+1-00-1,Emergency,0.4515,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-07-0,Emergency,0.5299,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-06-1,Emergency,0.382,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-13-0,Emergency,0.7983,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-04-3,Emergency,0.5976,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,0
+1-11-2,Emergency,0.4496,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-18-1,Unknown,0.398,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-19-3,Unknown,0.3573,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+1-07-3,Unknown,0.4146,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,0
+1-14-2,Emergency,0.4056,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-21-1,Emergency,0.5114,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-01-3,Emergency,0.4691,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-08-2,Emergency,0.534,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-15-1,Emergency,0.4507,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-22-0,Unknown,0.3402,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-02-2,Emergency,0.4581,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-09-1,Unknown,0.392,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+1-16-0,Emergency,0.5467,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-05-2,Emergency,0.5536,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-12-1,Unknown,0.3119,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+1-19-0,Emergency,0.3491,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-03-1,Emergency,0.4648,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-10-0,Emergency,0.5872,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-22-3,Unknown,0.3837,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+1-10-3,Emergency,0.4752,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-17-2,Emergency,0.3712,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+1-24-1,Emergency,0.4765,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-16-3,Emergency,0.4643,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-23-2,Emergency,0.46,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-04-0,Emergency,0.5791,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-13-3,Emergency,0.7556,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-20-2,Unknown,0.4154,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+1-01-0,Emergency,0.4425,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-09-3,Infotainment,0.5185,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-16-2,Infotainment,0.4098,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-23-1,Unknown,0.3192,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-05-1,Infotainment,0.4211,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-12-0,Infotainment,0.468,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-00-0,Emergency,0.4632,Infotainment,Infotainment,,,Explicit class · MiniLM suggested Emergency,ok,,ok,,1,1,1,1,1,1,1
+2-15-3,Infotainment,0.5663,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+2-22-2,Infotainment,0.4464,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-24-3,Infotainment,0.5676,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,search_limit,,clarify,,0,1,0,0,0,0,0
+2-18-3,Unknown,0.2807,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+2-21-3,Infotainment,0.4345,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+2-06-3,Infotainment,0.3539,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-13-2,Infotainment,0.3431,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-20-1,Infotainment,0.4264,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-12-3,Infotainment,0.4266,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-19-2,Unknown,0.3312,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+2-04-2,Infotainment,0.4575,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-11-1,Unknown,0.3377,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-18-0,Unknown,0.2673,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-01-2,Unknown,0.3626,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-08-1,Unknown,0.2625,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-15-0,Infotainment,0.5747,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-03-0,Unknown,0.474,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-03-3,Unknown,0.4397,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-10-2,Infotainment,0.3961,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-17-1,Unknown,0.3138,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-24-0,Infotainment,0.6642,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-02-1,Unknown,0.2979,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-09-0,Infotainment,0.541,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-06-0,Infotainment,0.4784,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-00-3,Telemetry,0.4518,Infotainment,Infotainment,,,Explicit class · MiniLM suggested Telemetry,ok,,ok,,1,1,1,1,1,0,1
+2-07-2,Infotainment,0.4249,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-14-1,Infotainment,0.3727,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-21-0,Infotainment,0.4343,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-14-3,Safety,0.5238,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-21-2,Unknown,0.3505,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-04-1,Safety,0.396,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-11-0,Safety,0.6592,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-20-3,Safety,0.5786,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,0
+0-03-2,Safety,0.458,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-10-1,Safety,0.4352,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-17-0,Safety,0.5111,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-05-3,Safety,0.6077,Safety,Safety,,,MiniLM · checked locally,infeasible,,infeasible,,0,1,0,1,0,0,0
+0-12-2,Safety,0.4778,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-19-1,Unknown,0.3371,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-06-2,Safety,0.4187,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-13-1,Safety,0.4338,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-20-0,Safety,0.6518,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-23-3,Safety,0.4047,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-02-3,Safety,0.5464,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-09-2,Safety,0.412,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-16-1,Unknown,0.2877,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-23-0,Safety,0.524,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-01-1,Safety,0.5467,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-08-0,Safety,0.4215,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-00-2,Unknown,0.3547,Safety,Safety,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+0-07-1,Safety,0.5414,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-14-0,Safety,0.552,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-17-3,Safety,0.357,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-24-2,Safety,0.5075,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-05-0,Safety,0.7532,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-11-3,Safety,0.5541,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-18-2,Safety,0.5416,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-02-0,Safety,0.5229,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-08-3,Safety,0.4232,Safety,Safety,,,MiniLM · checked locally,search_limit,,search_limit,,0,1,0,1,0,0,1
+0-15-2,Unknown,0.5097,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-22-1,Unknown,0.3417,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+3-05-3,Telemetry,0.3962,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-12-2,Unknown,0.3146,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-19-1,Unknown,0.3019,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-02-0,Telemetry,0.3988,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-11-3,Telemetry,0.4211,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,0
+3-18-2,Unknown,0.3183,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-23-3,Telemetry,0.3891,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,0
+3-01-1,Telemetry,0.5358,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-08-0,Telemetry,0.4876,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-03-2,Telemetry,0.451,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-10-1,Unknown,0.3352,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-17-0,Unknown,0.3101,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-04-1,Telemetry,0.5189,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-11-0,Telemetry,0.3711,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-20-3,Telemetry,0.596,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-14-3,Telemetry,0.5994,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-21-2,Safety,0.3811,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-00-2,Telemetry,0.5078,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-07-1,Unknown,0.3549,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+3-14-0,Telemetry,0.6976,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-05-0,Telemetry,0.4638,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-17-3,Unknown,0.2848,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,0
+3-24-2,Telemetry,0.4571,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-08-3,Telemetry,0.4882,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-15-2,Telemetry,0.5163,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-22-1,Unknown,0.2162,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+3-02-3,Telemetry,0.507,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-09-2,Unknown,0.2873,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-16-1,Telemetry,0.4424,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-23-0,Telemetry,0.4979,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-06-2,Telemetry,0.3796,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-13-1,Unknown,0.2887,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+3-20-0,Telemetry,0.7695,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-11-3,Unknown,0.5025,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+1-18-2,Unknown,0.4515,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-01-1,Emergency,0.3705,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-08-0,Emergency,0.6513,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-17-3,Unknown,0.3698,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,0
+1-24-2,Emergency,0.4935,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-00-2,Emergency,0.5189,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-07-1,Unknown,0.3636,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+1-14-0,Emergency,0.4953,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-02-3,Emergency,0.5079,Emergency,Emergency,,,MiniLM · checked locally,search_limit,,search_limit,,0,1,0,1,0,0,0
+1-09-2,Unknown,0.4816,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+1-16-1,Emergency,0.4414,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-23-0,Emergency,0.5962,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-03-2,Emergency,0.4398,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-10-1,Emergency,0.4049,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-17-0,Emergency,0.4771,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-20-3,Unknown,0.4345,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-06-2,Emergency,0.4384,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-13-1,Emergency,0.631,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-20-0,Emergency,0.5132,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-05-0,Emergency,0.7149,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-04-1,Emergency,0.4793,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-11-0,Emergency,0.5556,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-23-3,Emergency,0.4982,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-14-3,Unknown,0.3891,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+1-21-2,Emergency,0.5585,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-02-0,Emergency,0.5356,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-08-3,Emergency,0.5894,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-15-2,Emergency,0.5258,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-22-1,Safety,0.3418,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-05-3,Emergency,0.5992,Emergency,Emergency,,,MiniLM · checked locally,search_limit,,search_limit,,0,1,0,1,0,0,0
+1-12-2,Emergency,0.4069,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-19-1,Unknown,0.2469,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+2-04-0,Infotainment,0.5054,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-03-1,Unknown,0.3256,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-10-0,Infotainment,0.3591,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-01-3,Unknown,0.3549,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-08-2,Infotainment,0.3664,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-15-1,Infotainment,0.5665,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-22-0,Infotainment,0.6122,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-16-3,Infotainment,0.4502,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+2-23-2,Infotainment,0.4332,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-04-3,Unknown,0.469,Infotainment,Infotainment,,,Rules · MiniLM uncertain,search_limit,,search_limit,,0,1,0,1,0,0,0
+2-11-2,Infotainment,0.3871,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-18-1,Unknown,0.2158,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-05-2,Infotainment,0.4861,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-12-1,Unknown,0.3315,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-19-0,Infotainment,0.444,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-06-1,Unknown,0.336,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-13-0,Unknown,0.3597,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-22-3,Infotainment,0.4868,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,0
+2-02-2,Unknown,0.2871,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-09-1,Infotainment,0.4099,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-16-0,Infotainment,0.3846,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-00-1,Unknown,0.2757,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-07-0,Infotainment,0.4385,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-19-3,Unknown,0.3662,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-07-3,Infotainment,0.4943,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-14-2,Infotainment,0.4271,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-21-1,Unknown,0.2348,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+2-13-3,Infotainment,0.4129,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-20-2,Infotainment,0.4913,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-01-0,Unknown,0.3551,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-10-3,Infotainment,0.5167,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-17-2,Infotainment,0.4119,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-24-1,Infotainment,0.4484,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-15-3,Safety,0.4965,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-22-2,Unknown,0.3944,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-03-0,Safety,0.4954,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-04-2,Safety,0.4083,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-11-1,Safety,0.5472,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-18-0,Safety,0.7119,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-06-0,Safety,0.5738,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-21-3,Unknown,0.3195,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-24-3,Safety,0.5327,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-00-0,Safety,0.4407,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-12-3,Safety,0.4062,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-19-2,Unknown,0.3243,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-18-3,Safety,0.554,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-03-3,Safety,0.4412,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-10-2,Safety,0.491,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-17-1,Safety,0.3474,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-24-0,Safety,0.6718,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-00-3,Safety,0.3958,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-07-2,Safety,0.5319,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-14-1,Safety,0.4707,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-21-0,Unknown,0.4448,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-02-1,Safety,0.4541,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-09-0,Safety,0.4922,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-09-3,Unknown,0.3718,Safety,Safety,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+0-16-2,Unknown,0.3192,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-23-1,Safety,0.4027,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-01-2,Safety,0.5294,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-08-1,Safety,0.3735,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-15-0,Unknown,0.5123,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-05-1,Safety,0.5835,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-12-0,Safety,0.5995,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-06-3,Safety,0.452,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-13-2,Safety,0.4141,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-20-1,Safety,0.5285,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-06-3,Telemetry,0.3901,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-13-2,Unknown,0.287,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-20-1,Telemetry,0.548,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-02-1,Telemetry,0.3871,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-09-0,Unknown,0.4352,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-12-3,Telemetry,0.4019,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-19-2,Unknown,0.2729,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-21-3,Unknown,0.394,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,0,0,0,0,0,0,0
+3-15-3,Telemetry,0.6048,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-22-2,Unknown,0.275,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-18-3,Unknown,0.3394,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-03-3,Telemetry,0.5609,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,0
+3-10-2,Unknown,0.2909,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-17-1,Unknown,0.2141,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-24-0,Telemetry,0.5921,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-09-3,Telemetry,0.4879,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-16-2,Telemetry,0.3656,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+3-23-1,Telemetry,0.3615,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+3-01-2,Telemetry,0.5257,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-08-1,Unknown,0.3348,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+3-15-0,Telemetry,0.6587,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-05-1,Telemetry,0.3491,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-12-0,Telemetry,0.4456,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-00-0,Telemetry,0.6054,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-00-3,Telemetry,0.654,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-07-2,Telemetry,0.4669,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-14-1,Telemetry,0.4255,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-21-0,Telemetry,0.4739,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-06-0,Telemetry,0.4725,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-03-0,Telemetry,0.5867,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-04-2,Telemetry,0.5104,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-11-1,Unknown,0.2785,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+3-18-0,Telemetry,0.3776,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-24-3,Telemetry,0.5182,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,search_limit,,clarify,,0,1,0,0,0,0,0
+1-12-3,Unknown,0.3978,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+1-19-2,Unknown,0.3371,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-00-0,Emergency,0.7031,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-01-2,Emergency,0.4282,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-08-1,Emergency,0.4058,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-15-0,Emergency,0.6608,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-03-0,Emergency,0.5928,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-18-3,Telemetry,0.5082,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,0,0,0,0,0,1
+1-21-3,Emergency,0.5471,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-24-3,Unknown,0.5216,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-09-3,Telemetry,0.5565,Emergency,Unknown,MiniLM suggests Telemetry while the wording suggests Emergency. Add the intended class or select local rules.,,Clarify,clarify,,ok,,1,0,0,1,1,0,1
+1-16-2,Emergency,0.4761,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-23-1,Emergency,0.4138,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-15-3,Emergency,0.5134,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+1-22-2,Unknown,0.3642,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+1-00-3,Emergency,0.5327,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-07-2,Emergency,0.4193,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-14-1,Emergency,0.3871,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-21-0,Emergency,0.6742,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-04-2,Emergency,0.5314,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-11-1,Emergency,0.3972,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-18-0,Emergency,0.4928,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+1-06-0,Emergency,0.5154,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-06-3,Unknown,0.4693,Emergency,Emergency,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+1-13-2,Emergency,0.694,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-20-1,Unknown,0.3788,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+1-05-1,Emergency,0.5198,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-12-0,Emergency,0.4567,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-02-1,Emergency,0.4066,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-09-0,Emergency,0.6755,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+1-03-3,Emergency,0.4793,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-10-2,Emergency,0.457,Emergency,Emergency,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+1-17-1,Unknown,0.3268,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+1-24-0,Emergency,0.6907,Unknown,Emergency,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-08-3,Infotainment,0.457,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-15-2,Infotainment,0.5263,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-22-1,Infotainment,0.4349,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-05-0,Infotainment,0.5885,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-14-3,Infotainment,0.491,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-21-2,Unknown,0.3056,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-04-1,Infotainment,0.3582,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-11-0,Unknown,0.4225,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-06-2,Unknown,0.33,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-13-1,Unknown,0.3157,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-20-0,Infotainment,0.5311,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-00-2,Unknown,0.3526,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-07-1,Unknown,0.3076,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-14-0,Infotainment,0.3874,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-23-3,Infotainment,0.4318,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+2-17-3,Infotainment,0.4101,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+2-24-2,Infotainment,0.5562,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-03-2,Infotainment,0.3605,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-10-1,Unknown,0.3373,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-17-0,Infotainment,0.4908,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+2-02-0,Unknown,0.443,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+2-01-1,Unknown,0.2438,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-08-0,Unknown,0.34,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-20-3,Infotainment,0.5026,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+2-11-3,Infotainment,0.4807,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-18-2,Unknown,0.2932,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-05-3,Infotainment,0.5436,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-12-2,Infotainment,0.3526,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+2-19-1,Infotainment,0.3519,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+2-02-3,Unknown,0.4211,Infotainment,Infotainment,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+2-09-2,Infotainment,0.4498,Infotainment,Infotainment,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+2-16-1,Unknown,0.3316,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+2-23-0,Infotainment,0.4938,Unknown,Infotainment,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-03-1,Safety,0.4836,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-10-0,Safety,0.5721,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-02-2,Safety,0.4326,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-09-1,Safety,0.4176,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-16-0,Safety,0.3855,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-07-3,Safety,0.5593,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-14-2,Safety,0.4712,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-21-1,Unknown,0.3868,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-22-3,Unknown,0.4086,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-10-3,Safety,0.555,Safety,Safety,,,MiniLM · checked locally,search_limit,,search_limit,,0,1,0,1,0,0,1
+0-17-2,Safety,0.3911,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-24-1,Safety,0.5538,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-01-0,Safety,0.7367,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-04-3,Safety,0.4328,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-11-2,Safety,0.5327,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-18-1,Safety,0.5287,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-05-2,Safety,0.6125,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-12-1,Safety,0.4113,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-19-0,Unknown,0.3134,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-01-3,Safety,0.5334,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-08-2,Safety,0.3975,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-15-1,Unknown,0.4642,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+0-22-0,Safety,0.4858,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+0-06-1,Safety,0.4797,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-13-0,Safety,0.4789,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-13-3,Safety,0.4742,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+0-20-2,Safety,0.5622,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-19-3,Unknown,0.356,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-00-1,Unknown,0.3589,Safety,Safety,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+0-07-0,Safety,0.6125,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+0-16-3,Safety,0.4282,Unknown,Safety,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+0-23-2,Safety,0.3739,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+0-04-0,Safety,0.4947,Safety,Safety,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-01-0,Telemetry,0.5553,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-00-1,Telemetry,0.546,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-07-0,Unknown,0.4698,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-05-2,Unknown,0.299,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-12-1,Telemetry,0.3571,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-19-0,Unknown,0.2821,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-13-3,Telemetry,0.3782,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-20-2,Telemetry,0.6255,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-01-3,Telemetry,0.633,Telemetry,Telemetry,,,MiniLM · checked locally,search_limit,,search_limit,,0,1,0,1,0,0,0
+3-08-2,Telemetry,0.3405,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-15-1,Telemetry,0.507,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-22-0,Unknown,0.3356,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-02-2,Telemetry,0.4258,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-09-1,Unknown,0.3216,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-16-0,Telemetry,0.5329,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-03-1,Telemetry,0.47,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-10-0,Telemetry,0.3954,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-19-3,Telemetry,0.3504,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,0
+3-06-1,Telemetry,0.3672,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-13-0,Unknown,0.4203,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,1,1
+3-04-0,Telemetry,0.5117,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-16-3,Telemetry,0.4374,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,0,1
+3-23-2,Unknown,0.3284,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-04-3,Telemetry,0.6083,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-11-2,Unknown,0.3325,Telemetry,Telemetry,,,Rules · MiniLM uncertain,ok,,ok,,1,1,1,1,1,0,1
+3-18-1,Unknown,0.3173,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1
+3-10-3,Telemetry,0.4024,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-17-2,Unknown,0.2799,Unknown,Unknown,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-24-1,Telemetry,0.4884,Unknown,Telemetry,,"Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",MiniLM · inferred class,ok,,clarify,,1,1,1,0,0,1,1
+3-07-3,Telemetry,0.4371,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,0,1
+3-14-2,Telemetry,0.5156,Telemetry,Telemetry,,,MiniLM · checked locally,ok,,ok,,1,1,1,1,1,1,1
+3-21-1,Telemetry,0.3854,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,1,1
+3-22-3,Telemetry,0.3866,Unknown,Unknown,"Please specify Safety, Emergency, Infotainment or Telemetry.","Specify Safety, Emergency, Infotainment or Telemetry, or describe the traffic more clearly.",Clarify,clarify,,clarify,,1,0,0,0,0,0,1

@@ -1,0 +1,5 @@
+# Preserve original byte sequences for verified datasets, input scripts and snapshots.
+* -text
+*.pdf binary
+*.joblib binary
+*.png binary

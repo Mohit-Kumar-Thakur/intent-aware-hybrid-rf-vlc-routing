@@ -1,0 +1,501 @@
+id,family,pair,group,kind,profile,text,intent,source,destination,scenario,via,limits,ops
+0-00-0,0-00,0,valid,Class named,Basic,Send a safety bulletin about fog from V3 to V42 in low congestion.,Safety,V3,V42,Low,,{},{}
+0-00-1,0-00,7,valid,Class named,Delivery,Can you forward a safety bulletin about fog to V82 from V30 with PDR at least 90% in moderate traffic.,Safety,V30,V82,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-00-2,0-00,14,valid,Class named,Strict,Please relay a safety bulletin about fog from vehicle 95 to vehicle 64 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V95,V64,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-00-3,0-00,21,valid,Class named,Relay,"I need a safety bulletin about fog sent from V61 to V75 via U2 with at least 90% packet delivery, traffic is low.",Safety,V61,V75,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-01-0,0-01,1,valid,Class named,Basic,Send a road safety notice from V68 to V38 in medium congestion.,Safety,V68,V38,Medium,,{},{}
+0-01-1,0-01,8,valid,Class named,Delivery,Can you forward a road safety notice to V56 from V22 with PDR at least 90% in heavy traffic.,Safety,V22,V56,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-01-2,0-01,15,valid,Class named,Strict,Please relay a road safety notice from vehicle 25 to vehicle 81 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V25,V81,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-01-3,0-01,22,valid,Class named,Relay,"I need a road safety notice sent from V62 to V71 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V62,V71,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-02-0,0-02,2,valid,Class named,Basic,Send a safety alert for a narrow bend from V49 to V9 in high congestion.,Safety,V49,V9,High,,{},{}
+0-02-1,0-02,9,valid,Class named,Delivery,Can you forward a safety alert for a narrow bend to V78 from V59 with PDR at least 90% in light traffic.,Safety,V59,V78,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-02-2,0-02,16,valid,Class named,Strict,Please relay a safety alert for a narrow bend from vehicle 14 to vehicle 27 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V14,V27,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-02-3,0-02,23,valid,Class named,Relay,"I need a safety alert for a narrow bend sent from V63 to V53 via U2 with at least 90% packet delivery, traffic is high.",Safety,V63,V53,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-03-0,0-03,3,valid,Class named,Basic,Send a safety advisory for passing bicycles from V51 to V29 in low congestion.,Safety,V51,V29,Low,,{},{}
+0-03-1,0-03,10,valid,Class named,Delivery,Can you forward a safety advisory for passing bicycles to V16 from V94 with PDR at least 90% in moderate traffic.,Safety,V94,V16,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-03-2,0-03,17,valid,Class named,Strict,Please relay a safety advisory for passing bicycles from vehicle 21 to vehicle 37 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V21,V37,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-03-3,0-03,24,valid,Class named,Relay,"I need a safety advisory for passing bicycles sent from V57 to V69 via U2 with at least 90% packet delivery, traffic is low.",Safety,V57,V69,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-04-0,0-04,4,valid,Class named,Basic,Send a safety message about loose gravel from V33 to V99 in medium congestion.,Safety,V33,V99,Medium,,{},{}
+0-04-1,0-04,11,valid,Class named,Delivery,Can you forward a safety message about loose gravel to V2 from V88 with PDR at least 90% in heavy traffic.,Safety,V88,V2,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-04-2,0-04,18,valid,Class named,Strict,Please relay a safety message about loose gravel from vehicle 90 to vehicle 34 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V90,V34,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-04-3,0-04,0,valid,Class named,Relay,"I need a safety message about loose gravel sent from V3 to V42 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V3,V42,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-05-0,0-05,5,valid,Keyword,Basic,Send a collision risk alert from V12 to V80 in high congestion.,Safety,V12,V80,High,,{},{}
+0-05-1,0-05,12,valid,Keyword,Delivery,Can you forward a collision risk alert to V84 from V11 with PDR at least 90% in light traffic.,Safety,V11,V84,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-05-2,0-05,19,valid,Keyword,Strict,Please relay a collision risk alert from vehicle 96 to vehicle 52 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V96,V52,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-05-3,0-05,1,valid,Keyword,Relay,"I need a collision risk alert sent from V68 to V38 via U2 with at least 90% packet delivery, traffic is high.",Safety,V68,V38,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-06-0,0-06,6,valid,Keyword,Basic,Send a sudden braking notice from V32 to V35 in low congestion.,Safety,V32,V35,Low,,{},{}
+0-06-1,0-06,13,valid,Keyword,Delivery,Can you forward a sudden braking notice to V72 from V8 with PDR at least 90% in moderate traffic.,Safety,V8,V72,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-06-2,0-06,20,valid,Keyword,Strict,Please relay a sudden braking notice from vehicle 79 to vehicle 40 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V79,V40,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-06-3,0-06,2,valid,Keyword,Relay,"I need a sudden braking notice sent from V49 to V9 via U2 with at least 90% packet delivery, traffic is low.",Safety,V49,V9,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-07-0,0-07,7,valid,Keyword,Basic,Send a warning about a stalled truck from V30 to V82 in medium congestion.,Safety,V30,V82,Medium,,{},{}
+0-07-1,0-07,14,valid,Keyword,Delivery,Can you forward a warning about a stalled truck to V64 from V95 with PDR at least 90% in heavy traffic.,Safety,V95,V64,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-07-2,0-07,21,valid,Keyword,Strict,Please relay a warning about a stalled truck from vehicle 61 to vehicle 75 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V61,V75,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-07-3,0-07,3,valid,Keyword,Relay,"I need a warning about a stalled truck sent from V51 to V29 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V51,V29,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-08-0,0-08,8,valid,Keyword,Basic,Send a crash prevention message from V22 to V56 in high congestion.,Safety,V22,V56,High,,{},{}
+0-08-1,0-08,15,valid,Keyword,Delivery,Can you forward a crash prevention message to V81 from V25 with PDR at least 90% in light traffic.,Safety,V25,V81,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-08-2,0-08,22,valid,Keyword,Strict,Please relay a crash prevention message from vehicle 62 to vehicle 71 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V62,V71,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-08-3,0-08,4,valid,Keyword,Relay,"I need a crash prevention message sent from V33 to V99 via U2 with at least 90% packet delivery, traffic is high.",Safety,V33,V99,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-09-0,0-09,9,valid,Keyword,Basic,Send a lane departure notification from V59 to V78 in low congestion.,Safety,V59,V78,Low,,{},{}
+0-09-1,0-09,16,valid,Keyword,Delivery,Can you forward a lane departure notification to V27 from V14 with PDR at least 90% in moderate traffic.,Safety,V14,V27,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-09-2,0-09,23,valid,Keyword,Strict,Please relay a lane departure notification from vehicle 63 to vehicle 53 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V63,V53,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-09-3,0-09,5,valid,Keyword,Relay,"I need a lane departure notification sent from V12 to V80 via U2 with at least 90% packet delivery, traffic is low.",Safety,V12,V80,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-10-0,0-10,10,valid,Keyword,Basic,Send a hazard alert for a blind corner from V94 to V16 in medium congestion.,Safety,V94,V16,Medium,,{},{}
+0-10-1,0-10,17,valid,Keyword,Delivery,Can you forward a hazard alert for a blind corner to V37 from V21 with PDR at least 90% in heavy traffic.,Safety,V21,V37,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-10-2,0-10,24,valid,Keyword,Strict,Please relay a hazard alert for a blind corner from vehicle 57 to vehicle 69 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V57,V69,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-10-3,0-10,6,valid,Keyword,Relay,"I need a hazard alert for a blind corner sent from V32 to V35 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V32,V35,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-11-0,0-11,11,valid,Keyword,Basic,Send a warning about roadworks from V88 to V2 in high congestion.,Safety,V88,V2,High,,{},{}
+0-11-1,0-11,18,valid,Keyword,Delivery,Can you forward a warning about roadworks to V34 from V90 with PDR at least 90% in light traffic.,Safety,V90,V34,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-11-2,0-11,0,valid,Keyword,Strict,Please relay a warning about roadworks from vehicle 3 to vehicle 42 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V3,V42,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-11-3,0-11,7,valid,Keyword,Relay,"I need a warning about roadworks sent from V30 to V82 via U2 with at least 90% packet delivery, traffic is high.",Safety,V30,V82,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-12-0,0-12,12,valid,Keyword,Basic,Send a collision avoidance signal from V11 to V84 in low congestion.,Safety,V11,V84,Low,,{},{}
+0-12-1,0-12,19,valid,Keyword,Delivery,Can you forward a collision avoidance signal to V52 from V96 with PDR at least 90% in moderate traffic.,Safety,V96,V52,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-12-2,0-12,1,valid,Keyword,Strict,Please relay a collision avoidance signal from vehicle 68 to vehicle 38 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V68,V38,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-12-3,0-12,8,valid,Keyword,Relay,"I need a collision avoidance signal sent from V22 to V56 via U2 with at least 90% packet delivery, traffic is low.",Safety,V22,V56,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-13-0,0-13,13,valid,Keyword,Basic,Send a warning that the bridge is icy from V8 to V72 in medium congestion.,Safety,V8,V72,Medium,,{},{}
+0-13-1,0-13,20,valid,Keyword,Delivery,Can you forward a warning that the bridge is icy to V40 from V79 with PDR at least 90% in heavy traffic.,Safety,V79,V40,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-13-2,0-13,2,valid,Keyword,Strict,Please relay a warning that the bridge is icy from vehicle 49 to vehicle 9 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V49,V9,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-13-3,0-13,9,valid,Keyword,Relay,"I need a warning that the bridge is icy sent from V59 to V78 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V59,V78,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-14-0,0-14,14,valid,Keyword,Basic,Send a brake light alert from V95 to V64 in high congestion.,Safety,V95,V64,High,,{},{}
+0-14-1,0-14,21,valid,Keyword,Delivery,Can you forward a brake light alert to V75 from V61 with PDR at least 90% in light traffic.,Safety,V61,V75,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-14-2,0-14,3,valid,Keyword,Strict,Please relay a brake light alert from vehicle 51 to vehicle 29 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V51,V29,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-14-3,0-14,10,valid,Keyword,Relay,"I need a brake light alert sent from V94 to V16 via U2 with at least 90% packet delivery, traffic is high.",Safety,V94,V16,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-15-0,0-15,15,valid,Paraphrase,Basic,Send an alert about a child running into the street from V25 to V81 in low congestion.,Safety,V25,V81,Low,,{},{}
+0-15-1,0-15,22,valid,Paraphrase,Delivery,Can you forward an alert about a child running into the street to V71 from V62 with PDR at least 90% in moderate traffic.,Safety,V62,V71,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-15-2,0-15,4,valid,Paraphrase,Strict,Please relay an alert about a child running into the street from vehicle 33 to vehicle 99 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V33,V99,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-15-3,0-15,11,valid,Paraphrase,Relay,"I need an alert about a child running into the street sent from V88 to V2 via U2 with at least 90% packet delivery, traffic is low.",Safety,V88,V2,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-16-0,0-16,16,valid,Paraphrase,Basic,Send a notice of an obstacle just past the bend from V14 to V27 in medium congestion.,Safety,V14,V27,Medium,,{},{}
+0-16-1,0-16,23,valid,Paraphrase,Delivery,Can you forward a notice of an obstacle just past the bend to V53 from V63 with PDR at least 90% in heavy traffic.,Safety,V63,V53,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-16-2,0-16,5,valid,Paraphrase,Strict,Please relay a notice of an obstacle just past the bend from vehicle 12 to vehicle 80 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V12,V80,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-16-3,0-16,12,valid,Paraphrase,Relay,"I need a notice of an obstacle just past the bend sent from V11 to V84 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V11,V84,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-17-0,0-17,17,valid,Paraphrase,Basic,Send a heads-up about a wrong-way driver from V21 to V37 in high congestion.,Safety,V21,V37,High,,{},{}
+0-17-1,0-17,24,valid,Paraphrase,Delivery,Can you forward a heads-up about a wrong-way driver to V69 from V57 with PDR at least 90% in light traffic.,Safety,V57,V69,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-17-2,0-17,6,valid,Paraphrase,Strict,Please relay a heads-up about a wrong-way driver from vehicle 32 to vehicle 35 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V32,V35,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-17-3,0-17,13,valid,Paraphrase,Relay,"I need a heads-up about a wrong-way driver sent from V8 to V72 via U2 with at least 90% packet delivery, traffic is high.",Safety,V8,V72,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-18-0,0-18,18,valid,Paraphrase,Basic,Send a caution about a slick road surface from V90 to V34 in low congestion.,Safety,V90,V34,Low,,{},{}
+0-18-1,0-18,0,valid,Paraphrase,Delivery,Can you forward a caution about a slick road surface to V42 from V3 with PDR at least 90% in moderate traffic.,Safety,V3,V42,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-18-2,0-18,7,valid,Paraphrase,Strict,Please relay a caution about a slick road surface from vehicle 30 to vehicle 82 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V30,V82,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-18-3,0-18,14,valid,Paraphrase,Relay,"I need a caution about a slick road surface sent from V95 to V64 via U2 with at least 90% packet delivery, traffic is low.",Safety,V95,V64,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-19-0,0-19,19,valid,Paraphrase,Basic,Send a reminder to slow down near the school from V96 to V52 in medium congestion.,Safety,V96,V52,Medium,,{},{}
+0-19-1,0-19,1,valid,Paraphrase,Delivery,Can you forward a reminder to slow down near the school to V38 from V68 with PDR at least 90% in heavy traffic.,Safety,V68,V38,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-19-2,0-19,8,valid,Paraphrase,Strict,Please relay a reminder to slow down near the school from vehicle 22 to vehicle 56 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V22,V56,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-19-3,0-19,15,valid,Paraphrase,Relay,"I need a reminder to slow down near the school sent from V25 to V81 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V25,V81,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-20-0,0-20,20,valid,Paraphrase,Basic,Send an alert that a pedestrian is on the highway from V79 to V40 in high congestion.,Safety,V79,V40,High,,{},{}
+0-20-1,0-20,2,valid,Paraphrase,Delivery,Can you forward an alert that a pedestrian is on the highway to V9 from V49 with PDR at least 90% in light traffic.,Safety,V49,V9,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-20-2,0-20,9,valid,Paraphrase,Strict,Please relay an alert that a pedestrian is on the highway from vehicle 59 to vehicle 78 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V59,V78,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-20-3,0-20,16,valid,Paraphrase,Relay,"I need an alert that a pedestrian is on the highway sent from V14 to V27 via U2 with at least 90% packet delivery, traffic is high.",Safety,V14,V27,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-21-0,0-21,21,valid,Paraphrase,Basic,Send a notice about a fallen tree blocking traffic from V61 to V75 in low congestion.,Safety,V61,V75,Low,,{},{}
+0-21-1,0-21,3,valid,Paraphrase,Delivery,Can you forward a notice about a fallen tree blocking traffic to V29 from V51 with PDR at least 90% in moderate traffic.,Safety,V51,V29,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-21-2,0-21,10,valid,Paraphrase,Strict,Please relay a notice about a fallen tree blocking traffic from vehicle 94 to vehicle 16 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V94,V16,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-21-3,0-21,17,valid,Paraphrase,Relay,"I need a notice about a fallen tree blocking traffic sent from V21 to V37 via U2 with at least 90% packet delivery, traffic is low.",Safety,V21,V37,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-22-0,0-22,22,valid,Paraphrase,Basic,Send a message to watch out for black ice from V62 to V71 in medium congestion.,Safety,V62,V71,Medium,,{},{}
+0-22-1,0-22,4,valid,Paraphrase,Delivery,Can you forward a message to watch out for black ice to V99 from V33 with PDR at least 90% in heavy traffic.,Safety,V33,V99,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-22-2,0-22,11,valid,Paraphrase,Strict,Please relay a message to watch out for black ice from vehicle 88 to vehicle 2 with packet loss below 10% and delay under 0.01 seconds in low load.,Safety,V88,V2,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-22-3,0-22,18,valid,Paraphrase,Relay,"I need a message to watch out for black ice sent from V90 to V34 via U2 with at least 90% packet delivery, traffic is medium.",Safety,V90,V34,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-23-0,0-23,23,valid,Paraphrase,Basic,Send a skid risk advisory from V63 to V53 in high congestion.,Safety,V63,V53,High,,{},{}
+0-23-1,0-23,5,valid,Paraphrase,Delivery,Can you forward a skid risk advisory to V80 from V12 with PDR at least 90% in light traffic.,Safety,V12,V80,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-23-2,0-23,12,valid,Paraphrase,Strict,Please relay a skid risk advisory from vehicle 11 to vehicle 84 with packet loss below 10% and delay under 0.01 seconds in medium load.,Safety,V11,V84,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-23-3,0-23,19,valid,Paraphrase,Relay,"I need a skid risk advisory sent from V96 to V52 via U2 with at least 90% packet delivery, traffic is high.",Safety,V96,V52,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-24-0,0-24,24,valid,Paraphrase,Basic,Send a notification of unsafe overtaking from V57 to V69 in low congestion.,Safety,V57,V69,Low,,{},{}
+0-24-1,0-24,6,valid,Paraphrase,Delivery,Can you forward a notification of unsafe overtaking to V35 from V32 with PDR at least 90% in moderate traffic.,Safety,V32,V35,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+0-24-2,0-24,13,valid,Paraphrase,Strict,Please relay a notification of unsafe overtaking from vehicle 8 to vehicle 72 with packet loss below 10% and delay under 0.01 seconds in high load.,Safety,V8,V72,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+0-24-3,0-24,20,valid,Paraphrase,Relay,"I need a notification of unsafe overtaking sent from V79 to V40 via U2 with at least 90% packet delivery, traffic is low.",Safety,V79,V40,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-00-0,1-00,3,valid,Class named,Basic,Send an emergency request for a medic from V51 to V29 in medium congestion.,Emergency,V51,V29,Medium,,{},{}
+1-00-1,1-00,10,valid,Class named,Delivery,Can you forward an emergency request for a medic to V16 from V94 with PDR at least 90% in heavy traffic.,Emergency,V94,V16,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-00-2,1-00,17,valid,Class named,Strict,Please relay an emergency request for a medic from vehicle 21 to vehicle 37 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V21,V37,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-00-3,1-00,24,valid,Class named,Relay,"I need an emergency request for a medic sent from V57 to V69 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V57,V69,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-01-0,1-01,4,valid,Class named,Basic,Send an emergency call after a pileup from V33 to V99 in high congestion.,Emergency,V33,V99,High,,{},{}
+1-01-1,1-01,11,valid,Class named,Delivery,Can you forward an emergency call after a pileup to V2 from V88 with PDR at least 90% in light traffic.,Emergency,V88,V2,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-01-2,1-01,18,valid,Class named,Strict,Please relay an emergency call after a pileup from vehicle 90 to vehicle 34 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V90,V34,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-01-3,1-01,0,valid,Class named,Relay,"I need an emergency call after a pileup sent from V3 to V42 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V3,V42,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-02-0,1-02,5,valid,Class named,Basic,Send an emergency evacuation order from V12 to V80 in low congestion.,Emergency,V12,V80,Low,,{},{}
+1-02-1,1-02,12,valid,Class named,Delivery,Can you forward an emergency evacuation order to V84 from V11 with PDR at least 90% in moderate traffic.,Emergency,V11,V84,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-02-2,1-02,19,valid,Class named,Strict,Please relay an emergency evacuation order from vehicle 96 to vehicle 52 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V96,V52,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-02-3,1-02,1,valid,Class named,Relay,"I need an emergency evacuation order sent from V68 to V38 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V68,V38,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-03-0,1-03,6,valid,Class named,Basic,Send an emergency response request from V32 to V35 in medium congestion.,Emergency,V32,V35,Medium,,{},{}
+1-03-1,1-03,13,valid,Class named,Delivery,Can you forward an emergency response request to V72 from V8 with PDR at least 90% in heavy traffic.,Emergency,V8,V72,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-03-2,1-03,20,valid,Class named,Strict,Please relay an emergency response request from vehicle 79 to vehicle 40 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V79,V40,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-03-3,1-03,2,valid,Class named,Relay,"I need an emergency response request sent from V49 to V9 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V49,V9,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-04-0,1-04,7,valid,Class named,Basic,Send an emergency dispatch for a building fire from V30 to V82 in high congestion.,Emergency,V30,V82,High,,{},{}
+1-04-1,1-04,14,valid,Class named,Delivery,Can you forward an emergency dispatch for a building fire to V64 from V95 with PDR at least 90% in light traffic.,Emergency,V95,V64,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-04-2,1-04,21,valid,Class named,Strict,Please relay an emergency dispatch for a building fire from vehicle 61 to vehicle 75 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V61,V75,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-04-3,1-04,3,valid,Class named,Relay,"I need an emergency dispatch for a building fire sent from V51 to V29 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V51,V29,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-05-0,1-05,8,valid,Keyword,Basic,Send an ambulance request from V22 to V56 in low congestion.,Emergency,V22,V56,Low,,{},{}
+1-05-1,1-05,15,valid,Keyword,Delivery,Can you forward an ambulance request to V81 from V25 with PDR at least 90% in moderate traffic.,Emergency,V25,V81,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-05-2,1-05,22,valid,Keyword,Strict,Please relay an ambulance request from vehicle 62 to vehicle 71 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V62,V71,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-05-3,1-05,4,valid,Keyword,Relay,"I need an ambulance request sent from V33 to V99 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V33,V99,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-06-0,1-06,9,valid,Keyword,Basic,Send a rescue call for a stranded family from V59 to V78 in medium congestion.,Emergency,V59,V78,Medium,,{},{}
+1-06-1,1-06,16,valid,Keyword,Delivery,Can you forward a rescue call for a stranded family to V27 from V14 with PDR at least 90% in heavy traffic.,Emergency,V14,V27,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-06-2,1-06,23,valid,Keyword,Strict,Please relay a rescue call for a stranded family from vehicle 63 to vehicle 53 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V63,V53,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-06-3,1-06,5,valid,Keyword,Relay,"I need a rescue call for a stranded family sent from V12 to V80 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V12,V80,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-07-0,1-07,10,valid,Keyword,Basic,Send a distress signal after flooding from V94 to V16 in high congestion.,Emergency,V94,V16,High,,{},{}
+1-07-1,1-07,17,valid,Keyword,Delivery,Can you forward a distress signal after flooding to V37 from V21 with PDR at least 90% in light traffic.,Emergency,V21,V37,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-07-2,1-07,24,valid,Keyword,Strict,Please relay a distress signal after flooding from vehicle 57 to vehicle 69 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V57,V69,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-07-3,1-07,6,valid,Keyword,Relay,"I need a distress signal after flooding sent from V32 to V35 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V32,V35,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-08-0,1-08,11,valid,Keyword,Basic,Send an SOS from a trapped driver from V88 to V2 in low congestion.,Emergency,V88,V2,Low,,{},{}
+1-08-1,1-08,18,valid,Keyword,Delivery,Can you forward an SOS from a trapped driver to V34 from V90 with PDR at least 90% in moderate traffic.,Emergency,V90,V34,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-08-2,1-08,0,valid,Keyword,Strict,Please relay an SOS from a trapped driver from vehicle 3 to vehicle 42 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V3,V42,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-08-3,1-08,7,valid,Keyword,Relay,"I need an SOS from a trapped driver sent from V30 to V82 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V30,V82,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-09-0,1-09,12,valid,Keyword,Basic,Send a call for a paramedic from V11 to V84 in medium congestion.,Emergency,V11,V84,Medium,,{},{}
+1-09-1,1-09,19,valid,Keyword,Delivery,Can you forward a call for a paramedic to V52 from V96 with PDR at least 90% in heavy traffic.,Emergency,V96,V52,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-09-2,1-09,1,valid,Keyword,Strict,Please relay a call for a paramedic from vehicle 68 to vehicle 38 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V68,V38,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-09-3,1-09,8,valid,Keyword,Relay,"I need a call for a paramedic sent from V22 to V56 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V22,V56,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-10-0,1-10,13,valid,Keyword,Basic,Send a fire truck dispatch from V8 to V72 in high congestion.,Emergency,V8,V72,High,,{},{}
+1-10-1,1-10,20,valid,Keyword,Delivery,Can you forward a fire truck dispatch to V40 from V79 with PDR at least 90% in light traffic.,Emergency,V79,V40,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-10-2,1-10,2,valid,Keyword,Strict,Please relay a fire truck dispatch from vehicle 49 to vehicle 9 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V49,V9,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-10-3,1-10,9,valid,Keyword,Relay,"I need a fire truck dispatch sent from V59 to V78 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V59,V78,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-11-0,1-11,14,valid,Keyword,Basic,Send a hospital evacuation request from V95 to V64 in low congestion.,Emergency,V95,V64,Low,,{},{}
+1-11-1,1-11,21,valid,Keyword,Delivery,Can you forward a hospital evacuation request to V75 from V61 with PDR at least 90% in moderate traffic.,Emergency,V61,V75,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-11-2,1-11,3,valid,Keyword,Strict,Please relay a hospital evacuation request from vehicle 51 to vehicle 29 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V51,V29,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-11-3,1-11,10,valid,Keyword,Relay,"I need a hospital evacuation request sent from V94 to V16 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V94,V16,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-12-0,1-12,15,valid,Keyword,Basic,Send a rescue team deployment order from V25 to V81 in medium congestion.,Emergency,V25,V81,Medium,,{},{}
+1-12-1,1-12,22,valid,Keyword,Delivery,Can you forward a rescue team deployment order to V71 from V62 with PDR at least 90% in heavy traffic.,Emergency,V62,V71,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-12-2,1-12,4,valid,Keyword,Strict,Please relay a rescue team deployment order from vehicle 33 to vehicle 99 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V33,V99,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-12-3,1-12,11,valid,Keyword,Relay,"I need a rescue team deployment order sent from V88 to V2 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V88,V2,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-13-0,1-13,16,valid,Keyword,Basic,Send an ambulance dispatch for an injured passenger from V14 to V27 in high congestion.,Emergency,V14,V27,High,,{},{}
+1-13-1,1-13,23,valid,Keyword,Delivery,Can you forward an ambulance dispatch for an injured passenger to V53 from V63 with PDR at least 90% in light traffic.,Emergency,V63,V53,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-13-2,1-13,5,valid,Keyword,Strict,Please relay an ambulance dispatch for an injured passenger from vehicle 12 to vehicle 80 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V12,V80,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-13-3,1-13,12,valid,Keyword,Relay,"I need an ambulance dispatch for an injured passenger sent from V11 to V84 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V11,V84,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-14-0,1-14,17,valid,Keyword,Basic,Send a disaster relief request from V21 to V37 in low congestion.,Emergency,V21,V37,Low,,{},{}
+1-14-1,1-14,24,valid,Keyword,Delivery,Can you forward a disaster relief request to V69 from V57 with PDR at least 90% in moderate traffic.,Emergency,V57,V69,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-14-2,1-14,6,valid,Keyword,Strict,Please relay a disaster relief request from vehicle 32 to vehicle 35 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V32,V35,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-14-3,1-14,13,valid,Keyword,Relay,"I need a disaster relief request sent from V8 to V72 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V8,V72,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-15-0,1-15,18,valid,Paraphrase,Basic,Send a plea for immediate medical aid from V90 to V34 in medium congestion.,Emergency,V90,V34,Medium,,{},{}
+1-15-1,1-15,0,valid,Paraphrase,Delivery,Can you forward a plea for immediate medical aid to V42 from V3 with PDR at least 90% in heavy traffic.,Emergency,V3,V42,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-15-2,1-15,7,valid,Paraphrase,Strict,Please relay a plea for immediate medical aid from vehicle 30 to vehicle 82 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V30,V82,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-15-3,1-15,14,valid,Paraphrase,Relay,"I need a plea for immediate medical aid sent from V95 to V64 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V95,V64,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-16-0,1-16,19,valid,Paraphrase,Basic,Send a request for firefighters at a burning van from V96 to V52 in high congestion.,Emergency,V96,V52,High,,{},{}
+1-16-1,1-16,1,valid,Paraphrase,Delivery,Can you forward a request for firefighters at a burning van to V38 from V68 with PDR at least 90% in light traffic.,Emergency,V68,V38,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-16-2,1-16,8,valid,Paraphrase,Strict,Please relay a request for firefighters at a burning van from vehicle 22 to vehicle 56 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V22,V56,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-16-3,1-16,15,valid,Paraphrase,Relay,"I need a request for firefighters at a burning van sent from V25 to V81 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V25,V81,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-17-0,1-17,20,valid,Paraphrase,Basic,Send a call for urgent help after a rollover from V79 to V40 in low congestion.,Emergency,V79,V40,Low,,{},{}
+1-17-1,1-17,2,valid,Paraphrase,Delivery,Can you forward a call for urgent help after a rollover to V9 from V49 with PDR at least 90% in moderate traffic.,Emergency,V49,V9,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-17-2,1-17,9,valid,Paraphrase,Strict,Please relay a call for urgent help after a rollover from vehicle 59 to vehicle 78 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V59,V78,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-17-3,1-17,16,valid,Paraphrase,Relay,"I need a call for urgent help after a rollover sent from V14 to V27 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V14,V27,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-18-0,1-18,21,valid,Paraphrase,Basic,Send a call to send medics to an injured cyclist from V61 to V75 in medium congestion.,Emergency,V61,V75,Medium,,{},{}
+1-18-1,1-18,3,valid,Paraphrase,Delivery,Can you forward a call to send medics to an injured cyclist to V29 from V51 with PDR at least 90% in heavy traffic.,Emergency,V51,V29,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-18-2,1-18,10,valid,Paraphrase,Strict,Please relay a call to send medics to an injured cyclist from vehicle 94 to vehicle 16 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V94,V16,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-18-3,1-18,17,valid,Paraphrase,Relay,"I need a call to send medics to an injured cyclist sent from V21 to V37 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V21,V37,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-19-0,1-19,22,valid,Paraphrase,Basic,Send a request for a stretcher team from V62 to V71 in high congestion.,Emergency,V62,V71,High,,{},{}
+1-19-1,1-19,4,valid,Paraphrase,Delivery,Can you forward a request for a stretcher team to V99 from V33 with PDR at least 90% in light traffic.,Emergency,V33,V99,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-19-2,1-19,11,valid,Paraphrase,Strict,Please relay a request for a stretcher team from vehicle 88 to vehicle 2 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V88,V2,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-19-3,1-19,18,valid,Paraphrase,Relay,"I need a request for a stretcher team sent from V90 to V34 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V90,V34,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-20-0,1-20,23,valid,Paraphrase,Basic,Send an urgent request to evacuate passengers from V63 to V53 in low congestion.,Emergency,V63,V53,Low,,{},{}
+1-20-1,1-20,5,valid,Paraphrase,Delivery,Can you forward an urgent request to evacuate passengers to V80 from V12 with PDR at least 90% in moderate traffic.,Emergency,V12,V80,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-20-2,1-20,12,valid,Paraphrase,Strict,Please relay an urgent request to evacuate passengers from vehicle 11 to vehicle 84 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V11,V84,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-20-3,1-20,19,valid,Paraphrase,Relay,"I need an urgent request to evacuate passengers sent from V96 to V52 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V96,V52,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-21-0,1-21,24,valid,Paraphrase,Basic,Send a call for the fire brigade from V57 to V69 in medium congestion.,Emergency,V57,V69,Medium,,{},{}
+1-21-1,1-21,6,valid,Paraphrase,Delivery,Can you forward a call for the fire brigade to V35 from V32 with PDR at least 90% in heavy traffic.,Emergency,V32,V35,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-21-2,1-21,13,valid,Paraphrase,Strict,Please relay a call for the fire brigade from vehicle 8 to vehicle 72 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V8,V72,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-21-3,1-21,20,valid,Paraphrase,Relay,"I need a call for the fire brigade sent from V79 to V40 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V79,V40,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-22-0,1-22,0,valid,Paraphrase,Basic,Send a mayday from a sinking car from V3 to V42 in high congestion.,Emergency,V3,V42,High,,{},{}
+1-22-1,1-22,7,valid,Paraphrase,Delivery,Can you forward a mayday from a sinking car to V82 from V30 with PDR at least 90% in light traffic.,Emergency,V30,V82,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-22-2,1-22,14,valid,Paraphrase,Strict,Please relay a mayday from a sinking car from vehicle 95 to vehicle 64 with packet loss below 10% and delay under 0.01 seconds in medium load.,Emergency,V95,V64,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-22-3,1-22,21,valid,Paraphrase,Relay,"I need a mayday from a sinking car sent from V61 to V75 via U2 with at least 90% packet delivery, traffic is high.",Emergency,V61,V75,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-23-0,1-23,1,valid,Paraphrase,Basic,Send a request to dispatch an aid crew from V68 to V38 in low congestion.,Emergency,V68,V38,Low,,{},{}
+1-23-1,1-23,8,valid,Paraphrase,Delivery,Can you forward a request to dispatch an aid crew to V56 from V22 with PDR at least 90% in moderate traffic.,Emergency,V22,V56,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-23-2,1-23,15,valid,Paraphrase,Strict,Please relay a request to dispatch an aid crew from vehicle 25 to vehicle 81 with packet loss below 10% and delay under 0.01 seconds in high load.,Emergency,V25,V81,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-23-3,1-23,22,valid,Paraphrase,Relay,"I need a request to dispatch an aid crew sent from V62 to V71 via U2 with at least 90% packet delivery, traffic is low.",Emergency,V62,V71,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-24-0,1-24,2,valid,Paraphrase,Basic,Send an urgent call for a doctor from V49 to V9 in medium congestion.,Emergency,V49,V9,Medium,,{},{}
+1-24-1,1-24,9,valid,Paraphrase,Delivery,Can you forward an urgent call for a doctor to V78 from V59 with PDR at least 90% in heavy traffic.,Emergency,V59,V78,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+1-24-2,1-24,16,valid,Paraphrase,Strict,Please relay an urgent call for a doctor from vehicle 14 to vehicle 27 with packet loss below 10% and delay under 0.01 seconds in low load.,Emergency,V14,V27,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+1-24-3,1-24,23,valid,Paraphrase,Relay,"I need an urgent call for a doctor sent from V63 to V53 via U2 with at least 90% packet delivery, traffic is medium.",Emergency,V63,V53,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-00-0,2-00,6,valid,Class named,Basic,Send an infotainment programme from V32 to V35 in high congestion.,Infotainment,V32,V35,High,,{},{}
+2-00-1,2-00,13,valid,Class named,Delivery,Can you forward an infotainment programme to V72 from V8 with PDR at least 90% in light traffic.,Infotainment,V8,V72,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-00-2,2-00,20,valid,Class named,Strict,Please relay an infotainment programme from vehicle 79 to vehicle 40 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V79,V40,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-00-3,2-00,2,valid,Class named,Relay,"I need an infotainment programme sent from V49 to V9 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V49,V9,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-01-0,2-01,7,valid,Class named,Basic,Send an infotainment clip for the rear seats from V30 to V82 in low congestion.,Infotainment,V30,V82,Low,,{},{}
+2-01-1,2-01,14,valid,Class named,Delivery,Can you forward an infotainment clip for the rear seats to V64 from V95 with PDR at least 90% in moderate traffic.,Infotainment,V95,V64,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-01-2,2-01,21,valid,Class named,Strict,Please relay an infotainment clip for the rear seats from vehicle 61 to vehicle 75 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V61,V75,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-01-3,2-01,3,valid,Class named,Relay,"I need an infotainment clip for the rear seats sent from V51 to V29 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V51,V29,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-02-0,2-02,8,valid,Class named,Basic,Send an infotainment channel from V22 to V56 in medium congestion.,Infotainment,V22,V56,Medium,,{},{}
+2-02-1,2-02,15,valid,Class named,Delivery,Can you forward an infotainment channel to V81 from V25 with PDR at least 90% in heavy traffic.,Infotainment,V25,V81,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-02-2,2-02,22,valid,Class named,Strict,Please relay an infotainment channel from vehicle 62 to vehicle 71 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V62,V71,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-02-3,2-02,4,valid,Class named,Relay,"I need an infotainment channel sent from V33 to V99 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V33,V99,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-03-0,2-03,9,valid,Class named,Basic,Send an infotainment broadcast from V59 to V78 in high congestion.,Infotainment,V59,V78,High,,{},{}
+2-03-1,2-03,16,valid,Class named,Delivery,Can you forward an infotainment broadcast to V27 from V14 with PDR at least 90% in light traffic.,Infotainment,V14,V27,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-03-2,2-03,23,valid,Class named,Strict,Please relay an infotainment broadcast from vehicle 63 to vehicle 53 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V63,V53,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-03-3,2-03,5,valid,Class named,Relay,"I need an infotainment broadcast sent from V12 to V80 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V12,V80,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-04-0,2-04,10,valid,Class named,Basic,Send an infotainment update for passengers from V94 to V16 in low congestion.,Infotainment,V94,V16,Low,,{},{}
+2-04-1,2-04,17,valid,Class named,Delivery,Can you forward an infotainment update for passengers to V37 from V21 with PDR at least 90% in moderate traffic.,Infotainment,V21,V37,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-04-2,2-04,24,valid,Class named,Strict,Please relay an infotainment update for passengers from vehicle 57 to vehicle 69 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V57,V69,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-04-3,2-04,6,valid,Class named,Relay,"I need an infotainment update for passengers sent from V32 to V35 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V32,V35,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-05-0,2-05,11,valid,Keyword,Basic,Send a video of a football match from V88 to V2 in medium congestion.,Infotainment,V88,V2,Medium,,{},{}
+2-05-1,2-05,18,valid,Keyword,Delivery,Can you forward a video of a football match to V34 from V90 with PDR at least 90% in heavy traffic.,Infotainment,V90,V34,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-05-2,2-05,0,valid,Keyword,Strict,Please relay a video of a football match from vehicle 3 to vehicle 42 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V3,V42,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-05-3,2-05,7,valid,Keyword,Relay,"I need a video of a football match sent from V30 to V82 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V30,V82,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-06-0,2-06,12,valid,Keyword,Basic,Send a music album from V11 to V84 in high congestion.,Infotainment,V11,V84,High,,{},{}
+2-06-1,2-06,19,valid,Keyword,Delivery,Can you forward a music album to V52 from V96 with PDR at least 90% in light traffic.,Infotainment,V96,V52,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-06-2,2-06,1,valid,Keyword,Strict,Please relay a music album from vehicle 68 to vehicle 38 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V68,V38,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-06-3,2-06,8,valid,Keyword,Relay,"I need a music album sent from V22 to V56 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V22,V56,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-07-0,2-07,13,valid,Keyword,Basic,Send a movie trailer from V8 to V72 in low congestion.,Infotainment,V8,V72,Low,,{},{}
+2-07-1,2-07,20,valid,Keyword,Delivery,Can you forward a movie trailer to V40 from V79 with PDR at least 90% in moderate traffic.,Infotainment,V79,V40,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-07-2,2-07,2,valid,Keyword,Strict,Please relay a movie trailer from vehicle 49 to vehicle 9 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V49,V9,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-07-3,2-07,9,valid,Keyword,Relay,"I need a movie trailer sent from V59 to V78 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V59,V78,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-08-0,2-08,14,valid,Keyword,Basic,Send a multimedia presentation from V95 to V64 in medium congestion.,Infotainment,V95,V64,Medium,,{},{}
+2-08-1,2-08,21,valid,Keyword,Delivery,Can you forward a multimedia presentation to V75 from V61 with PDR at least 90% in heavy traffic.,Infotainment,V61,V75,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-08-2,2-08,3,valid,Keyword,Strict,Please relay a multimedia presentation from vehicle 51 to vehicle 29 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V51,V29,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-08-3,2-08,10,valid,Keyword,Relay,"I need a multimedia presentation sent from V94 to V16 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V94,V16,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-09-0,2-09,15,valid,Keyword,Basic,Send a gaming session from V25 to V81 in high congestion.,Infotainment,V25,V81,High,,{},{}
+2-09-1,2-09,22,valid,Keyword,Delivery,Can you forward a gaming session to V71 from V62 with PDR at least 90% in light traffic.,Infotainment,V62,V71,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-09-2,2-09,4,valid,Keyword,Strict,Please relay a gaming session from vehicle 33 to vehicle 99 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V33,V99,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-09-3,2-09,11,valid,Keyword,Relay,"I need a gaming session sent from V88 to V2 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V88,V2,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-10-0,2-10,16,valid,Keyword,Basic,Send a video lecture from V14 to V27 in low congestion.,Infotainment,V14,V27,Low,,{},{}
+2-10-1,2-10,23,valid,Keyword,Delivery,Can you forward a video lecture to V53 from V63 with PDR at least 90% in moderate traffic.,Infotainment,V63,V53,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-10-2,2-10,5,valid,Keyword,Strict,Please relay a video lecture from vehicle 12 to vehicle 80 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V12,V80,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-10-3,2-10,12,valid,Keyword,Relay,"I need a video lecture sent from V11 to V84 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V11,V84,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-11-0,2-11,17,valid,Keyword,Basic,Send an entertainment show from V21 to V37 in medium congestion.,Infotainment,V21,V37,Medium,,{},{}
+2-11-1,2-11,24,valid,Keyword,Delivery,Can you forward an entertainment show to V69 from V57 with PDR at least 90% in heavy traffic.,Infotainment,V57,V69,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-11-2,2-11,6,valid,Keyword,Strict,Please relay an entertainment show from vehicle 32 to vehicle 35 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V32,V35,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-11-3,2-11,13,valid,Keyword,Relay,"I need an entertainment show sent from V8 to V72 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V8,V72,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-12-0,2-12,18,valid,Keyword,Basic,Send a music recording from V90 to V34 in high congestion.,Infotainment,V90,V34,High,,{},{}
+2-12-1,2-12,0,valid,Keyword,Delivery,Can you forward a music recording to V42 from V3 with PDR at least 90% in light traffic.,Infotainment,V3,V42,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-12-2,2-12,7,valid,Keyword,Strict,Please relay a music recording from vehicle 30 to vehicle 82 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V30,V82,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-12-3,2-12,14,valid,Keyword,Relay,"I need a music recording sent from V95 to V64 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V95,V64,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-13-0,2-13,19,valid,Keyword,Basic,Send a Netflix episode from V96 to V52 in low congestion.,Infotainment,V96,V52,Low,,{},{}
+2-13-1,2-13,1,valid,Keyword,Delivery,Can you forward a Netflix episode to V38 from V68 with PDR at least 90% in moderate traffic.,Infotainment,V68,V38,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-13-2,2-13,8,valid,Keyword,Strict,Please relay a Netflix episode from vehicle 22 to vehicle 56 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V22,V56,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-13-3,2-13,15,valid,Keyword,Relay,"I need a Netflix episode sent from V25 to V81 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V25,V81,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-14-0,2-14,20,valid,Keyword,Basic,Send a YouTube clip from V79 to V40 in medium congestion.,Infotainment,V79,V40,Medium,,{},{}
+2-14-1,2-14,2,valid,Keyword,Delivery,Can you forward a YouTube clip to V9 from V49 with PDR at least 90% in heavy traffic.,Infotainment,V49,V9,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-14-2,2-14,9,valid,Keyword,Strict,Please relay a YouTube clip from vehicle 59 to vehicle 78 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V59,V78,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-14-3,2-14,16,valid,Keyword,Relay,"I need a YouTube clip sent from V14 to V27 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V14,V27,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-15-0,2-15,21,valid,Paraphrase,Basic,Send a comedy podcast from V61 to V75 in high congestion.,Infotainment,V61,V75,High,,{},{}
+2-15-1,2-15,3,valid,Paraphrase,Delivery,Can you forward a comedy podcast to V29 from V51 with PDR at least 90% in light traffic.,Infotainment,V51,V29,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-15-2,2-15,10,valid,Paraphrase,Strict,Please relay a comedy podcast from vehicle 94 to vehicle 16 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V94,V16,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-15-3,2-15,17,valid,Paraphrase,Relay,"I need a comedy podcast sent from V21 to V37 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V21,V37,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-16-0,2-16,22,valid,Paraphrase,Basic,Send a live concert recording from V62 to V71 in low congestion.,Infotainment,V62,V71,Low,,{},{}
+2-16-1,2-16,4,valid,Paraphrase,Delivery,Can you forward a live concert recording to V99 from V33 with PDR at least 90% in moderate traffic.,Infotainment,V33,V99,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-16-2,2-16,11,valid,Paraphrase,Strict,Please relay a live concert recording from vehicle 88 to vehicle 2 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V88,V2,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-16-3,2-16,18,valid,Paraphrase,Relay,"I need a live concert recording sent from V90 to V34 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V90,V34,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-17-0,2-17,23,valid,Paraphrase,Basic,Send an audiobook chapter from V63 to V53 in medium congestion.,Infotainment,V63,V53,Medium,,{},{}
+2-17-1,2-17,5,valid,Paraphrase,Delivery,Can you forward an audiobook chapter to V80 from V12 with PDR at least 90% in heavy traffic.,Infotainment,V12,V80,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-17-2,2-17,12,valid,Paraphrase,Strict,Please relay an audiobook chapter from vehicle 11 to vehicle 84 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V11,V84,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-17-3,2-17,19,valid,Paraphrase,Relay,"I need an audiobook chapter sent from V96 to V52 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V96,V52,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-18-0,2-18,24,valid,Paraphrase,Basic,Send a cartoon for the kids from V57 to V69 in high congestion.,Infotainment,V57,V69,High,,{},{}
+2-18-1,2-18,6,valid,Paraphrase,Delivery,Can you forward a cartoon for the kids to V35 from V32 with PDR at least 90% in light traffic.,Infotainment,V32,V35,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-18-2,2-18,13,valid,Paraphrase,Strict,Please relay a cartoon for the kids from vehicle 8 to vehicle 72 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V8,V72,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-18-3,2-18,20,valid,Paraphrase,Relay,"I need a cartoon for the kids sent from V79 to V40 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V79,V40,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-19-0,2-19,0,valid,Paraphrase,Basic,Send the latest radio drama from V3 to V42 in low congestion.,Infotainment,V3,V42,Low,,{},{}
+2-19-1,2-19,7,valid,Paraphrase,Delivery,Can you forward the latest radio drama to V82 from V30 with PDR at least 90% in moderate traffic.,Infotainment,V30,V82,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-19-2,2-19,14,valid,Paraphrase,Strict,Please relay the latest radio drama from vehicle 95 to vehicle 64 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V95,V64,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-19-3,2-19,21,valid,Paraphrase,Relay,"I need the latest radio drama sent from V61 to V75 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V61,V75,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-20-0,2-20,1,valid,Paraphrase,Basic,Send a collection of passenger playlists from V68 to V38 in medium congestion.,Infotainment,V68,V38,Medium,,{},{}
+2-20-1,2-20,8,valid,Paraphrase,Delivery,Can you forward a collection of passenger playlists to V56 from V22 with PDR at least 90% in heavy traffic.,Infotainment,V22,V56,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-20-2,2-20,15,valid,Paraphrase,Strict,Please relay a collection of passenger playlists from vehicle 25 to vehicle 81 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V25,V81,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-20-3,2-20,22,valid,Paraphrase,Relay,"I need a collection of passenger playlists sent from V62 to V71 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V62,V71,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-21-0,2-21,2,valid,Paraphrase,Basic,Send a feature film from V49 to V9 in high congestion.,Infotainment,V49,V9,High,,{},{}
+2-21-1,2-21,9,valid,Paraphrase,Delivery,Can you forward a feature film to V78 from V59 with PDR at least 90% in light traffic.,Infotainment,V59,V78,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-21-2,2-21,16,valid,Paraphrase,Strict,Please relay a feature film from vehicle 14 to vehicle 27 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V14,V27,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-21-3,2-21,23,valid,Paraphrase,Relay,"I need a feature film sent from V63 to V53 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V63,V53,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-22-0,2-22,3,valid,Paraphrase,Basic,Send a cricket match broadcast from V51 to V29 in low congestion.,Infotainment,V51,V29,Low,,{},{}
+2-22-1,2-22,10,valid,Paraphrase,Delivery,Can you forward a cricket match broadcast to V16 from V94 with PDR at least 90% in moderate traffic.,Infotainment,V94,V16,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-22-2,2-22,17,valid,Paraphrase,Strict,Please relay a cricket match broadcast from vehicle 21 to vehicle 37 with packet loss below 10% and delay under 0.01 seconds in high load.,Infotainment,V21,V37,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-22-3,2-22,24,valid,Paraphrase,Relay,"I need a cricket match broadcast sent from V57 to V69 via U2 with at least 90% packet delivery, traffic is low.",Infotainment,V57,V69,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-23-0,2-23,4,valid,Paraphrase,Basic,Send an audio tour for visitors from V33 to V99 in medium congestion.,Infotainment,V33,V99,Medium,,{},{}
+2-23-1,2-23,11,valid,Paraphrase,Delivery,Can you forward an audio tour for visitors to V2 from V88 with PDR at least 90% in heavy traffic.,Infotainment,V88,V2,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-23-2,2-23,18,valid,Paraphrase,Strict,Please relay an audio tour for visitors from vehicle 90 to vehicle 34 with packet loss below 10% and delay under 0.01 seconds in low load.,Infotainment,V90,V34,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-23-3,2-23,0,valid,Paraphrase,Relay,"I need an audio tour for visitors sent from V3 to V42 via U2 with at least 90% packet delivery, traffic is medium.",Infotainment,V3,V42,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-24-0,2-24,5,valid,Paraphrase,Basic,Send a high definition sports replay from V12 to V80 in high congestion.,Infotainment,V12,V80,High,,{},{}
+2-24-1,2-24,12,valid,Paraphrase,Delivery,Can you forward a high definition sports replay to V84 from V11 with PDR at least 90% in light traffic.,Infotainment,V11,V84,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+2-24-2,2-24,19,valid,Paraphrase,Strict,Please relay a high definition sports replay from vehicle 96 to vehicle 52 with packet loss below 10% and delay under 0.01 seconds in medium load.,Infotainment,V96,V52,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+2-24-3,2-24,1,valid,Paraphrase,Relay,"I need a high definition sports replay sent from V68 to V38 via U2 with at least 90% packet delivery, traffic is high.",Infotainment,V68,V38,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-00-0,3-00,9,valid,Class named,Basic,Send telemetry from the engine from V59 to V78 in low congestion.,Telemetry,V59,V78,Low,,{},{}
+3-00-1,3-00,16,valid,Class named,Delivery,Can you forward telemetry from the engine to V27 from V14 with PDR at least 90% in moderate traffic.,Telemetry,V14,V27,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-00-2,3-00,23,valid,Class named,Strict,Please relay telemetry from the engine from vehicle 63 to vehicle 53 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V63,V53,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-00-3,3-00,5,valid,Class named,Relay,"I need telemetry from the engine sent from V12 to V80 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V12,V80,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-01-0,3-01,10,valid,Class named,Basic,Send telemetry for fleet monitoring from V94 to V16 in medium congestion.,Telemetry,V94,V16,Medium,,{},{}
+3-01-1,3-01,17,valid,Class named,Delivery,Can you forward telemetry for fleet monitoring to V37 from V21 with PDR at least 90% in heavy traffic.,Telemetry,V21,V37,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-01-2,3-01,24,valid,Class named,Strict,Please relay telemetry for fleet monitoring from vehicle 57 to vehicle 69 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V57,V69,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-01-3,3-01,6,valid,Class named,Relay,"I need telemetry for fleet monitoring sent from V32 to V35 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V32,V35,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-02-0,3-02,11,valid,Class named,Basic,Send telemetry about wheel speed from V88 to V2 in high congestion.,Telemetry,V88,V2,High,,{},{}
+3-02-1,3-02,18,valid,Class named,Delivery,Can you forward telemetry about wheel speed to V34 from V90 with PDR at least 90% in light traffic.,Telemetry,V90,V34,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-02-2,3-02,0,valid,Class named,Strict,Please relay telemetry about wheel speed from vehicle 3 to vehicle 42 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V3,V42,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-02-3,3-02,7,valid,Class named,Relay,"I need telemetry about wheel speed sent from V30 to V82 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V30,V82,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-03-0,3-03,12,valid,Class named,Basic,Send telemetry about fuel usage from V11 to V84 in low congestion.,Telemetry,V11,V84,Low,,{},{}
+3-03-1,3-03,19,valid,Class named,Delivery,Can you forward telemetry about fuel usage to V52 from V96 with PDR at least 90% in moderate traffic.,Telemetry,V96,V52,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-03-2,3-03,1,valid,Class named,Strict,Please relay telemetry about fuel usage from vehicle 68 to vehicle 38 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V68,V38,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-03-3,3-03,8,valid,Class named,Relay,"I need telemetry about fuel usage sent from V22 to V56 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V22,V56,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-04-0,3-04,13,valid,Class named,Basic,Send a telemetry log from the trip from V8 to V72 in medium congestion.,Telemetry,V8,V72,Medium,,{},{}
+3-04-1,3-04,20,valid,Class named,Delivery,Can you forward a telemetry log from the trip to V40 from V79 with PDR at least 90% in heavy traffic.,Telemetry,V79,V40,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-04-2,3-04,2,valid,Class named,Strict,Please relay a telemetry log from the trip from vehicle 49 to vehicle 9 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V49,V9,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-04-3,3-04,9,valid,Class named,Relay,"I need a telemetry log from the trip sent from V59 to V78 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V59,V78,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-05-0,3-05,14,valid,Keyword,Basic,Send battery measurements from V95 to V64 in high congestion.,Telemetry,V95,V64,High,,{},{}
+3-05-1,3-05,21,valid,Keyword,Delivery,Can you forward battery measurements to V75 from V61 with PDR at least 90% in light traffic.,Telemetry,V61,V75,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-05-2,3-05,3,valid,Keyword,Strict,Please relay battery measurements from vehicle 51 to vehicle 29 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V51,V29,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-05-3,3-05,10,valid,Keyword,Relay,"I need battery measurements sent from V94 to V16 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V94,V16,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-06-0,3-06,15,valid,Keyword,Basic,Send the GPS trail from V25 to V81 in low congestion.,Telemetry,V25,V81,Low,,{},{}
+3-06-1,3-06,22,valid,Keyword,Delivery,Can you forward the GPS trail to V71 from V62 with PDR at least 90% in moderate traffic.,Telemetry,V62,V71,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-06-2,3-06,4,valid,Keyword,Strict,Please relay the GPS trail from vehicle 33 to vehicle 99 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V33,V99,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-06-3,3-06,11,valid,Keyword,Relay,"I need the GPS trail sent from V88 to V2 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V88,V2,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-07-0,3-07,16,valid,Keyword,Basic,Send tire sensor logs from V14 to V27 in medium congestion.,Telemetry,V14,V27,Medium,,{},{}
+3-07-1,3-07,23,valid,Keyword,Delivery,Can you forward tire sensor logs to V53 from V63 with PDR at least 90% in heavy traffic.,Telemetry,V63,V53,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-07-2,3-07,5,valid,Keyword,Strict,Please relay tire sensor logs from vehicle 12 to vehicle 80 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V12,V80,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-07-3,3-07,12,valid,Keyword,Relay,"I need tire sensor logs sent from V11 to V84 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V11,V84,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-08-0,3-08,17,valid,Keyword,Basic,Send engine temperature readings from V21 to V37 in high congestion.,Telemetry,V21,V37,High,,{},{}
+3-08-1,3-08,24,valid,Keyword,Delivery,Can you forward engine temperature readings to V69 from V57 with PDR at least 90% in light traffic.,Telemetry,V57,V69,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-08-2,3-08,6,valid,Keyword,Strict,Please relay engine temperature readings from vehicle 32 to vehicle 35 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V32,V35,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-08-3,3-08,13,valid,Keyword,Relay,"I need engine temperature readings sent from V8 to V72 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V8,V72,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-09-0,3-09,18,valid,Keyword,Basic,Send diagnostic information from V90 to V34 in low congestion.,Telemetry,V90,V34,Low,,{},{}
+3-09-1,3-09,0,valid,Keyword,Delivery,Can you forward diagnostic information to V42 from V3 with PDR at least 90% in moderate traffic.,Telemetry,V3,V42,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-09-2,3-09,7,valid,Keyword,Strict,Please relay diagnostic information from vehicle 30 to vehicle 82 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V30,V82,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-09-3,3-09,14,valid,Keyword,Relay,"I need diagnostic information sent from V95 to V64 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V95,V64,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-10-0,3-10,19,valid,Keyword,Basic,Send a speed report from V96 to V52 in medium congestion.,Telemetry,V96,V52,Medium,,{},{}
+3-10-1,3-10,1,valid,Keyword,Delivery,Can you forward a speed report to V38 from V68 with PDR at least 90% in heavy traffic.,Telemetry,V68,V38,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-10-2,3-10,8,valid,Keyword,Strict,Please relay a speed report from vehicle 22 to vehicle 56 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V22,V56,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-10-3,3-10,15,valid,Keyword,Relay,"I need a speed report sent from V25 to V81 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V25,V81,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-11-0,3-11,20,valid,Keyword,Basic,Send a location update from V79 to V40 in high congestion.,Telemetry,V79,V40,High,,{},{}
+3-11-1,3-11,2,valid,Keyword,Delivery,Can you forward a location update to V9 from V49 with PDR at least 90% in light traffic.,Telemetry,V49,V9,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-11-2,3-11,9,valid,Keyword,Strict,Please relay a location update from vehicle 59 to vehicle 78 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V59,V78,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-11-3,3-11,16,valid,Keyword,Relay,"I need a location update sent from V14 to V27 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V14,V27,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-12-0,3-12,21,valid,Keyword,Basic,Send a battery health report from V61 to V75 in low congestion.,Telemetry,V61,V75,Low,,{},{}
+3-12-1,3-12,3,valid,Keyword,Delivery,Can you forward a battery health report to V29 from V51 with PDR at least 90% in moderate traffic.,Telemetry,V51,V29,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-12-2,3-12,10,valid,Keyword,Strict,Please relay a battery health report from vehicle 94 to vehicle 16 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V94,V16,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-12-3,3-12,17,valid,Keyword,Relay,"I need a battery health report sent from V21 to V37 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V21,V37,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-13-0,3-13,22,valid,Keyword,Basic,Send a set of coordinates from V62 to V71 in medium congestion.,Telemetry,V62,V71,Medium,,{},{}
+3-13-1,3-13,4,valid,Keyword,Delivery,Can you forward a set of coordinates to V99 from V33 with PDR at least 90% in heavy traffic.,Telemetry,V33,V99,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-13-2,3-13,11,valid,Keyword,Strict,Please relay a set of coordinates from vehicle 88 to vehicle 2 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V88,V2,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-13-3,3-13,18,valid,Keyword,Relay,"I need a set of coordinates sent from V90 to V34 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V90,V34,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-14-0,3-14,23,valid,Keyword,Basic,Send a sensor sample from V63 to V53 in high congestion.,Telemetry,V63,V53,High,,{},{}
+3-14-1,3-14,5,valid,Keyword,Delivery,Can you forward a sensor sample to V80 from V12 with PDR at least 90% in light traffic.,Telemetry,V12,V80,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-14-2,3-14,12,valid,Keyword,Strict,Please relay a sensor sample from vehicle 11 to vehicle 84 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V11,V84,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-14-3,3-14,19,valid,Keyword,Relay,"I need a sensor sample sent from V96 to V52 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V96,V52,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-15-0,3-15,24,valid,Paraphrase,Basic,Send the latest fuel gauge measurement from V57 to V69 in low congestion.,Telemetry,V57,V69,Low,,{},{}
+3-15-1,3-15,6,valid,Paraphrase,Delivery,Can you forward the latest fuel gauge measurement to V35 from V32 with PDR at least 90% in moderate traffic.,Telemetry,V32,V35,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-15-2,3-15,13,valid,Paraphrase,Strict,Please relay the latest fuel gauge measurement from vehicle 8 to vehicle 72 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V8,V72,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-15-3,3-15,20,valid,Paraphrase,Relay,"I need the latest fuel gauge measurement sent from V79 to V40 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V79,V40,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-16-0,3-16,0,valid,Paraphrase,Basic,Send a periodic odometer value from V3 to V42 in medium congestion.,Telemetry,V3,V42,Medium,,{},{}
+3-16-1,3-16,7,valid,Paraphrase,Delivery,Can you forward a periodic odometer value to V82 from V30 with PDR at least 90% in heavy traffic.,Telemetry,V30,V82,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-16-2,3-16,14,valid,Paraphrase,Strict,Please relay a periodic odometer value from vehicle 95 to vehicle 64 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V95,V64,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-16-3,3-16,21,valid,Paraphrase,Relay,"I need a periodic odometer value sent from V61 to V75 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V61,V75,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-17-0,3-17,1,valid,Paraphrase,Basic,Send the current oil pressure from V68 to V38 in high congestion.,Telemetry,V68,V38,High,,{},{}
+3-17-1,3-17,8,valid,Paraphrase,Delivery,Can you forward the current oil pressure to V56 from V22 with PDR at least 90% in light traffic.,Telemetry,V22,V56,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-17-2,3-17,15,valid,Paraphrase,Strict,Please relay the current oil pressure from vehicle 25 to vehicle 81 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V25,V81,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-17-3,3-17,22,valid,Paraphrase,Relay,"I need the current oil pressure sent from V62 to V71 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V62,V71,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-18-0,3-18,2,valid,Paraphrase,Basic,Send a record of wheel rotation rates from V49 to V9 in low congestion.,Telemetry,V49,V9,Low,,{},{}
+3-18-1,3-18,9,valid,Paraphrase,Delivery,Can you forward a record of wheel rotation rates to V78 from V59 with PDR at least 90% in moderate traffic.,Telemetry,V59,V78,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-18-2,3-18,16,valid,Paraphrase,Strict,Please relay a record of wheel rotation rates from vehicle 14 to vehicle 27 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V14,V27,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-18-3,3-18,23,valid,Paraphrase,Relay,"I need a record of wheel rotation rates sent from V63 to V53 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V63,V53,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-19-0,3-19,3,valid,Paraphrase,Basic,Send the motor voltage log from V51 to V29 in medium congestion.,Telemetry,V51,V29,Medium,,{},{}
+3-19-1,3-19,10,valid,Paraphrase,Delivery,Can you forward the motor voltage log to V16 from V94 with PDR at least 90% in heavy traffic.,Telemetry,V94,V16,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-19-2,3-19,17,valid,Paraphrase,Strict,Please relay the motor voltage log from vehicle 21 to vehicle 37 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V21,V37,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-19-3,3-19,24,valid,Paraphrase,Relay,"I need the motor voltage log sent from V57 to V69 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V57,V69,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-20-0,3-20,4,valid,Paraphrase,Basic,Send tire pressure history from V33 to V99 in high congestion.,Telemetry,V33,V99,High,,{},{}
+3-20-1,3-20,11,valid,Paraphrase,Delivery,Can you forward tire pressure history to V2 from V88 with PDR at least 90% in light traffic.,Telemetry,V88,V2,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-20-2,3-20,18,valid,Paraphrase,Strict,Please relay tire pressure history from vehicle 90 to vehicle 34 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V90,V34,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-20-3,3-20,0,valid,Paraphrase,Relay,"I need tire pressure history sent from V3 to V42 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V3,V42,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-21-0,3-21,5,valid,Paraphrase,Basic,Send a periodic report of the car's position from V12 to V80 in low congestion.,Telemetry,V12,V80,Low,,{},{}
+3-21-1,3-21,12,valid,Paraphrase,Delivery,Can you forward a periodic report of the car's position to V84 from V11 with PDR at least 90% in moderate traffic.,Telemetry,V11,V84,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-21-2,3-21,19,valid,Paraphrase,Strict,Please relay a periodic report of the car's position from vehicle 96 to vehicle 52 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V96,V52,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-21-3,3-21,1,valid,Paraphrase,Relay,"I need a periodic report of the car's position sent from V68 to V38 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V68,V38,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-22-0,3-22,6,valid,Paraphrase,Basic,Send a record of coolant levels from V32 to V35 in medium congestion.,Telemetry,V32,V35,Medium,,{},{}
+3-22-1,3-22,13,valid,Paraphrase,Delivery,Can you forward a record of coolant levels to V72 from V8 with PDR at least 90% in heavy traffic.,Telemetry,V8,V72,High,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-22-2,3-22,20,valid,Paraphrase,Strict,Please relay a record of coolant levels from vehicle 79 to vehicle 40 with packet loss below 10% and delay under 0.01 seconds in low load.,Telemetry,V79,V40,Low,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-22-3,3-22,2,valid,Paraphrase,Relay,"I need a record of coolant levels sent from V49 to V9 via U2 with at least 90% packet delivery, traffic is medium.",Telemetry,V49,V9,Medium,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-23-0,3-23,7,valid,Paraphrase,Basic,Send the vehicle's current acceleration from V30 to V82 in high congestion.,Telemetry,V30,V82,High,,{},{}
+3-23-1,3-23,14,valid,Paraphrase,Delivery,Can you forward the vehicle's current acceleration to V64 from V95 with PDR at least 90% in light traffic.,Telemetry,V95,V64,Low,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-23-2,3-23,21,valid,Paraphrase,Strict,Please relay the vehicle's current acceleration from vehicle 61 to vehicle 75 with packet loss below 10% and delay under 0.01 seconds in medium load.,Telemetry,V61,V75,Medium,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-23-3,3-23,3,valid,Paraphrase,Relay,"I need the vehicle's current acceleration sent from V51 to V29 via U2 with at least 90% packet delivery, traffic is high.",Telemetry,V51,V29,High,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-24-0,3-24,8,valid,Paraphrase,Basic,Send a fuel consumption log from V22 to V56 in low congestion.,Telemetry,V22,V56,Low,,{},{}
+3-24-1,3-24,15,valid,Paraphrase,Delivery,Can you forward a fuel consumption log to V81 from V25 with PDR at least 90% in moderate traffic.,Telemetry,V25,V81,Medium,,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+3-24-2,3-24,22,valid,Paraphrase,Strict,Please relay a fuel consumption log from vehicle 62 to vehicle 71 with packet loss below 10% and delay under 0.01 seconds in high load.,Telemetry,V62,V71,High,,"{""pdr"": 0.9, ""delay"": 10.0}","{""pdr"": "">"", ""delay"": ""<""}"
+3-24-3,3-24,4,valid,Paraphrase,Relay,"I need a fuel consumption log sent from V33 to V99 via U2 with at least 90% packet delivery, traffic is low.",Telemetry,V33,V99,Low,U2,"{""pdr"": 0.9}","{""pdr"": "">=""}"
+X0,,,ambiguous,,Unspecified,Send something from V3 to V42.,,,,,,,
+X1,,,ambiguous,,Unspecified,Send something from V68 to V38.,,,,,,,
+X2,,,ambiguous,,Unspecified,Send something from V49 to V9.,,,,,,,
+X3,,,ambiguous,,Unspecified,Send something from V51 to V29.,,,,,,,
+X4,,,ambiguous,,Unspecified,Send something from V33 to V99.,,,,,,,
+X5,,,ambiguous,,Unspecified,Send something from V12 to V80.,,,,,,,
+X6,,,ambiguous,,Unspecified,Send something from V32 to V35.,,,,,,,
+X7,,,ambiguous,,Unspecified,Send something from V30 to V82.,,,,,,,
+X8,,,ambiguous,,Unspecified,Send something from V22 to V56.,,,,,,,
+X9,,,ambiguous,,Unspecified,Send something from V59 to V78.,,,,,,,
+X10,,,ambiguous,,Unspecified,Send something from V94 to V16.,,,,,,,
+X11,,,ambiguous,,Unspecified,Send something from V88 to V2.,,,,,,,
+X12,,,ambiguous,,Unspecified,Send something from V11 to V84.,,,,,,,
+X13,,,ambiguous,,Unspecified,Send something from V8 to V72.,,,,,,,
+X14,,,ambiguous,,Unspecified,Send something from V95 to V64.,,,,,,,
+X15,,,ambiguous,,Unspecified,Send something from V25 to V81.,,,,,,,
+X16,,,ambiguous,,Unspecified,Send something from V14 to V27.,,,,,,,
+X17,,,ambiguous,,Unspecified,Send something from V21 to V37.,,,,,,,
+X18,,,ambiguous,,Unspecified,Send something from V90 to V34.,,,,,,,
+X19,,,ambiguous,,Unspecified,Send something from V96 to V52.,,,,,,,
+X20,,,ambiguous,,Unspecified,Send something from V79 to V40.,,,,,,,
+X21,,,ambiguous,,Unspecified,Send something from V61 to V75.,,,,,,,
+X22,,,ambiguous,,Unspecified,Send something from V62 to V71.,,,,,,,
+X23,,,ambiguous,,Unspecified,Send something from V63 to V53.,,,,,,,
+X24,,,ambiguous,,Unspecified,Send something from V57 to V69.,,,,,,,
+X25,,,ambiguous,,Vague,Forward the report from V3 to V42.,,,,,,,
+X26,,,ambiguous,,Vague,Forward the report from V68 to V38.,,,,,,,
+X27,,,ambiguous,,Vague,Forward the report from V49 to V9.,,,,,,,
+X28,,,ambiguous,,Vague,Forward the report from V51 to V29.,,,,,,,
+X29,,,ambiguous,,Vague,Forward the report from V33 to V99.,,,,,,,
+X30,,,ambiguous,,Vague,Forward the report from V12 to V80.,,,,,,,
+X31,,,ambiguous,,Vague,Forward the report from V32 to V35.,,,,,,,
+X32,,,ambiguous,,Vague,Forward the report from V30 to V82.,,,,,,,
+X33,,,ambiguous,,Vague,Forward the report from V22 to V56.,,,,,,,
+X34,,,ambiguous,,Vague,Forward the report from V59 to V78.,,,,,,,
+X35,,,ambiguous,,Vague,Forward the report from V94 to V16.,,,,,,,
+X36,,,ambiguous,,Vague,Forward the report from V88 to V2.,,,,,,,
+X37,,,ambiguous,,Vague,Forward the report from V11 to V84.,,,,,,,
+X38,,,ambiguous,,Vague,Forward the report from V8 to V72.,,,,,,,
+X39,,,ambiguous,,Vague,Forward the report from V95 to V64.,,,,,,,
+X40,,,ambiguous,,Vague,Forward the report from V25 to V81.,,,,,,,
+X41,,,ambiguous,,Vague,Forward the report from V14 to V27.,,,,,,,
+X42,,,ambiguous,,Vague,Forward the report from V21 to V37.,,,,,,,
+X43,,,ambiguous,,Vague,Forward the report from V90 to V34.,,,,,,,
+X44,,,ambiguous,,Vague,Forward the report from V96 to V52.,,,,,,,
+X45,,,ambiguous,,Vague,Forward the report from V79 to V40.,,,,,,,
+X46,,,ambiguous,,Vague,Forward the report from V61 to V75.,,,,,,,
+X47,,,ambiguous,,Vague,Forward the report from V62 to V71.,,,,,,,
+X48,,,ambiguous,,Vague,Forward the report from V63 to V53.,,,,,,,
+X49,,,ambiguous,,Vague,Forward the report from V57 to V69.,,,,,,,
+X50,,,impossible,,Rate ceiling,Send video from V3 to V42 with throughput at least 999 Gbps.,,,,,,,
+X51,,,impossible,,Rate ceiling,Send video from V68 to V38 with throughput at least 999 Gbps.,,,,,,,
+X52,,,impossible,,Rate ceiling,Send video from V49 to V9 with throughput at least 999 Gbps.,,,,,,,
+X53,,,impossible,,Rate ceiling,Send video from V51 to V29 with throughput at least 999 Gbps.,,,,,,,
+X54,,,impossible,,Rate ceiling,Send video from V33 to V99 with throughput at least 999 Gbps.,,,,,,,
+X55,,,impossible,,Rate ceiling,Send video from V12 to V80 with throughput at least 999 Gbps.,,,,,,,
+X56,,,impossible,,Rate ceiling,Send video from V32 to V35 with throughput at least 999 Gbps.,,,,,,,
+X57,,,impossible,,Rate ceiling,Send video from V30 to V82 with throughput at least 999 Gbps.,,,,,,,
+X58,,,impossible,,Rate ceiling,Send video from V22 to V56 with throughput at least 999 Gbps.,,,,,,,
+X59,,,impossible,,Rate ceiling,Send video from V59 to V78 with throughput at least 999 Gbps.,,,,,,,
+X60,,,impossible,,Rate ceiling,Send video from V94 to V16 with throughput at least 999 Gbps.,,,,,,,
+X61,,,impossible,,Rate ceiling,Send video from V88 to V2 with throughput at least 999 Gbps.,,,,,,,
+X62,,,impossible,,Rate ceiling,Send video from V11 to V84 with throughput at least 999 Gbps.,,,,,,,
+X63,,,impossible,,Rate ceiling,Send video from V8 to V72 with throughput at least 999 Gbps.,,,,,,,
+X64,,,impossible,,Rate ceiling,Send video from V95 to V64 with throughput at least 999 Gbps.,,,,,,,
+X65,,,impossible,,Rate ceiling,Send video from V25 to V81 with throughput at least 999 Gbps.,,,,,,,
+X66,,,impossible,,Rate ceiling,Send video from V14 to V27 with throughput at least 999 Gbps.,,,,,,,
+X67,,,impossible,,Rate ceiling,Send video from V21 to V37 with throughput at least 999 Gbps.,,,,,,,
+X68,,,impossible,,Rate ceiling,Send video from V90 to V34 with throughput at least 999 Gbps.,,,,,,,
+X69,,,impossible,,Rate ceiling,Send video from V96 to V52 with throughput at least 999 Gbps.,,,,,,,
+X70,,,impossible,,Rate ceiling,Send video from V79 to V40 with throughput at least 999 Gbps.,,,,,,,
+X71,,,impossible,,Rate ceiling,Send video from V61 to V75 with throughput at least 999 Gbps.,,,,,,,
+X72,,,impossible,,Rate ceiling,Send video from V62 to V71 with throughput at least 999 Gbps.,,,,,,,
+X73,,,impossible,,Rate ceiling,Send video from V63 to V53 with throughput at least 999 Gbps.,,,,,,,
+X74,,,impossible,,Rate ceiling,Send video from V57 to V69 with throughput at least 999 Gbps.,,,,,,,
+X75,,,impossible,,Zero delay,Send telemetry from V3 to V42 with delay under 0 ms.,,,,,,,
+X76,,,impossible,,Zero delay,Send telemetry from V68 to V38 with delay under 0 ms.,,,,,,,
+X77,,,impossible,,Zero delay,Send telemetry from V49 to V9 with delay under 0 ms.,,,,,,,
+X78,,,impossible,,Zero delay,Send telemetry from V51 to V29 with delay under 0 ms.,,,,,,,
+X79,,,impossible,,Zero delay,Send telemetry from V33 to V99 with delay under 0 ms.,,,,,,,
+X80,,,impossible,,Zero delay,Send telemetry from V12 to V80 with delay under 0 ms.,,,,,,,
+X81,,,impossible,,Zero delay,Send telemetry from V32 to V35 with delay under 0 ms.,,,,,,,
+X82,,,impossible,,Zero delay,Send telemetry from V30 to V82 with delay under 0 ms.,,,,,,,
+X83,,,impossible,,Zero delay,Send telemetry from V22 to V56 with delay under 0 ms.,,,,,,,
+X84,,,impossible,,Zero delay,Send telemetry from V59 to V78 with delay under 0 ms.,,,,,,,
+X85,,,impossible,,Zero delay,Send telemetry from V94 to V16 with delay under 0 ms.,,,,,,,
+X86,,,impossible,,Zero delay,Send telemetry from V88 to V2 with delay under 0 ms.,,,,,,,
+X87,,,impossible,,Zero delay,Send telemetry from V11 to V84 with delay under 0 ms.,,,,,,,
+X88,,,impossible,,Zero delay,Send telemetry from V8 to V72 with delay under 0 ms.,,,,,,,
+X89,,,impossible,,Zero delay,Send telemetry from V95 to V64 with delay under 0 ms.,,,,,,,
+X90,,,impossible,,Zero delay,Send telemetry from V25 to V81 with delay under 0 ms.,,,,,,,
+X91,,,impossible,,Zero delay,Send telemetry from V14 to V27 with delay under 0 ms.,,,,,,,
+X92,,,impossible,,Zero delay,Send telemetry from V21 to V37 with delay under 0 ms.,,,,,,,
+X93,,,impossible,,Zero delay,Send telemetry from V90 to V34 with delay under 0 ms.,,,,,,,
+X94,,,impossible,,Zero delay,Send telemetry from V96 to V52 with delay under 0 ms.,,,,,,,
+X95,,,impossible,,Zero delay,Send telemetry from V79 to V40 with delay under 0 ms.,,,,,,,
+X96,,,impossible,,Zero delay,Send telemetry from V61 to V75 with delay under 0 ms.,,,,,,,
+X97,,,impossible,,Zero delay,Send telemetry from V62 to V71 with delay under 0 ms.,,,,,,,
+X98,,,impossible,,Zero delay,Send telemetry from V63 to V53 with delay under 0 ms.,,,,,,,
+X99,,,impossible,,Zero delay,Send telemetry from V57 to V69 with delay under 0 ms.,,,,,,,

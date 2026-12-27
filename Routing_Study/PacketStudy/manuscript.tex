@@ -1,0 +1,20 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=.77in]{geometry}
+\usepackage{graphicx,booktabs,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\begin{document}
+\section{Packet-level simulation}
+The simulator executes store-and-forward transmissions over the recorded hybrid RF/VLC graph. We used 40 source--destination pairs from Table~8 across four traffic classes and three loads. Each case was repeated with 20 random seeds. The Infotainment and Telemetry requests at indices 5, 19 and 31 required U1, U2 and U3 respectively. The Proposed Framework used the reconstructed MLP gates and the optional 90\% planning threshold. Traffic classes were supplied directly. The experiment evaluates forwarding with known requirements.
+
+One source injected 1,000-byte payloads for one second at 6~Mbps for Infotainment and 2~Mbps otherwise. A shared RF server and one optical server per transmitter used finite FIFO queues with limits of 20, 40 and 50 frames. Background traffic consisted of 0.5~ms frames with Poisson arrivals at 10\%, 35\% and 60\% nominal load. Each attempt used the recorded capacity, propagation distance and 0.05~ms overhead. We sampled an outage followed, when available, by binomial bit errors. The simulator allowed two retries with a 0.1~ms wait and added 0.02~ms for forwarding. The graph remained fixed.
+
+We adapted the forwarding rules of \href{https://doi.org/10.1016/j.adhoc.2025.103828}{GPSR-CB} and \href{https://doi.org/10.1007/s12083-024-01879-5}{CLGR (AHP--TOPSIS)} to select a neighbor and a local RF or VLC interface. GPSR-CB used equal weights for proximity to the destination or backbone waypoint, single-attempt success and onward connectivity. CLGR ranked geographic progress, expected transmissions and onward connectivity using AHP and TOPSIS. Neighbor measurements were static. Dynamic power adjustment, live neighbor feedback, mobile backbone formation, store-carry-forward and control overhead were excluded.
+
+The packet delivery ratio (PDR) counts all packets eventually received after queue drainage. Deadline delivery compares generation and arrival timestamps against 10, 20, 200 and 100~ms limits for Safety, Emergency, Infotainment and Telemetry. Delay covers received packets. Goodput counts payload received during the one-second injection window. The denominator includes requests without feasible routes. Each method had 3,600,000 offered packets.
+
+\input{simulation_table}
+\section{Comparative scope}
+The Proposed Framework delivered more packets than the two geographic adaptations on the hybrid workload, while incurring higher mean delay. The ordering changed in the RF-only experiment. Each method there used a common filtered graph for 75 vehicle pairs, four services and three loads. We replayed the ordered paths from \href{https://doi.org/10.3390/electronics15102172}{DPCI-GPSR}, \href{https://doi.org/10.3390/s26082525}{VANET-GPSR+}, \href{https://arxiv.org/abs/2503.11037}{NWRCA*} and the Proposed Framework, and added the two requested forwarding rules. Every performance measurement came from fresh simulated packets. Headings were assumed for the GPSR+ variants. Static information and one shared RF channel limit generalization. The stored RF distance field and the coordinate-derived distance differ by a mean absolute 17.25~m in the high-load vehicle graph. The former is used for propagation and the latter for geometry.
+\setcounter{figure}{5}
+\input{panels}
+\end{document}

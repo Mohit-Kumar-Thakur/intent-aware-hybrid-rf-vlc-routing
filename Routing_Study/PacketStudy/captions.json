@@ -1,0 +1,17 @@
+{
+  "6": "High congestion. Empirical CDFs of per-request mean packet delay and delivered goodput. Delay requires at least one received packet. Goodput includes all 160 requests per method, including zeros.",
+  "7": "High congestion. The boxes show the median and interquartile range. Whiskers extend to 1.5 times the IQR. Circles denote observations beyond the whiskers.",
+  "8": "Share of simulated hop transmission attempts under high congestion for the Proposed Framework. Counts include retransmissions. A packet can occupy more than one hop.",
+  "9": "Safety. Mean packet delay from generation until successful destination reception, including queueing and retransmissions. Undelivered packets contribute to loss counts.",
+  "10": "Emergency. Mean end-to-end delay of delivered packets. All methods receive the same arrivals and background load for a given seed.",
+  "11": "Infotainment. Delivered payload within the one-second observation window, averaged over all requests and seeds. The offered payload rate is 6 Mbps.",
+  "12": "Telemetry. Simulated pre-discard bit errors divided by tested bits on non-outage hop attempts. The axis is linear near zero and logarithmic above 10\u207b\u2076. Zero means no errors were counted in the finite run.",
+  "13": "Safety. Delay weight versus the fraction of packets delivered within 10 ms.",
+  "14": "Emergency. Delay weight versus the fraction of packets delivered within 20 ms.",
+  "15": "Infotainment. Throughput weight versus the fraction arriving within 200 ms.",
+  "16": "Telemetry. BER weight versus the fraction arriving within 100 ms.",
+  "17": "High congestion. Varying the optical eligibility threshold in the gated AHP stage changes on-time delivery, the share of VLC attempts and mean delivered delay. Vertical lines mark the class defaults.",
+  "18": "High-congestion video from V64 to V85 through U2. GPSR-CB and CLGR share the two-hop route. The Proposed Framework uses five hops. Solid lines denote RF and dashed lines denote VLC. Positions are schematic.",
+  "19": "Delivery by congestion level. PDR counts all arrivals after draining the queues. On-time delivery counts arrivals within each class deadline. Both use all generated packets as the denominator.",
+  "20": "RF-only simulation on 900 matched vehicle requests. The bars show delivery and mean delay by endpoint separation. All policy names denote local forwarding adaptations on the same filtered graph."
+}

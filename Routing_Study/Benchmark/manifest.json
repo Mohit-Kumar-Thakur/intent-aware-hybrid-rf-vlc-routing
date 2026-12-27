@@ -1,0 +1,69 @@
+{
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "torch": "2.9.1+cpu",
+  "transformers": "5.8.0",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "weights": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "inputs": {
+    "sklearn": "1.8.0",
+    "seed": 20260718,
+    "scenarios": {
+      "Low": {
+        "stage1": 0.9503355704697987,
+        "gate": 0.9700133868808568,
+        "joint": 0.9250334672021419,
+        "n": 3735,
+        "common_n": 704,
+        "common_pairs": 359,
+        "common_joint": 0.9332386363636364,
+        "common_gate": 0.9715909090909091,
+        "common_intent": 0.9616477272727273
+      },
+      "Medium": {
+        "stage1": 0.9524832214765101,
+        "gate": 0.9697456492637215,
+        "joint": 0.922623828647925,
+        "n": 3735,
+        "common_n": 704,
+        "common_pairs": 359,
+        "common_joint": 0.9261363636363636,
+        "common_gate": 0.9715909090909091,
+        "common_intent": 0.9545454545454546
+      },
+      "High": {
+        "stage1": 0.9530201342281879,
+        "gate": 0.9491298527443106,
+        "joint": 0.9076305220883534,
+        "n": 3735,
+        "common_n": 704,
+        "common_pairs": 359,
+        "common_joint": 0.9176136363636364,
+        "common_gate": 0.9460227272727273,
+        "common_intent": 0.9659090909090909
+      }
+    },
+    "files": {
+      "dataset_composition_summary.csv": "172a7f8c6f23995e1c4a0fafef262ce59b725149c50888e2e0fe9609a4dafcdd",
+      "high_congestion_dataset.csv": "44186db94531e5ef62967bcaa8da7a13507c5df55acf281c9e2715b55cb946fa",
+      "low_congestion_dataset.csv": "9b6eb5cff3d310fa8e56362a4b20e54afba4340ef70a53ac05e2cec59ddd503a",
+      "medium_congestion_dataset.csv": "805b54723a965b18a467ae9cc1b5b11aa8da0e8e21c20beb80ff9bb9ff886ade",
+      "node_positions.csv": "f33c2299459abd89c63b51e10813a79387dd333e8140d9f1d3eb06d6a3fcc1bb"
+    },
+    "sha256": "dd479c18d5ceb113cdc90afd62b9c4ad5a833815c2416f5f5f356069dbcc5df0"
+  },
+  "files": {
+    "constraints.py": "7fe78e7e4ffb43b217dee0b89e44361ef6c06b5a628c6a811b7b87971448482e",
+    "engine.py": "2970f5b2fbe833a4c76f9a35cce5e7b78c54a127c673deaf120d74f7b8fa981e",
+    "fit.py": "9c85302a5ce6b6e20ddff8c68f9854bedbfbd86a58826c1d3accd0a27ff2088b",
+    "language.py": "4526c024a3d4ce796413f8632b1a1571bd66eb6b48cecae7288a530736903478",
+    "local_model.py": "c22cd1b29cec1f89a0e237218d10c68e5ac67560a18a1bc48465e3264bb25c3a",
+    "paper.py": "8f138da3e1ab4aa78006a0a3c0feda483f2d1b9a391de044b7d579262f3bddcf",
+    "replay.py": "b1c2bda1318482e8abca10eb05aa56d8cc4cc322e0b332d1a308c17383cac77d",
+    "server.py": "6dbd1b8d7814094c4b8f5aa843f45a572a46e76ea25d92e5086d31f0d20a4307",
+    "verify_interface.py": "50753803ecbe4d565e819fbcb5ace9ea0e8185845e788beb58201c00530ba2eb",
+    "verify_routes.py": "9aded13c8e177c833cda888cee753a68bb2b8d3312752ea908492f787ca0a702",
+    "prompts.csv": "03ff4c2f68bf73a943d481a415a5e3b306c16273c571eb3e1d68c0839118469c",
+    "evaluate.py": "71642d0d25ef1f35209b34cc15bb2c0f82ef9f40cad57bb1ae8f516ad650ded8"
+  }
+}

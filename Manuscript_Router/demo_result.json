@@ -1,0 +1,205 @@
+{
+  "request": {
+    "source": "V64",
+    "destination": "V85",
+    "via": "U2",
+    "intent": "Infotainment",
+    "scenario": "High",
+    "backend": "MiniLM \u00b7 checked locally",
+    "model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+      "fallback": false,
+      "prediction": "Infotainment",
+      "cosine_similarity": 0.6236
+    },
+    "limits": {},
+    "operators": {},
+    "phrases": {},
+    "both": false,
+    "mode": "Hybrid",
+    "ground": false,
+    "fast": false,
+    "strict": []
+  },
+  "limits": {
+    "delay": 200,
+    "throughput": 5.0,
+    "ber": 0.001,
+    "pdr": 0.9,
+    "hops": 102
+  },
+  "status": "ok",
+  "path": [
+    "V64",
+    "U2",
+    "V83",
+    "V72",
+    "V51",
+    "V25",
+    "V36",
+    "V29",
+    "V79",
+    "V89",
+    "V85"
+  ],
+  "edges": [
+    {
+      "u": "V64",
+      "v": "U2",
+      "link": "RF",
+      "delay": 1.5584298509366954,
+      "throughput": 7.726799999999998,
+      "ber": 1.1729515499849345e-21,
+      "outage": 0.0717312863733368,
+      "gate": 0.9996495198596855,
+      "blockage": 0.0
+    },
+    {
+      "u": "U2",
+      "v": "V83",
+      "link": "VLC",
+      "delay": 1.6029681402592726,
+      "throughput": 7.49944882891856,
+      "ber": 1.9132328755198384e-05,
+      "outage": 0.0,
+      "gate": 0.5140826273350513,
+      "blockage": 0.2806089236075781
+    },
+    {
+      "u": "V83",
+      "v": "V72",
+      "link": "VLC",
+      "delay": 0.3918609558074855,
+      "throughput": 30.377383300981304,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9909614425796465,
+      "blockage": 0.0330202724859446
+    },
+    {
+      "u": "V72",
+      "v": "V51",
+      "link": "VLC",
+      "delay": 0.3969665325705528,
+      "throughput": 29.898046686597315,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9970167951151683,
+      "blockage": 0.0147002278652214
+    },
+    {
+      "u": "V51",
+      "v": "V25",
+      "link": "VLC",
+      "delay": 0.3779214004670522,
+      "throughput": 32.02732271572297,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9921479448336813,
+      "blockage": 0.015595482869369
+    },
+    {
+      "u": "V25",
+      "v": "V36",
+      "link": "VLC",
+      "delay": 0.3373819194591046,
+      "throughput": 35.450243830516314,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9960092631049128,
+      "blockage": 0.0171084449320473
+    },
+    {
+      "u": "V36",
+      "v": "V29",
+      "link": "VLC",
+      "delay": 0.3086371648321476,
+      "throughput": 38.954807343930476,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.997059591592952,
+      "blockage": 0.014326858384108
+    },
+    {
+      "u": "V29",
+      "v": "V79",
+      "link": "VLC",
+      "delay": 0.2440955002705648,
+      "throughput": 49.37144349248565,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9957676971155477,
+      "blockage": 0.0046107014917581
+    },
+    {
+      "u": "V79",
+      "v": "V89",
+      "link": "VLC",
+      "delay": 0.2485423588033268,
+      "throughput": 48.50400976258195,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9941320322426788,
+      "blockage": 0.007615234483129
+    },
+    {
+      "u": "V89",
+      "v": "V85",
+      "link": "VLC",
+      "delay": 0.3023420230805346,
+      "throughput": 39.887424875963994,
+      "ber": 0.0,
+      "outage": 0.0,
+      "gate": 0.9942367333965945,
+      "blockage": 0.0062425911101341
+    }
+  ],
+  "initial": {
+    "metrics": {
+      "delay_ms": 4.061953829899302,
+      "throughput_mbps": 7.397999999999999,
+      "ber": 1.0084242020313994e-06,
+      "pdr": 0.6898867138654206,
+      "hops": 5,
+      "jitter_ms": 0.6311438765121729
+    },
+    "path": [
+      "V64",
+      "U2",
+      "V90",
+      "V79",
+      "V89",
+      "V85"
+    ],
+    "checks": {
+      "delay": true,
+      "throughput": true,
+      "ber": true,
+      "pdr": false,
+      "hops": true
+    }
+  },
+  "method": "Constrained search \u00b7 gated AHP cost",
+  "checks": {
+    "delay": true,
+    "throughput": true,
+    "ber": true,
+    "pdr": true,
+    "hops": true
+  },
+  "metrics": {
+    "delay_ms": 5.769145846486737,
+    "throughput_mbps": 7.49944882891856,
+    "ber": 1.9132328755167016e-05,
+    "pdr": 0.9282687136266632,
+    "hops": 10,
+    "jitter_ms": 0.5045511050585036,
+    "utility": 0.8908083837371932
+  },
+  "parse_ms": 9.82,
+  "compute_ms": 596.54,
+  "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+  "route_id": "18e4cb08d6880c25",
+  "timestamp": "2026-12-25T12:02:00.453978+00:00"
+}

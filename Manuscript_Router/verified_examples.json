@@ -1,0 +1,814 @@
+[
+  {
+    "prompt": "Stream video from V64 to V85 via U2 in high congestion.",
+    "floor": false,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 767.45,
+      "edges": [
+        {
+          "ber": 1.1729515499849345e-21,
+          "blockage": 0.0,
+          "delay": 1.5584298509366954,
+          "gate": 0.9996495198596855,
+          "link": "RF",
+          "outage": 0.0717312863733368,
+          "throughput": 7.726799999999998,
+          "u": "V64",
+          "v": "U2"
+        },
+        {
+          "ber": 1.0084242020135403e-06,
+          "blockage": 0.0,
+          "delay": 1.6100857041268934,
+          "gate": 0.9771325111663516,
+          "link": "RF",
+          "outage": 0.2568027945592451,
+          "throughput": 7.397999999999999,
+          "u": "U2",
+          "v": "V90"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0089939140694945,
+          "delay": 0.3425538929518515,
+          "gate": 0.9959531118243896,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 34.770059644894914,
+          "u": "V90",
+          "v": "V79"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.007615234483129,
+          "delay": 0.2485423588033268,
+          "gate": 0.9941320322426788,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 48.50400976258195,
+          "u": "V79",
+          "v": "V89"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0062425911101341,
+          "delay": 0.3023420230805346,
+          "gate": 0.9942367333965945,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 39.887424875963994,
+          "u": "V89",
+          "v": "V85"
+        }
+      ],
+      "limits": {
+        "ber": 0.001,
+        "delay": 200,
+        "hops": 102,
+        "pdr": 0.0,
+        "throughput": 5.0
+      },
+      "method": "Manuscript \u00b7 gated AHP and Dijkstra",
+      "metrics": {
+        "ber": 1.0084242020313994e-06,
+        "delay_ms": 4.061953829899302,
+        "hops": 5,
+        "jitter_ms": 0.6311438765121729,
+        "pdr": 0.6898867138654206,
+        "throughput_mbps": 7.397999999999999,
+        "utility": 0.826724424537667
+      },
+      "parse_ms": 3.06,
+      "path": [
+        "V64",
+        "U2",
+        "V90",
+        "V79",
+        "V89",
+        "V85"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "V85",
+        "fast": false,
+        "ground": false,
+        "intent": "Infotainment",
+        "limits": {},
+        "mode": "Hybrid",
+        "model": null,
+        "operators": {},
+        "phrases": {},
+        "scenario": "High",
+        "source": "V64",
+        "strict": [],
+        "via": "U2"
+      },
+      "route_id": "ed3936a816f81908",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:40.427096+00:00"
+    }
+  },
+  {
+    "prompt": "Stream video from V64 to V85 via U2 in high congestion.",
+    "floor": true,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 637.43,
+      "edges": [
+        {
+          "ber": 1.1729515499849345e-21,
+          "blockage": 0.0,
+          "delay": 1.5584298509366954,
+          "gate": 0.9996495198596855,
+          "link": "RF",
+          "outage": 0.0717312863733368,
+          "throughput": 7.726799999999998,
+          "u": "V64",
+          "v": "U2"
+        },
+        {
+          "ber": 1.9132328755198384e-05,
+          "blockage": 0.2806089236075781,
+          "delay": 1.6029681402592726,
+          "gate": 0.5140826273350513,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 7.49944882891856,
+          "u": "U2",
+          "v": "V83"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0330202724859446,
+          "delay": 0.3918609558074855,
+          "gate": 0.9909614425796465,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 30.377383300981304,
+          "u": "V83",
+          "v": "V72"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0147002278652214,
+          "delay": 0.3969665325705528,
+          "gate": 0.9970167951151683,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 29.898046686597315,
+          "u": "V72",
+          "v": "V51"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.015595482869369,
+          "delay": 0.3779214004670522,
+          "gate": 0.9921479448336813,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 32.02732271572297,
+          "u": "V51",
+          "v": "V25"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0171084449320473,
+          "delay": 0.3373819194591046,
+          "gate": 0.9960092631049128,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 35.450243830516314,
+          "u": "V25",
+          "v": "V36"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.014326858384108,
+          "delay": 0.3086371648321476,
+          "gate": 0.997059591592952,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 38.954807343930476,
+          "u": "V36",
+          "v": "V29"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0046107014917581,
+          "delay": 0.2440955002705648,
+          "gate": 0.9957676971155477,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 49.37144349248565,
+          "u": "V29",
+          "v": "V79"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.007615234483129,
+          "delay": 0.2485423588033268,
+          "gate": 0.9941320322426788,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 48.50400976258195,
+          "u": "V79",
+          "v": "V89"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0062425911101341,
+          "delay": 0.3023420230805346,
+          "gate": 0.9942367333965945,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 39.887424875963994,
+          "u": "V89",
+          "v": "V85"
+        }
+      ],
+      "initial": {
+        "checks": {
+          "ber": true,
+          "delay": true,
+          "hops": true,
+          "pdr": false,
+          "throughput": true
+        },
+        "metrics": {
+          "ber": 1.0084242020313994e-06,
+          "delay_ms": 4.061953829899302,
+          "hops": 5,
+          "jitter_ms": 0.6311438765121729,
+          "pdr": 0.6898867138654206,
+          "throughput_mbps": 7.397999999999999
+        },
+        "path": [
+          "V64",
+          "U2",
+          "V90",
+          "V79",
+          "V89",
+          "V85"
+        ]
+      },
+      "limits": {
+        "ber": 0.001,
+        "delay": 200,
+        "hops": 102,
+        "pdr": 0.9,
+        "throughput": 5.0
+      },
+      "method": "Constrained search \u00b7 gated AHP cost",
+      "metrics": {
+        "ber": 1.9132328755167016e-05,
+        "delay_ms": 5.769145846486737,
+        "hops": 10,
+        "jitter_ms": 0.5045511050585036,
+        "pdr": 0.9282687136266632,
+        "throughput_mbps": 7.49944882891856,
+        "utility": 0.8908083837371932
+      },
+      "parse_ms": 0.15,
+      "path": [
+        "V64",
+        "U2",
+        "V83",
+        "V72",
+        "V51",
+        "V25",
+        "V36",
+        "V29",
+        "V79",
+        "V89",
+        "V85"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "V85",
+        "fast": false,
+        "ground": false,
+        "intent": "Infotainment",
+        "limits": {},
+        "mode": "Hybrid",
+        "model": null,
+        "operators": {},
+        "phrases": {},
+        "scenario": "High",
+        "source": "V64",
+        "strict": [],
+        "via": "U2"
+      },
+      "route_id": "1d693e98ee5d59ea",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:41.066573+00:00"
+    }
+  },
+  {
+    "prompt": "Send a collision warning from V3 to V47 with PDR \u2265 90%.",
+    "floor": false,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 621.92,
+      "edges": [
+        {
+          "ber": 3.71396067288206e-40,
+          "blockage": 0.0,
+          "delay": 1.598139552061134,
+          "gate": 0.9999975660509777,
+          "link": "RF",
+          "outage": 0.0376596971431122,
+          "throughput": 7.562399999999999,
+          "u": "V3",
+          "v": "V25"
+        },
+        {
+          "ber": 1.3223983621896192e-51,
+          "blockage": 0.0,
+          "delay": 1.7021520618776032,
+          "gate": 0.9999951433864717,
+          "link": "RF",
+          "outage": 0.0290854160244043,
+          "throughput": 7.069199999999999,
+          "u": "V25",
+          "v": "V47"
+        }
+      ],
+      "initial": {
+        "checks": {
+          "ber": true,
+          "delay": true,
+          "hops": true,
+          "pdr": false,
+          "throughput": true
+        },
+        "metrics": {
+          "ber": 1.347197231549302e-07,
+          "delay_ms": 1.650989999321682,
+          "hops": 1,
+          "jitter_ms": 0.0,
+          "pdr": 0.7762445869288451,
+          "throughput_mbps": 7.233599999999999
+        },
+        "path": [
+          "V3",
+          "V47"
+        ]
+      },
+      "limits": {
+        "ber": 1e-06,
+        "delay": 10,
+        "hops": 102,
+        "pdr": 0.9,
+        "throughput": 1.0
+      },
+      "method": "Constrained search \u00b7 gated AHP cost",
+      "metrics": {
+        "ber": 0.0,
+        "delay_ms": 3.300291613938737,
+        "hops": 2,
+        "jitter_ms": 0.05200625490823463,
+        "pdr": 0.934350234791244,
+        "throughput_mbps": 7.069199999999999,
+        "utility": 0.9581669298929884
+      },
+      "parse_ms": 0.78,
+      "path": [
+        "V3",
+        "V25",
+        "V47"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "V47",
+        "fast": false,
+        "ground": false,
+        "intent": "Safety",
+        "limits": {
+          "pdr": 0.9
+        },
+        "mode": "Hybrid",
+        "model": null,
+        "operators": {
+          "pdr": ">="
+        },
+        "phrases": {
+          "pdr": "pdr \u2265 90%"
+        },
+        "scenario": "High",
+        "source": "V3",
+        "strict": [],
+        "via": null
+      },
+      "route_id": "e30edc0d8dde8598",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:41.691269+00:00"
+    }
+  },
+  {
+    "prompt": "Send an ambulance alert from V22 to V99 in high congestion, PDR \u2265 90%.",
+    "floor": false,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 634.2,
+      "edges": [
+        {
+          "ber": 3.472135870213745e-58,
+          "blockage": 0.0,
+          "delay": 1.730687585393775,
+          "gate": 0.9999645986721746,
+          "link": "RF",
+          "outage": 0.0257168068738707,
+          "throughput": 6.904799999999999,
+          "u": "V22",
+          "v": "V86"
+        },
+        {
+          "ber": 3.444410478395772e-60,
+          "blockage": 0.0,
+          "delay": 1.538976820817826,
+          "gate": 0.9999769034364995,
+          "link": "RF",
+          "outage": 0.024840642419189,
+          "throughput": 7.726799999999998,
+          "u": "V86",
+          "v": "V45"
+        },
+        {
+          "ber": 0.0,
+          "blockage": 0.0,
+          "delay": 2.1557913407082525,
+          "gate": 0.9998150886146552,
+          "link": "RF",
+          "outage": 0.0011085610301559,
+          "throughput": 5.589599999999999,
+          "u": "V45",
+          "v": "V99"
+        }
+      ],
+      "initial": {
+        "checks": {
+          "ber": true,
+          "delay": true,
+          "hops": true,
+          "pdr": false,
+          "throughput": true
+        },
+        "metrics": {
+          "ber": 3.1882828487317383e-06,
+          "delay_ms": 3.3503551536727247,
+          "hops": 2,
+          "jitter_ms": 0.11885636926189036,
+          "pdr": 0.7039048072249542,
+          "throughput_mbps": 6.740399999999999
+        },
+        "path": [
+          "V22",
+          "V74",
+          "V99"
+        ]
+      },
+      "limits": {
+        "ber": 1e-05,
+        "delay": 20,
+        "hops": 102,
+        "pdr": 0.9,
+        "throughput": 1.0
+      },
+      "method": "Constrained search \u00b7 gated AHP cost",
+      "metrics": {
+        "ber": 0.0,
+        "delay_ms": 5.425455746919853,
+        "hops": 3,
+        "jitter_ms": 0.25775232987079827,
+        "pdr": 0.9490281495253934,
+        "throughput_mbps": 5.589599999999999,
+        "utility": 0.9548501763035357
+      },
+      "parse_ms": 0.32,
+      "path": [
+        "V22",
+        "V86",
+        "V45",
+        "V99"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "V99",
+        "fast": false,
+        "ground": false,
+        "intent": "Emergency",
+        "limits": {
+          "pdr": 0.9
+        },
+        "mode": "Hybrid",
+        "model": null,
+        "operators": {
+          "pdr": ">="
+        },
+        "phrases": {
+          "pdr": "pdr \u2265 90%"
+        },
+        "scenario": "High",
+        "source": "V22",
+        "strict": [],
+        "via": null
+      },
+      "route_id": "804738bcd3092d11",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:42.327167+00:00"
+    }
+  },
+  {
+    "prompt": "Report battery readings from V11 to U3 in light traffic.",
+    "floor": false,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 589.38,
+      "edges": [
+        {
+          "ber": 0.0,
+          "blockage": 0.0036194034023476,
+          "delay": 0.2277921595057133,
+          "gate": 0.9672348980690487,
+          "link": "VLC",
+          "outage": 0.0,
+          "throughput": 51.177029747186324,
+          "u": "V11",
+          "v": "V81"
+        },
+        {
+          "ber": 4.678590660875247e-10,
+          "blockage": 0.0,
+          "delay": 1.5552128670162002,
+          "gate": 0.9999478373982118,
+          "link": "RF",
+          "outage": 0.1638256895016536,
+          "throughput": 7.808999999999998,
+          "u": "V81",
+          "v": "U2"
+        },
+        {
+          "ber": 3.367500650065846e-45,
+          "blockage": 0.0,
+          "delay": 1.6265153629895437,
+          "gate": 0.9999942634561394,
+          "link": "RF",
+          "outage": 0.0333331954305621,
+          "throughput": 7.397999999999999,
+          "u": "U2",
+          "v": "U3"
+        }
+      ],
+      "limits": {
+        "ber": 0.0001,
+        "delay": 100,
+        "hops": 102,
+        "pdr": 0.0,
+        "throughput": 1.0
+      },
+      "method": "Manuscript \u00b7 gated AHP and Dijkstra",
+      "metrics": {
+        "ber": 4.678590848072872e-10,
+        "delay_ms": 3.4095203895114574,
+        "hops": 3,
+        "jitter_ms": 0.643217293561026,
+        "pdr": 0.8083019487924894,
+        "throughput_mbps": 7.397999999999999,
+        "utility": 0.9560326196926782
+      },
+      "parse_ms": 0.27,
+      "path": [
+        "V11",
+        "V81",
+        "U2",
+        "U3"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "U3",
+        "fast": false,
+        "ground": false,
+        "intent": "Telemetry",
+        "limits": {},
+        "mode": "Hybrid",
+        "model": null,
+        "operators": {},
+        "phrases": {},
+        "scenario": "Low",
+        "source": "V11",
+        "strict": [],
+        "via": null
+      },
+      "route_id": "edd125e4b0237d2c",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:42.918576+00:00"
+    }
+  },
+  {
+    "prompt": "Send a safety alert from vehicle 3 to vehicle 47 in medium congestion RF only",
+    "floor": false,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 517.06,
+      "edges": [
+        {
+          "ber": 3.71396067288206e-40,
+          "blockage": 0.0,
+          "delay": 1.6645624133402748,
+          "gate": 0.9999901443604463,
+          "link": "RF",
+          "outage": 0.0376596971431122,
+          "throughput": 7.192499999999999,
+          "u": "V3",
+          "v": "V25"
+        },
+        {
+          "ber": 1.3223983621896192e-51,
+          "blockage": 0.0,
+          "delay": 1.5511355773985374,
+          "gate": 0.9999956431004161,
+          "link": "RF",
+          "outage": 0.0290854160244043,
+          "throughput": 7.808999999999998,
+          "u": "V25",
+          "v": "V47"
+        }
+      ],
+      "limits": {
+        "ber": 1e-06,
+        "delay": 10,
+        "hops": 102,
+        "pdr": 0.0,
+        "throughput": 1.0
+      },
+      "method": "Constrained search \u00b7 gated AHP cost",
+      "metrics": {
+        "ber": 0.0,
+        "delay_ms": 3.2156979907388124,
+        "hops": 2,
+        "jitter_ms": 0.05671341797086871,
+        "pdr": 0.934350234791244,
+        "throughput_mbps": 7.192499999999999,
+        "utility": 0.95080313507374
+      },
+      "parse_ms": 0.14,
+      "path": [
+        "V3",
+        "V25",
+        "V47"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "V47",
+        "fast": false,
+        "ground": false,
+        "intent": "Safety",
+        "limits": {},
+        "mode": "RF",
+        "model": null,
+        "operators": {},
+        "phrases": {},
+        "scenario": "Medium",
+        "source": "V3",
+        "strict": [],
+        "via": null
+      },
+      "route_id": "d071f34da3a84544",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:43.436442+00:00"
+    }
+  },
+  {
+    "prompt": "Find the lowest latency route V03 to V47 for video, latency < 100 ms, throughput >= 100000 bps, hop count <= 12.",
+    "floor": false,
+    "result": {
+      "checks": {
+        "ber": true,
+        "delay": true,
+        "hops": true,
+        "pdr": true,
+        "throughput": true
+      },
+      "compute_ms": 159.77,
+      "edges": [
+        {
+          "ber": 1.3471972314929213e-07,
+          "blockage": 0.0,
+          "delay": 1.650989999321682,
+          "gate": 0.998534660115089,
+          "link": "RF",
+          "outage": 0.2237554130711549,
+          "throughput": 7.233599999999999,
+          "u": "V3",
+          "v": "V47"
+        }
+      ],
+      "limits": {
+        "ber": 0.001,
+        "delay": 100.0,
+        "hops": 12.0,
+        "pdr": 0.0,
+        "throughput": 5.0
+      },
+      "method": "Constrained search \u00b7 minimum delay",
+      "metrics": {
+        "ber": 1.347197231549302e-07,
+        "delay_ms": 1.650989999321682,
+        "hops": 1,
+        "jitter_ms": 0.0,
+        "pdr": 0.7762445869288451,
+        "throughput_mbps": 7.233599999999999,
+        "utility": 0.5524167658424622
+      },
+      "parse_ms": 0.23,
+      "path": [
+        "V3",
+        "V47"
+      ],
+      "request": {
+        "backend": "Local rules",
+        "both": false,
+        "destination": "V47",
+        "fast": true,
+        "ground": false,
+        "intent": "Infotainment",
+        "limits": {
+          "delay": 100.0,
+          "hops": 12.0,
+          "throughput": 0.1
+        },
+        "mode": "Hybrid",
+        "model": null,
+        "operators": {
+          "delay": "<",
+          "hops": "<=",
+          "throughput": ">="
+        },
+        "phrases": {
+          "delay": "< 100 ms",
+          "hops": "hop count <= 12",
+          "throughput": ">= 100000 bps"
+        },
+        "scenario": "High",
+        "source": "V3",
+        "strict": [
+          "delay"
+        ],
+        "via": null
+      },
+      "route_id": "9c9c73cd12cb9f57",
+      "snapshot": "40b438571854747f587d4904a0b579d158bd3a21a4d3d94fb9136224e74b1e0e",
+      "status": "ok",
+      "timestamp": "2026-12-25T12:01:43.598138+00:00"
+    }
+  }
+]

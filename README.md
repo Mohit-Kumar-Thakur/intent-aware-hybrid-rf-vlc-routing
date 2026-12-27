@@ -1,0 +1,114 @@
+# Intent-aware routing for hybrid RF/VLC vehicle and UAV networks
+
+Enter a request such as **“Stream video from V64 to V85 via U2 in high congestion.”** Review the service and limits, then inspect the route, the radio or optical interface used at each hop, and the effect of blocking a link. The local browser app uses a fixed network of 100 vehicles and three UAVs.
+
+[Workflow diagram](docs/flowchart.png) · [Route output](docs/result.png) · [Packet study and plots](docs/packet-study.pdf) · [Comparison code](Routing_Study/PacketStudy/baselines.py) · [Results](#reference-results)
+
+![Request and review screens for a video stream via UAV U2](docs/reviewed.png)
+
+## Quick start
+
+Use 64-bit Python 3.12. Run these commands from a terminal. The Python environment, app and reference data are local. The first setup downloads packages and about 91 MB of model files. No API key is needed.
+
+```sh
+git clone https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing.git
+cd intent-aware-hybrid-rf-vlc-routing
+python -m venv .venv
+```
+
+Activate the environment with the command for your shell.
+
+| Shell | Command |
+|---|---|
+| Windows PowerShell | `.\.venv\Scripts\Activate.ps1` |
+| Windows Command Prompt | `.venv\Scripts\activate.bat` |
+| Linux or macOS | `source .venv/bin/activate` |
+
+Use `py -3.12` or `python3.12` in place of the initial `python` if necessary. From the repository root, run
+
+```sh
+python -m pip install -r requirements.txt
+python Manuscript_Router/fetch_model.py
+python Manuscript_Router/server.py
+```
+
+Open [localhost on port 8765](http://127.0.0.1:8765/). Use **Review request** to check the inferred class and limits, then **Find route**. The first inference loads MiniLM. Use **Save result** to export a JSON record. Press Ctrl+C in the terminal to stop the server.
+
+On Windows the optional [Setup.cmd](Manuscript_Router/Setup.cmd) creates an app-only environment and launches the interface. [Launch.cmd](Manuscript_Router/Launch.cmd) opens it on later visits. Use the root installation above for all experiments.
+
+### Try the video case
+
+1. Run the default video request with the 90% delivery checkbox clear. The manuscript policy returns V64 → U2 → V90 → V79 → V89 → V85.
+2. Enable **Require PDR ≥ 90%**, review and search again. The original route misses the estimated delivery floor. The constrained search returns ten hops, using RF to U2 and VLC for the remaining hops.
+3. Choose **Block U2 → V83**. The engine starts again at V64 and returns an eight-hop path through U2 and V41. [See the rerouting screen](docs/blocked.png).
+
+For a saved result, replace the last argument in `python Manuscript_Router/replay.py Manuscript_Router/demo_result.json` with the path to the JSON export. Replay checks the route, link records, constraints and metrics against the local snapshot.
+
+## Reproduce the experiments
+
+Use the activated environment and the repository root. Packet simulations require a C++14 compiler on PATH. The default is `g++`. Set `CXX` to an alternative compiler executable if needed. The reference toolchain was Windows, Python 3.12 and MinGW GCC 6.3.0. Random draws can differ across C++ standard libraries.
+
+| Command | What runs |
+|---|---|
+| `python reproduce.py check` | Test seven routes, validation failures, held-out MLP counts, semantic inference, mixed interfaces, optical blockage and replay. |
+| `python reproduce.py plots` | Audit stored packet counters, analyze saved prompt results and rebuild 12 benchmark and 15 simulation figures. No compiler or MiniLM download required. |
+| `python reproduce.py replay` | Compile the simulator, run four controlled cases, replay both packet studies, compare counters and regenerate figures. |
+| `python reproduce.py all` | Regenerate prompts, score MiniLM and rules, solve routes, rebuild protocol comparisons, run packet experiments and export plots with the included MLP checkpoint. |
+| `python reproduce.py train` | Train three structured intent MLPs and twelve link reliability MLPs from the six supplied data files. |
+| `python reproduce.py all --retrain` | Train first, then run the entire comparison with the rebuilt checkpoint. |
+
+Each command prints a fresh `runs/<task>-<id>/` directory. Follow the same relative paths as the reference files below inside that directory. The scripts write candidate results there and preserve the checked-in reference files. The training output is `Manuscript_Router/models/rebuilt.joblib` and `validation.json`. Allow extra time for training and route enumeration. The runner verifies input hashes, packet accounting and the detailed trace. It reports whether the counters match the reference after line-ending normalization.
+
+For a minimal packet replay, copy [sim.cpp](Routing_Study/PacketStudy/sim.cpp) and [events.in](Routing_Study/PacketStudy/events.in) into an empty folder, compile with `g++ -O3 -std=c++14 sim.cpp -o packet` and run `./packet` or `.\packet.exe` in that folder. This writes `sim_counts.csv` and `trace.csv` using only the C++ standard library.
+
+## Reference results
+
+### Language and routing
+
+The benchmark contains 100 constructed service descriptions in four prompt formats and 100 extra challenges. Authors knew the parsing rules. These results measure performance on the supplied examples. [Prompts](Routing_Study/Benchmark/prompts.csv) · [Counts and intervals](Routing_Study/Benchmark/performance.csv) · [Per-request outcomes](Routing_Study/Benchmark/per_request.csv) · [Failure cases](Routing_Study/Benchmark/failures.csv)
+
+| Task | Correct / 400 | Rate |
+|---|---:|---:|
+| Nearest class from MiniLM, forced choice | 363 | 90.75% |
+| Exact fields with MiniLM and rules | 324 | 81.00% |
+| Complete request with rules alone | 233 | 58.25% |
+| Complete request with MiniLM and rules | 315 | 78.75% |
+| Original policy with known fields | 245 | 61.25% |
+| Extended routing with known fields | 390 | 97.50% |
+
+A complete request requires correct interpretation and a compliant route on the first attempt. The language benchmark counted 75 deferrals among the 85 failed service requests. Of 50 vague requests, 25 were misclassified as emergencies. All 50 impossible requests were rejected. On 162 successful reference routes with optical links, removing the first VLC hop produced 160 compliant recomputations from the source.
+
+### Simulated packets
+
+The hybrid study supplies known traffic classes and uses 40 endpoint pairs × 4 services × 3 loads × 20 seeds. Each method receives 3.6 million packets. Packet delivery ratio (PDR) counts eventual arrivals. On-time delivery uses all offered packets and class deadlines of 10, 20, 200 and 100 ms for Safety, Emergency, Infotainment and Telemetry. Delay covers delivered packets. Goodput counts payload received in the one-second injection window. [Hybrid counters](Routing_Study/PacketStudy/main_summary.csv) · [RF-only counters](Routing_Study/PacketStudy/rf_summary.csv)
+
+| Hybrid method | PDR | On time | Delay (ms) | Goodput (Mbps) |
+|---|---:|---:|---:|---:|
+| GPSR-CB | 84.41% | 82.74% | 9.03 | 2.51 |
+| CLGR (AHP–TOPSIS) | 85.69% | 83.56% | 9.94 | 2.54 |
+| AHP only | 90.27% | 88.93% | 6.11 | 2.69 |
+| ML only | 87.41% | 85.53% | 10.55 | 2.59 |
+| Proposed Framework | 94.39% | 88.09% | 10.71 | 2.80 |
+
+The RF-only workload tests 900 vehicle requests on a common filtered graph. PDR was 71.69% for the Proposed Framework, 81.60% for GPSR-CB, 81.69% for CLGR, 83.12% for DPCI-GPSR, 82.16–82.29% for the two VANET-GPSR+ heading assumptions and 71.45% for NWRCA*. The experiment uses local static adaptations of the published algorithms. The implementation omits mobility, live neighbor updates, control traffic and radio interference. See the [assumptions, papers and protocol differences](Routing_Study/PacketStudy/README.md).
+
+**The app displays planning estimates.** In the video example the ten-hop and eight-hop paths each showed 92.83% estimated delivery. The simulator delivered 9,728 and 11,491 of 15,000 packets respectively (64.85% and 76.61%). Full queues accounted for most losses. [Video preparation](Routing_Study/Video/prepare.py) · [Video counters](Routing_Study/Video/sim_counts.csv)
+
+## How it works
+
+1. [MiniLM](Manuscript_Router/local_model.py) matches an English request against eight descriptions per class. [Parsing rules](Manuscript_Router/language.py) extract endpoints, one optional UAV waypoint and [service constraints](Manuscript_Router/constraints.py). The user reviews the interpretation.
+2. The confirmed class and congestion level select one of twelve MLP gates. A score of at least 0.5 and a class-specific optical blockage check determine which links qualify. The original structured Stage 1 model is evaluated offline.
+3. [Routing policies](Manuscript_Router/paper.py) use a low-delay shortcut or analytic hierarchy process (AHP) weights and Dijkstra search. The [engine](Manuscript_Router/engine.py) checks all requirements and can retry with bounded path search. Reaching its search limit leaves feasibility unresolved.
+4. [Benchmark](Routing_Study/Benchmark/README.md) compares the language and routing pipelines. [Protocol code](Routing_Study/Benchmark/protocols.py) implements the matched RF controls. [Hybrid baselines](Routing_Study/PacketStudy/baselines.py) and [RF matching](Routing_Study/PacketStudy/matched.py) feed the [event schedule](Routing_Study/PacketStudy/schedule.py). The simulator models finite queues, background traffic, sampled errors and two retries per hop. [Measurement](Routing_Study/PacketStudy/measure.py) and [plotting](Routing_Study/PacketStudy/plots.py) use the resulting counters.
+
+### Earlier structured routing pilot
+
+The [pilot](Routing_Study/Pilot) contains 240 unrestricted requests and 120 requests via U2, each evaluated with four policies. These use planning estimates. Run `python Routing_Study/Pilot/audit.py` from the repository root to verify the 1,440 archived rows. For a new pilot in a separate checkout, run `python Routing_Study/Pilot/paired_pilot.py` followed by `python Routing_Study/Pilot/via_u2.py`. These scripts replace their local CSVs.
+
+## Data, models and licensing
+
+- Project code uses the [MIT license](LICENSE). The six [generated files](Manuscript_Router/data) retain the original [CC BY 4.0 notice](LICENSE-DATA). See the [data dictionary](docs/DATA_DICTIONARY.md). Credit the authors listed in the license and cite the [TIHAN C-V2X source](https://doi.org/10.21227/f2kd-9g03) when using the calibration.
+- The [archived notebooks](notebooks) document the earlier pipeline, including AODV and DSDV. Outputs were cleared and file lookup was adapted. To explore them, install `jupyterlab` in the environment and run `jupyter lab notebooks`. Notebook 01 needs a separately obtained `FinalV2V_Dataset.csv` in that folder. Its historical propagation fit differs from the frozen calibration. It writes to `generated_datasets/`. The current experiments use the included graph and fitted parameters. Notebook 02 skips its optional raw-data plot when the field file is absent.
+- The included [MLP checkpoint](Manuscript_Router/models) was reconstructed from the archived training procedure. Only load joblib files from a trusted source. [Training](Manuscript_Router/fit.py) and [validation](Manuscript_Router/models/validation.json) include shared holdout checks. The graph is static and all congestion levels use related links.
+- The sentence encoder is [all-MiniLM-L6-v2 at revision c9745ed](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/c9745ed1d9f207416be6d2e6f8de32d1f16199bf). Setup verifies the [download hashes](Manuscript_Router/models/encoder.json) and stores the files locally. See the [Apache 2.0 license](LICENSE-MiniLM). On an offline machine, copy the verified `Manuscript_Router/models/all-MiniLM-L6-v2/` directory from a prepared install.
+

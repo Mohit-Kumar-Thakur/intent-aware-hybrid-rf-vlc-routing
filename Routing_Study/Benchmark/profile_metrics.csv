@@ -1,0 +1,7 @@
+,nearest_correct,nearest_correct,nearest_correct,mini_correct,mini_correct,mini_correct,rules_correct,rules_correct,rules_correct,app_correct,app_correct,app_correct,app_exact,app_exact,app_exact,rules_e2e,rules_e2e,rules_e2e,app_e2e,app_e2e,app_e2e,oracle,oracle,oracle,Original,Original,Original,Delay,Delay,Delay
+,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean,sum,count,mean
+profile,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+Basic,91,100,0.91,82,100,0.82,60,100,0.6,88,100,0.88,88.0,100,0.88,60.0,100,0.6,88.0,100,0.88,100.0,100,1.0,97.0,100,0.97,100.0,100,1.0
+Delivery,91,100,0.91,60,100,0.6,60,100,0.6,77,100,0.77,77.0,100,0.77,60.0,100,0.6,77.0,100,0.77,100.0,100,1.0,67.0,100,0.67,100.0,100,1.0
+Relay,93,100,0.93,74,100,0.74,60,100,0.6,81,100,0.81,81.0,100,0.81,53.0,100,0.53,72.0,100,0.72,90.0,100,0.9,17.0,100,0.17,82.0,100,0.82
+Strict,88,100,0.88,70,100,0.7,60,100,0.6,78,100,0.78,78.0,100,0.78,60.0,100,0.6,78.0,100,0.78,100.0,100,1.0,64.0,100,0.64,100.0,100,1.0

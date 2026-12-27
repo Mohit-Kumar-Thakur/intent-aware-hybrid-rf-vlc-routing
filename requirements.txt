@@ -1,0 +1,4 @@
+-r Manuscript_Router/requirements.txt
+matplotlib==3.10.7
+tokenizers==0.22.2
+safetensors==0.7.0

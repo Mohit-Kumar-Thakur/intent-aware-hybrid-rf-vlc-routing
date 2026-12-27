@@ -1,0 +1,104 @@
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig06_CDF.pdf}
+\caption{High congestion. Empirical CDFs of per-request mean packet delay and delivered goodput. Delay requires at least one received packet. Goodput includes all 160 requests per method, including zeros. Protocol labels denote local adaptations.}
+\label{fig:packet6}
+\end{figure*}
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig07_Boxplots.pdf}
+\caption{High congestion. The boxes show the median and interquartile range. Whiskers extend to 1.5 times the IQR. Circles denote observations beyond the whiskers. Protocol labels denote local adaptations.}
+\label{fig:packet7}
+\end{figure*}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig08_Technology.pdf}
+\caption{Share of simulated hop transmission attempts under high congestion for the Proposed Framework. Counts include retransmissions. A packet can occupy more than one hop.}
+\label{fig:packet8}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig09_Safety.pdf}
+\caption{Safety. Mean packet delay from generation until successful destination reception, including queueing and retransmissions. Undelivered packets contribute to loss counts. Protocol labels denote local adaptations.}
+\label{fig:packet9}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig10_Emergency.pdf}
+\caption{Emergency. Mean end-to-end delay of delivered packets. All methods receive the same arrivals and background load for a given seed. Protocol labels denote local adaptations.}
+\label{fig:packet10}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig11_Infotainment.pdf}
+\caption{Infotainment. Delivered payload within the one-second observation window, averaged over all requests and seeds. The offered payload rate is 6 Mbps. Protocol labels denote local adaptations.}
+\label{fig:packet11}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig12_Telemetry.pdf}
+\caption{Telemetry. Simulated pre-discard bit errors divided by tested bits on non-outage hop attempts. The axis is linear near zero and logarithmic above 10$^{-6}$. Zero means no errors were counted in the finite run. Protocol labels denote local adaptations.}
+\label{fig:packet12}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig13_Safety_weight.pdf}
+\caption{Safety. Delay weight versus the fraction of packets delivered within 10 ms. The gated AHP stage is isolated before constrained retry. Shading gives one standard deviation across 20 seeds.}
+\label{fig:packet13}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig14_Emergency_weight.pdf}
+\caption{Emergency. Delay weight versus the fraction of packets delivered within 20 ms. The gated AHP stage is isolated before constrained retry. Shading gives one standard deviation across 20 seeds.}
+\label{fig:packet14}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig15_Infotainment_weight.pdf}
+\caption{Infotainment. Throughput weight versus the fraction arriving within 200 ms. The gated AHP stage is isolated before constrained retry. Shading gives one standard deviation across 20 seeds.}
+\label{fig:packet15}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig16_Telemetry_weight.pdf}
+\caption{Telemetry. BER weight versus the fraction arriving within 100 ms. The gated AHP stage is isolated before constrained retry. Shading gives one standard deviation across 20 seeds.}
+\label{fig:packet16}
+\end{figure}
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig17_Blockage.pdf}
+\caption{High congestion. Varying the optical eligibility threshold in the gated AHP stage changes on-time delivery, the share of VLC attempts and mean delivered delay. Vertical lines mark the class defaults.}
+\label{fig:packet17}
+\end{figure*}
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig18_Route.pdf}
+\caption{High-congestion video from V64 to V85 through U2. GPSR-CB and CLGR share the two-hop route. The Proposed Framework uses five hops. Solid lines denote RF and dashed lines denote VLC. Positions are schematic.}
+\label{fig:packet18}
+\end{figure*}
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig19_Delivery.pdf}
+\caption{Delivery by congestion level. PDR counts all arrivals after draining the queues. On-time delivery counts arrivals within each class deadline. Both use all generated packets as the denominator. Protocol labels denote local adaptations.}
+\label{fig:packet19}
+\end{figure*}
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Fig20_RF.pdf}
+\caption{RF-only simulation on 900 matched vehicle requests. The bars show delivery and mean delay by endpoint separation. All policy names denote local forwarding adaptations on the same filtered graph. Protocol labels denote local adaptations.}
+\label{fig:packet20}
+\end{figure*}
