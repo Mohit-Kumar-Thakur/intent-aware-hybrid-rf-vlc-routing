@@ -1,10 +1,47 @@
 # Intent-aware routing for hybrid RF/VLC vehicle and UAV networks
 
-Enter a request such as **“Stream video from V64 to V85 via U2 in high congestion.”** Review the service and limits, then inspect the route, the radio or optical interface used at each hop, and the effect of blocking a link. The local browser app uses a fixed network of 100 vehicles and three UAVs.
+[**Open the interactive explorer ↗**](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/) · [Quick start](#quick-start) · [Results](#reference-results) · [Simulation report](docs/packet-study.pdf)
 
-[Workflow diagram](docs/flowchart.png) · [Route output](docs/result.png) · [Packet study and plots](docs/packet-study.pdf) · [Comparison code](Routing_Study/PacketStudy/baselines.py) · [Results](#reference-results)
+Follow a video stream from vehicle V64 to V85 through UAV U2. Compare the original path, a stricter delivery requirement and a reroute after an optical link fails. The animation shows hop order. The numbers come from 15,000 simulated packets per route.
 
-![Request and review screens for a video stream via UAV U2](docs/reviewed.png)
+[![Replay three RF and VLC routes through UAV U2](docs/routes.gif)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#replay)
+
+## Explore the experiments
+
+Select a preview to open the interactive chart. The explorer uses saved results and runs in a browser without installing Python.
+
+| [Compare protocols ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#compare) | [Inspect 40 vehicle pairs ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#pairs) |
+| --- | --- |
+| [![Hybrid and RF-only comparisons with packet outcomes](docs/compare.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#compare) | [![Deadline delivery heatmap and a selected route](docs/pairs.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#pairs) |
+| Filter by load, service or distance. Select a method to inspect losses and transmission attempts. | Pick a square to see the route, link technologies and missed deadlines. |
+| [**Change routing weights ↗**](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#sweep) | [**Explore 400 MiniLM prompts ↗**](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#language) |
+| [![Weight and blockage sensitivity curves](docs/sweep.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#sweep) | [![Intent confusion matrix with a prompt example](docs/language.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#language) |
+| Move the slider across the simulated AHP weights or optical blockage thresholds. | Switch classifiers, filter the wording and open a matrix cell to read individual prompts. |
+
+<details>
+<summary><b>See the natural-language router and workflow</b></summary>
+
+The local browser app uses a fixed network of 100 vehicles and three UAVs. Try **“Stream video from V64 to V85 via U2 in high congestion.”** Review the detected service and limits before confirming the route.
+
+![Request review screen](docs/reviewed.png)
+
+[Workflow diagram](docs/flowchart.png) · [Route output](docs/result.png) · [After optical blockage](docs/blocked.png) · [Comparison code](Routing_Study/PacketStudy/baselines.py)
+
+</details>
+
+<details>
+<summary><b>Run the explorer offline or update the charts</b></summary>
+
+Open [docs/index.html](docs/index.html) in a browser from a local clone. The explorer reads [study.js](docs/study.js), a compact bundle of the repository's simulation and prompt records. After updating the source CSVs or event schedules, regenerate the bundle from the repository root.
+
+```sh
+python tools/build_explorer.py
+python tools/build_explorer.py --check
+```
+
+To refresh the README images, install [FFmpeg](https://ffmpeg.org/) on PATH, then run `python -m pip install playwright`, `python -m playwright install chromium` and `python tools/render_previews.py`. Commit the regenerated files with their source changes. GitHub Pages publishes the `docs/` folder from the main branch.
+
+</details>
 
 ## Quick start
 
