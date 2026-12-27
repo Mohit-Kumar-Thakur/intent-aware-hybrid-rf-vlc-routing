@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Replay three simulated vehicle and UAV routes, compare RF/VLC protocols, explore sensitivity sweeps and inspect 400 MiniLM prompt tests.">
+<title>Hybrid routing explorer · RF / VLC</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="study.js"></script>
+<script defer src="road.js"></script>
+<script defer src="explorer.js"></script>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+  <a class="logo" href="#replay"><span aria-hidden="true">◈</span> RF / VLC</a>
+  <div class="navlinks"><a href="#replay">Route replay</a><a href="#compare">Protocols</a><a href="#pairs">Pairs</a><a href="#sweep">Sensitivity</a><a href="#language">MiniLM</a></div>
+  <a class="repo" href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="wrap" id="replay">
+  <div class="heading"><div><div class="kicker">Vehicle + UAV networks</div><h1>Hybrid routing explorer</h1></div>
+  <a href="packet-study.pdf" class="file">Simulation report ↗</a></div>
+  <div class="stage">
+    <div class="stage-head">
+      <div><div class="micro">Video stream · High congestion</div><h2>V64 <span>→</span> U2 <span>→</span> V85</h2></div>
+      <div class="seg" id="path" aria-label="Route" role="group">
+        <button>Original</button><button>90% PDR floor</button><button>Block U2 → V83</button>
+      </div>
+    </div>
+    <div class="scenery"><canvas id="road" aria-label="Animated schematic of the selected route" role="img"></canvas></div>
+    <div class="stage-foot"><div id="legend"><span class="rf">●</span> Radio (RF) <span class="vlc">●</span> Light (VLC)</div>
+    <span id="travel"></span><button id="animate">Pause motion</button></div>
+    <div id="stats" aria-live="polite"></div>
+  </div>
+  <div id="pathText"></div>
+  <p class="muted">The 90% floor applies to estimated packet delivery during route selection. The replay reports simulated results from 15,000 video packets per route, including queue losses and retries.</p>
+  <div class="panel">
+    <div class="row"><div><h3>Packet trace</h3><div class="muted" id="seed"></div></div>
+      <div class="key"><i></i>Received <i></i>Queue full <i></i>Retry limit</div>
+    </div>
+    <div id="trace"><canvas id="strip" role="img" aria-label="Packet outcomes in injection order"></canvas><span id="needle"></span></div>
+    <div class="controls"><button id="prev" aria-label="Previous packet">←</button><input id="packet" aria-label="Packet number" type="range" min="0" max="749" value="0"><button id="next" aria-label="Next packet">→</button></div>
+    <div id="event" aria-live="polite"></div>
+    <p class="muted">Select a packet to see its final hop and elapsed time. The route animation shows hop order at a fixed pace. The summary pools 20 seeds.</p>
+  </div>
+</section>
+<section class="wrap" id="compare">
+  <div class="kicker">Packet simulation</div><h2>Compare routing protocols</h2>
+  <p>Choose a workload and a metric. Select a method to inspect its packet losses.</p>
+  <div class="panel">
+    <div class="row"><div id="mode" class="seg" role="group" aria-label="Workload"><button>Hybrid RF/VLC</button><button>RF only</button></div>
+      <div class="filters">
+      <label>Metric<select id="metric"><option value="pdr">Delivery (%)</option><option value="ontime">On time (%)</option><option value="delay">Delay (ms)</option><option value="goodput">Goodput (Mbps)</option></select></label>
+      <label>Service<select id="service"></select></label>
+      <label>Load<select id="load"><option>All</option><option>Low</option><option>Medium</option><option>High</option></select></label>
+      <label hidden>Distance<select id="distance"><option value="All">All distances</option><option value="0–125">0–125 m</option><option value="125–250">125–250 m</option><option value=">250">Over 250 m</option></select></label></div>
+    </div>
+    <p id="basis" class="muted"></p><div id="bars"></div>
+    <div class="bottomrow"><div><h3 id="selected"></h3><div id="loss" role="img"></div><div id="lossList"></div></div>
+    <div id="mix"><h4>Transmission attempts</h4><div class="ring" id="ring"><strong></strong></div><div id="mixText"></div></div></div>
+    <details><summary>How these measurements work</summary>
+    <p>Delivery counts arrivals after queue drainage. On-time delivery uses all sent packets and a deadline of 10 ms for Safety, 20 ms for Emergency, 200 ms for Infotainment and 100 ms for Telemetry. Delay averages received packets. Goodput counts delivered payload during the one-second injection window. Attempts include retries.</p>
+    <p>Hybrid and RF-only use different request sets. All comparisons use local adaptations on a static graph. GPSR+ headings are assumed. The simulation omits mobility, control traffic and radio interference. <a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/tree/main/Routing_Study/PacketStudy">Read assumptions and sources ↗</a></p></details>
+  </div>
+</section>
+<section class="wrap" id="pairs">
+  <div class="kicker">40 vehicle pairs · 4 services · 3 loads</div><h2>Which routes meet the deadline?</h2>
+  <p>Each square represents one request across 20 seeds. Pick a square to see the selected path.</p>
+  <div class="panel">
+    <div class="row">
+      <div class="filters">
+        <label>Method<select id="policy"><option value="PF">Proposed Framework</option><option value="CB">GPSR-CB</option><option value="CLGR">CLGR (AHP–TOPSIS)</option><option value="ML">ML only</option><option value="AHP">AHP only</option></select></label>
+        <label>Load<select id="level"><option>High</option><option>Medium</option><option>Low</option></select></label>
+      </div>
+      <div class="scale">0% <span></span> 100% on time</div>
+    </div>
+    <div id="heat" aria-label="On-time delivery by pair number and service"></div>
+    <div class="cellInfo" aria-live="polite"><h3 id="pairSummary"></h3><div id="hops"></div><div id="counts"></div></div>
+    <p class="muted">Pair numbers follow the <a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/blob/main/Routing_Study/PacketStudy/table8.csv">endpoint list ↗</a>. Video and telemetry require UAVs U1, U2 and U3 for pairs 5, 19 and 31 respectively. An × marks an unconfirmed route.</p>
+  </div>
+</section>
+<section class="wrap" id="sweep">
+  <div class="kicker">Parameter experiments</div><h2>What changes delivery on time?</h2>
+  <div class="panel">
+    <div class="row"><div class="seg" id="experiment" role="group" aria-label="Parameter"><button>AHP weight</button><button>Blockage threshold</button></div>
+    <label>Service<select id="traffic"></select></label></div>
+    <div class="curve"><canvas id="curve" aria-label="On-time delivery by parameter value" role="img"></canvas></div>
+    <label class="scrub"><strong id="param"></strong><input type="range" id="step" min="0" max="6" value="3"></label>
+    <div id="values" aria-live="polite"></div><p class="muted" id="sweepNote"></p>
+  </div>
+</section>
+<section class="wrap" id="language">
+  <div class="kicker">Natural language</div><h2>Inside the MiniLM benchmark</h2>
+  <p>Inspect 400 constructed prompts. Select a cell to read the requests behind the count.</p>
+  <div class="panel">
+    <div class="row"><label>Classifier<select id="classifier"><option value="app">MiniLM + rules</option><option value="nearest">Nearest class</option><option value="mini">MiniLM with thresholds</option><option value="rules">Rules only</option></select></label>
+    <label>Wording<select id="kind"><option value="All">All prompts</option><option>Class named</option><option>Keyword</option><option>Paraphrase</option></select></label></div>
+    <div class="matrixLayout"><div><h3 id="score"></h3><div id="matrix"></div><p class="muted">Rows show requested intent. Columns show predicted intent. “Defer” means no class was selected.</p></div>
+      <div class="sample"><div class="micro" id="match"></div><blockquote id="example"></blockquote><div id="judgement"></div><div class="row"><button id="older" aria-label="Previous prompt">←</button><span id="pos"></span><button id="newer" aria-label="Next prompt">→</button></div></div>
+    </div>
+    <p class="muted">The matrix measures intent recognition. Full request success also requires correct fields and a compliant route. MiniLM with rules completed 315 of 400 requests (78.75%). <a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/tree/main/Routing_Study/Benchmark">Review benchmark design ↗</a></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap row"><span>Proposed Framework · Saved simulation results</span><a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/#quick-start">Run the natural-language router locally ↗</a></div></footer>
+</body>
+</html>
