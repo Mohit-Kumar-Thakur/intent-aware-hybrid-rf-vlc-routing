@@ -1,36 +1,52 @@
 *{box-sizing:border-box}
-:root{--ink:#14253a;--green:#00796e;--sea:#55f0d2;--orange:#ffb564;--border:#d8e1e4;--gray:#526575;--paper:#f5f8f8;--night:#101f34;scroll-behavior:smooth}
-body{font:16px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink);margin:0}
+:root{--ink:#061730;--green:#006b69;--sea:#56f6ea;--orange:#ffbe55;--border:#b6c4ca;--gray:#42536a;--paper:#fff8e9;--night:#061730;--red:#f4471c;scroll-behavior:smooth}
+body{font:16px/1.5 "Segoe UI",system-ui,sans-serif;background:radial-gradient(#071d3810 .8px,transparent 1px) 0 0 / 5px 5px,var(--paper);color:var(--ink);margin:0}
 .wrap{width:min(1120px,92%);margin:auto}
 a{color:var(--green);text-underline-offset:4px;font-weight:600}
 button,select,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--green)}
-button,select,.file{font-size:14px;border:1px solid var(--border);background:white;padding:9px 13px;border-radius:9px;font-weight:600}
+button,select,.file{font-size:14px;border:1px solid var(--border);background:white;padding:9px 13px;border-radius:5px;font-weight:650}
 button:hover,select:hover,.file:hover{border-color:#678390}
 :focus-visible{outline:3px solid #537cf6;outline-offset:3px}
 button:disabled{cursor:default;opacity:.45}
-header{background:white;border-bottom:1px solid var(--border)}
+header{background:var(--ink);border-bottom:4px solid var(--red)}
 nav,.navlinks,.heading,.stage-head,.stage-foot,.row,.controls,.filters,.seg,.key,.scrub,#values{display:flex;align-items:center;gap:14px}
 nav,.heading,.row,.stage-head,.stage-foot{justify-content:space-between}
-nav{height:72px}
+nav{height:60px}
 nav a,.file{text-decoration:none}
-nav a{font-size:14px;color:var(--ink)}
-.logo{font-weight:750;font-size:18px;letter-spacing:.03em;display:flex;gap:8px;align-items:center}
-.logo span{font-size:32px;color:var(--green)}
+nav a{font-size:14px;color:var(--paper)}
+.logo{font-style:italic;font-weight:950;font-size:20px;letter-spacing:-.03em;display:flex;gap:8px;align-items:center}
+.logo span{font-size:30px;color:var(--orange)}
 .navlinks{gap:30px}
-.navlinks a:hover,.repo{color:var(--green)}
-.heading{margin-bottom:24px}
+.navlinks a:hover,.repo{color:var(--sea)}
+.heading{margin-bottom:18px}
 main section.wrap{padding:48px 0 6px;scroll-margin-top:10px}
 h1,h2,h3,h4,blockquote,p{margin:0}
-h1,h2{font-size:clamp(30px,4vw,50px);line-height:1.13;letter-spacing:-.046em;font-weight:680}
+h1,h2{font-size:clamp(30px,4vw,46px);line-height:1.13;letter-spacing:-.046em;font-weight:850}
 h2{font-size:clamp(26px,3vw,37px)}
 h3{letter-spacing:-.024em;font-size:20px;font-weight:660}
 h4{font-size:14px}
 .kicker,.micro,dt{font:600 12px/1.4 Consolas,"Courier New",monospace;letter-spacing:.1em;text-transform:uppercase}
-.kicker{color:var(--green);margin-bottom:8px}
+.kicker{color:#943012;margin-bottom:7px;border-left:16px solid var(--red);padding-left:9px}
 p{color:var(--gray);margin-top:10px}
 .muted,summary,#pathText{color:var(--gray);font-size:14px}
-.stage,.panel{border-radius:20px;overflow:hidden}
-.stage{background:var(--night);color:white;box-shadow:0 10px 30px #11243b12}
+.stage,.panel,.duel,.cover{border:2px solid var(--ink);border-radius:5px;overflow:hidden;box-shadow:5px 5px var(--ink)}
+.stage{background:var(--night);color:white}
+.cover{margin-top:24px;box-shadow:5px 5px var(--red)}
+.cover img{display:block;width:100%;height:auto}
+main section#challenge{padding-top:32px}
+main section#replay{padding-top:20px}
+.duel{padding:20px 24px;background:white;display:grid;align-items:center;grid-template-columns:1fr auto;gap:15px 30px}
+.duel h2{font-size:clamp(21px,2vw,26px);letter-spacing:-.025em}
+.duel p{margin-top:6px;font-size:15px;max-width:80ch}
+.picks{display:flex;gap:8px}
+.picks button,.file,#nextDrop{border:2px solid var(--ink);border-radius:3px;color:var(--ink);box-shadow:2px 2px var(--ink);font-weight:750}
+.picks button{background:var(--orange);min-height:44px}
+.picks button:hover,.file:hover,#nextDrop:hover{background:var(--sea)}
+.picks button[aria-pressed=true]{background:var(--ink);color:var(--sea);box-shadow:2px 2px var(--red)}
+#verdict{grid-column:1/-1;padding:12px 16px;background:#e4faf7;border-left:4px solid var(--green)}
+#verdict:empty{display:none}
+#packets{scroll-margin-top:24px}
+#nextDrop{margin-top:14px;font-size:13px}
 .stage h2{font-size:30px;margin-top:4px;letter-spacing:-.03em}
 .stage h2 span{color:var(--sea);font-weight:400}
 .stage-head{padding:26px 30px 10px}
@@ -57,7 +73,7 @@ dt{color:#b3cdda;font-size:11px}
 dd{margin:3px 0 0;font-size:clamp(23px,3vw,34px);font-weight:650;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 dl:first-child dd{color:var(--sea)}
 #pathText{margin:15px 0 0;overflow-wrap:anywhere}
-.panel{padding:28px;background:white;border:1px solid var(--border);margin-top:20px}
+.panel{padding:28px;background:white;margin-top:20px}
 .key{font-size:13px;gap:6px}
 .key i,#lossList i,#values i{width:10px;height:10px;display:inline-block;border-radius:3px;margin-left:8px}
 .key i:nth-child(1){background:#008578}
@@ -105,6 +121,7 @@ blockquote{font-size:20px;line-height:1.4;letter-spacing:-.015em}
 .sample .row{margin-top:auto}
 footer{font-size:14px;padding:42px 0;color:var(--gray)}
 @media(max-width:850px){
+ .duel{grid-template-columns:1fr}
  .stage-head,.stage-foot{padding-left:19px;padding-right:19px}
  .stage-head{padding-top:19px}
  .seg button{padding:8px 9px;font-size:13px}
@@ -123,7 +140,11 @@ footer{font-size:14px;padding:42px 0;color:var(--gray)}
  .navlinks a{font-size:13px}
  main section.wrap{padding:30px 0 0}
  .heading{margin-bottom:15px;flex-wrap:wrap;gap:9px}
- .file{padding:0;border:none;background:none;font-size:13px}
+ .file{padding:0;border:none;background:none;font-size:13px;box-shadow:none;color:var(--green);text-decoration:underline}
+ .duel{padding:15px}
+ .cover{margin-top:14px}
+ .duel p{font-size:14px}
+ .picks button{flex:1;padding:7px 4px}
  .stage-head,.stage-foot,.panel{padding:15px}
  .stage h2{font-size:24px}
  .stage-foot,#animate{font-size:12px}
@@ -148,7 +169,7 @@ footer{font-size:14px;padding:42px 0;color:var(--gray)}
  .scrub{flex-wrap:wrap;gap:10px}
  .scrub input{min-width:100%}
  .curve{height:235px}
- .panel,.stage{border-radius:15px}
+ .panel,.stage,.duel,.cover{box-shadow:3px 3px var(--ink)}
  .sample{padding:16px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.track i{transition:none}}

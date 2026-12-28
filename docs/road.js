@@ -1,9 +1,9 @@
 // The schematic preserves hop order. Positions are spaced for legibility.
 function routeScene(canvas) {
   const ctx = canvas.getContext("2d");
-  const sea = "#55f0d2";
-  const amber = "#ffb564";
-  const sky = "#101f34";
+  const sea = "#56f6ea";
+  const amber = "#ffbe55";
+  const sky = "#061730";
   let route, width, height, lane, nodes, backdrop;
   let elapsed = 0;
   let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -70,21 +70,38 @@ function routeScene(canvas) {
   function city() {
     const gradient = ctx.createLinearGradient(0,0,0,lane);
     gradient.addColorStop(0,sky);
-    gradient.addColorStop(1,"#1f4561");
+    gradient.addColorStop(.5,"#174577");
+    gradient.addColorStop(1,"#fd633c");
     box(0,0,width,lane,gradient);
     for (let i=0; i<100; i++) {
       circle((i*619)%width, 10 + (i*197)%(lane-30), i%4===0 ? 1.2 : .7, "#799bb970");
     }
     const ground = lane-26;
+    // A setting sun and a distant ridge sit behind the schematic.
+    const sun = width * .78;
+    const radius = lane * .23;
+    circle(sun,lane*.53,radius+7,"#ff8e362e");
+    circle(sun,lane*.53,radius,"#ffac38");
+    for (let j=0;j<4;j++) {
+      box(sun-radius+6*j,lane*.53+j*8,radius*2+14,2+j,"#ff6842");
+    }
+    ctx.beginPath();
+    ctx.moveTo(0,ground);
+    for (let x=0;x<=width+24;x+=24) {
+      ctx.lineTo(x,ground-60-16*Math.sin(x*.028)-((x*7)%29));
+    }
+    ctx.lineTo(width,ground);
+    ctx.fillStyle="#14294fa8";
+    ctx.fill();
     for (let band=0;band<2;band++) {
       for (let i=0;i<width/36+1;i++) {
         const x=i*36-15*band;
         const h=17+((i*179+band*249)%73)*(band ? .49 : .9);
-        box(x,ground-h,34,h,band?"#1d354f":"#254764",2);
-        box(x+7,ground-h-4,14,5,band?"#1d354f":"#254764");
+        box(x,ground-h,34,h,band?"#0b1d3a":"#123259",2);
+        box(x+7,ground-h-4,14,5,band?"#0b1d3a":"#123259");
         for (let k=0;k<h-12;k+=9) {
           for (let j=0;j<3;j++) {
-            if ((i+j*2+k)%5<2) box(x+6+j*8,ground-h+6+k,4,3,"#5687a84d");
+            if ((i+j*2+k)%5<2) box(x+6+j*8,ground-h+6+k,4,3,i%4 ? "#56e4fc52" : "#ffb56480");
           }
         }
       }

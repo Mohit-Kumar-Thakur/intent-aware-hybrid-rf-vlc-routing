@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Replay three simulated vehicle and UAV routes, compare RF/VLC protocols, explore sensitivity sweeps and inspect 400 MiniLM prompt tests.">
-<title>Hybrid routing explorer · RF / VLC</title>
+<title>Sky Relay · RF / VLC routing explorer</title>
+<meta name="theme-color" content="#061730">
+<meta property="og:image" content="https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/sky-relay.webp">
 <link rel="stylesheet" href="style.css">
 <script defer src="study.js"></script>
 <script defer src="road.js"></script>
@@ -12,14 +14,28 @@
 </head>
 <body>
 <header><nav class="wrap" aria-label="Main">
-  <a class="logo" href="#replay"><span aria-hidden="true">◈</span> RF / VLC</a>
-  <div class="navlinks"><a href="#replay">Route replay</a><a href="#compare">Protocols</a><a href="#pairs">Pairs</a><a href="#sweep">Sensitivity</a><a href="#language">MiniLM</a></div>
+  <a class="logo" href="#top"><span aria-hidden="true">◈</span> SKY RELAY</a>
+  <div class="navlinks"><a href="#replay">Replay</a><a href="#compare">Protocols</a><a href="#pairs">Pairs</a><a href="#sweep">Sensitivity</a><a href="#language">MiniLM</a></div>
   <a class="repo" href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing">GitHub ↗</a>
 </nav></header>
 <main>
-<section class="wrap" id="replay">
-  <div class="heading"><div><div class="kicker">Vehicle + UAV networks</div><h1>Hybrid routing explorer</h1></div>
+<div class="wrap cover">
+  <img src="sky-relay.webp" width="2172" height="724" alt="Sky Relay — a drone beams light to a car on a mountain highway at sunset.">
+</div>
+<section class="wrap" id="challenge">
+  <div class="heading"><div><div class="kicker">01 &nbsp; / &nbsp; Vehicle + UAV networks</div><h1>RF / VLC routing explorer</h1></div>
   <a href="packet-study.pdf" class="file">Simulation report ↗</a></div>
+  <div class="duel">
+    <div><h2>Which route delivers more video packets?</h2>
+      <p>The planner estimates 92.83% delivery on both paths. One uses ten hops. Blocking the optical link from U2 to V83 forces an eight-hop detour. Make a prediction, then check the simulation.</p>
+    </div>
+    <div class="picks" role="group" aria-label="Predict the result">
+      <button data-pick="1">10 hops</button><button data-pick="2">8 hops</button><button data-pick="0">Tie</button>
+    </div>
+    <div id="verdict" role="status"></div>
+  </div>
+</section>
+<section class="wrap" id="replay">
   <div class="stage">
     <div class="stage-head">
       <div><div class="micro">Video stream · High congestion</div><h2>V64 <span>→</span> U2 <span>→</span> V85</h2></div>
@@ -34,18 +50,19 @@
   </div>
   <div id="pathText"></div>
   <p class="muted">The 90% floor applies to estimated packet delivery during route selection. The replay reports simulated results from 15,000 video packets per route, including queue losses and retries.</p>
-  <div class="panel">
+  <div class="panel" id="packets">
     <div class="row"><div><h3>Packet trace</h3><div class="muted" id="seed"></div></div>
       <div class="key"><i></i>Received <i></i>Queue full <i></i>Retry limit</div>
     </div>
     <div id="trace"><canvas id="strip" role="img" aria-label="Packet outcomes in injection order"></canvas><span id="needle"></span></div>
     <div class="controls"><button id="prev" aria-label="Previous packet">←</button><input id="packet" aria-label="Packet number" type="range" min="0" max="749" value="0"><button id="next" aria-label="Next packet">→</button></div>
     <div id="event" aria-live="polite"></div>
+    <button id="nextDrop">Find next queue drop →</button>
     <p class="muted">Select a packet to see its final hop and elapsed time. The route animation shows hop order at a fixed pace. The summary pools 20 seeds.</p>
   </div>
 </section>
 <section class="wrap" id="compare">
-  <div class="kicker">Packet simulation</div><h2>Compare routing protocols</h2>
+  <div class="kicker">02 &nbsp; / &nbsp; Packet simulation</div><h2>Compare routing protocols</h2>
   <p>Choose a workload and a metric. Select a method to inspect its packet losses.</p>
   <div class="panel">
     <div class="row"><div id="mode" class="seg" role="group" aria-label="Workload"><button>Hybrid RF/VLC</button><button>RF only</button></div>
@@ -64,7 +81,7 @@
   </div>
 </section>
 <section class="wrap" id="pairs">
-  <div class="kicker">40 vehicle pairs · 4 services · 3 loads</div><h2>Which routes meet the deadline?</h2>
+  <div class="kicker">03 &nbsp; / &nbsp; 40 vehicle pairs · 4 services · 3 loads</div><h2>Which routes meet the deadline?</h2>
   <p>Each square represents one request across 20 seeds. Pick a square to see the selected path.</p>
   <div class="panel">
     <div class="row">
@@ -80,7 +97,7 @@
   </div>
 </section>
 <section class="wrap" id="sweep">
-  <div class="kicker">Parameter experiments</div><h2>What changes delivery on time?</h2>
+  <div class="kicker">04 &nbsp; / &nbsp; Parameter experiments</div><h2>What changes on-time delivery?</h2>
   <div class="panel">
     <div class="row"><div class="seg" id="experiment" role="group" aria-label="Parameter"><button>AHP weight</button><button>Blockage threshold</button></div>
     <label>Service<select id="traffic"></select></label></div>
@@ -90,7 +107,7 @@
   </div>
 </section>
 <section class="wrap" id="language">
-  <div class="kicker">Natural language</div><h2>Inside the MiniLM benchmark</h2>
+  <div class="kicker">05 &nbsp; / &nbsp; Natural language</div><h2>Inside the MiniLM benchmark</h2>
   <p>Inspect 400 constructed prompts. Select a cell to read the requests behind the count.</p>
   <div class="panel">
     <div class="row"><label>Classifier<select id="classifier"><option value="app">MiniLM + rules</option><option value="nearest">Nearest class</option><option value="mini">MiniLM with thresholds</option><option value="rules">Rules only</option></select></label>
@@ -102,6 +119,6 @@
   </div>
 </section>
 </main>
-<footer><div class="wrap row"><span>Proposed Framework · Saved simulation results</span><a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/#quick-start">Run the natural-language router locally ↗</a></div></footer>
+<footer><div class="wrap row"><a href="https://github.com/Mohit-Kumar-Thakur">Mohit Kumar Thakur ↗</a><a href="#top">↑ Sky Relay</a><a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/#quick-start">Run the router locally ↗</a></div></footer>
 </body>
 </html>

@@ -86,6 +86,41 @@ function showRoute(index) {
   showPacket();
 }
 segments("path",1,showRoute);
+// Compare the saved video cases. The original unconstrained route is a separate baseline.
+const picks = document.querySelectorAll("[data-pick]");
+for (const pick of picks) {
+  pick.onclick = () => {
+    for (const item of picks) item.setAttribute("aria-pressed", String(item === pick));
+    const [ten, eight] = study.videos.slice(1).map(v => v.totals);
+    const difference = eight.rx - ten.rx;
+    const winner = difference === 0 ? 0 : difference > 0 ? 2 : 1;
+    const right = Number(pick.dataset.pick) === winner;
+    const result = byId("verdict");
+    const outcome = winner ? (winner === 2 ? "Eight" : "Ten") + " hops won by " +
+      number(Math.abs(difference)) + " packets." : "The routes tied.";
+    result.textContent = (right ? "You called it! " : "Here's what happened. ") + outcome +
+      " The detour delivered " + number(eight.rx) + " of " + number(eight.tx) +
+      " packets with " + number(eight.queue_drop) + " queue drops. The ten-hop path delivered " +
+      number(ten.rx) + " with " + number(ten.queue_drop) + " queue drops. ";
+    const trace = document.createElement("a");
+    trace.href = "#packets";
+    trace.textContent = "Inspect the packet trace ↓";
+    result.append(trace);
+    byId("path").children[winner || 1].click();
+  };
+}
+byId("nextDrop").onclick = () => {
+  const trace = currentVideo().packets;
+  const start = Number(packet.value);
+  for (let offset = 1; offset <= trace.length; offset++) {
+    const index = (start + offset) % trace.length;
+    if (trace[index][0] === "queue") {
+      packet.value = index;
+      showPacket();
+      return;
+    }
+  }
+};
 packet.oninput = showPacket;
 byId("next").onclick = () => {packet.stepUp();showPacket();};
 byId("prev").onclick = () => {packet.stepDown();showPacket();};

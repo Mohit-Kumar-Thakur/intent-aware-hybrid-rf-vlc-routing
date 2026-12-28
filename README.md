@@ -1,8 +1,27 @@
+[![Sky Relay — a drone and a car exchange signals over a mountain highway](docs/sky-relay.webp)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)
+
 # Intent-aware routing for hybrid RF/VLC vehicle and UAV networks
 
-[**Open the interactive explorer ↗**](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/) · [Quick start](#quick-start) · [Results](#reference-results) · [Simulation report](docs/packet-study.pdf)
+**[▶ Play Sky Relay](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)** · [Run locally](#quick-start) · [Reproduce experiments](#reproduce-the-experiments) · [Results](#reference-results) · [Report](docs/packet-study.pdf)
 
-Follow a video stream from vehicle V64 to V85 through UAV U2. Compare the original path, a stricter delivery requirement and a reroute after an optical link fails. The animation shows hop order. The numbers come from 15,000 simulated packets per route.
+> “Stream video from V64 to V85 via U2 in high congestion.”
+
+The router turns that sentence into a path through cars and a drone. MiniLM identifies the service, rules extract the constraints, and a search chooses radio (RF) or visible light (VLC) for each hop. The packet simulator then tests what gets through.
+
+### Can blocking a link improve delivery?
+
+The planner estimates **92.83%** delivery for two routes. One takes ten hops. Blocking the optical link from U2 to V83 forces an eight-hop detour. [Pick a winner in the explorer](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#challenge) or reveal the outcome here.
+
+<details>
+<summary><b>Reveal the packet counts</b></summary>
+
+The detour delivered **1,763 more packets**. Of 15,000 packets per route, 11,491 arrived on the detour and 9,728 on the ten-hop path. Full queues dropped 3,507 packets on the detour and 5,247 on the ten-hop route. This result describes one simulated video request.
+
+[Find a queue drop in the trace](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#packets) · [Inspect the counters](Routing_Study/Video/sim_counts.csv)
+
+</details>
+
+The replay cycles through the original path, the 90% estimated delivery requirement and the detour. Animation speed shows hop order only.
 
 [![Replay three RF and VLC routes through UAV U2](docs/routes.gif)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#replay)
 
@@ -39,7 +58,9 @@ python tools/build_explorer.py
 python tools/build_explorer.py --check
 ```
 
-To refresh the README images, install [FFmpeg](https://ffmpeg.org/) on PATH, then run `python -m pip install playwright`, `python -m playwright install chromium` and `python tools/render_previews.py`. Commit the regenerated files with their source changes. GitHub Pages publishes the `docs/` folder from the main branch.
+To refresh the chart images and animation, install [FFmpeg](https://ffmpeg.org/) on PATH, then run `python -m pip install playwright`, `python -m playwright install chromium` and `python tools/render_previews.py`. Commit the regenerated files with their source changes. GitHub Pages publishes the `docs/` folder from the main branch.
+
+The Sky Relay cover is an original AI-generated illustration. The challenge compares received counts for the two constrained video cases in `study.videos`. **Find next queue drop** cycles through the selected route’s single-seed trace. If the paths change, update the question, estimates and counts in this README and [the explorer](docs/index.html).
 
 </details>
 
