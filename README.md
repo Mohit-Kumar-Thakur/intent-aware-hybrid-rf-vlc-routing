@@ -29,20 +29,28 @@ The replay cycles through the original path, the 90% estimated delivery requirem
 
 Select a preview to open the interactive chart. The explorer uses saved results and runs in a browser without installing Python.
 
-| [Compare protocols ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#compare) | [Inspect 40 vehicle pairs ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#pairs) |
-| --- | --- |
-| [![Hybrid and RF-only comparisons with packet outcomes](docs/compare.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#compare) | [![Deadline delivery heatmap and a selected route](docs/pairs.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#pairs) |
-| Filter by load, service or distance. Select a method to inspect losses and transmission attempts. | Pick a square to see the route, link technologies and missed deadlines. |
-| [**Change routing weights ↗**](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#sweep) | [**Explore 400 MiniLM prompts ↗**](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#language) |
-| [![Weight and blockage sensitivity curves](docs/sweep.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#sweep) | [![Intent confusion matrix with a prompt example](docs/language.png)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#language) |
-| Move the slider across the simulated AHP weights or optical blockage thresholds. | Switch classifiers, filter the wording and open a matrix cell to read individual prompts. |
+<p align="center">
+  <a href="https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#compare"><img align="top" width="48%" src="docs/compare.png" alt="Compare hybrid and RF-only packet outcomes"></a>
+  <a href="https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#pairs"><img align="top" width="48%" src="docs/pairs.png" alt="Inspect deadline delivery for 40 vehicle pairs"></a>
+</p>
+
+- [Compare protocols ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#compare) by load, service or distance. Select a method to inspect losses and transmission attempts.
+- [Inspect 40 vehicle pairs ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#pairs) and select a square to see the route, link technologies and missed deadlines.
+
+<p align="center">
+  <a href="https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#sweep"><img align="top" width="48%" src="docs/sweep.png" alt="Weight and blockage sensitivity curves"></a>
+  <a href="https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#language"><img align="top" width="48%" src="docs/language.png" alt="Intent confusion matrix and a prompt example"></a>
+</p>
+
+- [Change routing weights ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#sweep) with the slider or test different optical blockage thresholds.
+- [Explore 400 MiniLM prompts ↗](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/#language) by classifier and wording. Open a matrix cell to read individual prompts.
 
 <details>
 <summary><b>See the natural-language router and workflow</b></summary>
 
 The local browser app uses a fixed network of 100 vehicles and three UAVs. Try **“Stream video from V64 to V85 via U2 in high congestion.”** Review the detected service and limits before confirming the route.
 
-![Request review screen](docs/reviewed.png)
+[![Request review screen](docs/review-card.png)](docs/reviewed.png)
 
 [Workflow diagram](docs/flowchart.png) · [Route output](docs/result.png) · [After optical blockage](docs/blocked.png) · [Comparison code](Routing_Study/PacketStudy/baselines.py)
 
@@ -58,7 +66,7 @@ python tools/build_explorer.py
 python tools/build_explorer.py --check
 ```
 
-To refresh the chart images and animation, install [FFmpeg](https://ffmpeg.org/) on PATH, then run `python -m pip install playwright`, `python -m playwright install chromium` and `python tools/render_previews.py`. Commit the regenerated files with their source changes. GitHub Pages publishes the `docs/` folder from the main branch.
+To refresh the rounded chart cards and replay, install [FFmpeg](https://ffmpeg.org/) on PATH, then run `python -m pip install playwright`, `python -m playwright install chromium` and `python tools/render_previews.py`. The script also uses [Gifsicle](https://www.lcdf.org/gifsicle/) when available on PATH to compress the transparent GIF. Commit the regenerated files with their source changes. GitHub Pages publishes the `docs/` folder from the main branch.
 
 [The animated cover](docs/chase.svg) runs entirely in SVG and CSS. It respects reduced motion. Use **Cover art** in the explorer to show the [still illustration](docs/sky-relay.webp). Neither cover encodes timing or measurements.
 
