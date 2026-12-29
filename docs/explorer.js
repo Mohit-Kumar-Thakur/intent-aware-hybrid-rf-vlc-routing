@@ -374,3 +374,17 @@ compactGrid.addEventListener("change",heatmap);
 observe(["policy","level"],heatmap);
 heatmap();
 
+// The animated and illustrated covers have the same aspect ratio.
+const switchCover = byId("switchCover");
+const [motionCover, stillCover] = document.querySelectorAll(".cover img");
+const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+function showCover(still) {
+  motionCover.hidden = still;
+  stillCover.hidden = !still;
+  switchCover.textContent = still ? (reduced.matches ? "Title card" : "Play intro") : "Cover art";
+}
+switchCover.hidden = false;
+switchCover.onclick = () => showCover(!motionCover.hidden);
+reduced.addEventListener("change", () => showCover(reduced.matches));
+showCover(reduced.matches);
+

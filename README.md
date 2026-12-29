@@ -1,4 +1,4 @@
-[![Sky Relay — a drone and a car exchange signals over a mountain highway](docs/sky-relay.webp)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)
+[![Sky Relay — a drone sends a light pulse to a car speeding through the city](docs/chase.svg)](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)
 
 # Intent-aware routing for hybrid RF/VLC vehicle and UAV networks
 
@@ -60,7 +60,9 @@ python tools/build_explorer.py --check
 
 To refresh the chart images and animation, install [FFmpeg](https://ffmpeg.org/) on PATH, then run `python -m pip install playwright`, `python -m playwright install chromium` and `python tools/render_previews.py`. Commit the regenerated files with their source changes. GitHub Pages publishes the `docs/` folder from the main branch.
 
-The Sky Relay cover is an original AI-generated illustration. The challenge compares received counts for the two constrained video cases in `study.videos`. **Find next queue drop** cycles through the selected route’s single-seed trace. If the paths change, update the question, estimates and counts in this README and [the explorer](docs/index.html).
+[The animated cover](docs/chase.svg) runs entirely in SVG and CSS. It respects reduced motion. Use **Cover art** in the explorer to show the [still illustration](docs/sky-relay.webp). Neither cover encodes timing or measurements.
+
+The challenge compares received counts for the two constrained video cases in `study.videos`. **Find next queue drop** cycles through the selected route’s single-seed trace. If the paths change, update the question, estimates and counts in this README and [the explorer](docs/index.html).
 
 </details>
 
