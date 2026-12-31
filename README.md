@@ -2,7 +2,7 @@
 
 # Intent-aware routing for hybrid RF/VLC vehicle and UAV networks
 
-**[▶ Play Sky Relay](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)** · [Run locally](#quick-start) · [Reproduce experiments](#reproduce-the-experiments) · [Results](#reference-results) · [Report](docs/packet-study.pdf)
+**[▶ Play Sky Relay](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)** · [Run locally](#quick-start) · [Reproduce experiments](#reproduce-the-experiments) · [Results](#reference-results) · [Report](docs/packet-study.pdf) · [Optimization plan](docs/optimization-plan.md) · [PDF](docs/optimization-plan.pdf)
 
 > “Stream video from V64 to V85 via U2 in high congestion.”
 
@@ -128,6 +128,17 @@ Use the activated environment and the repository root. Packet simulations requir
 Each command prints a fresh `runs/<task>-<id>/` directory. Follow the same relative paths as the reference files below inside that directory. The scripts write candidate results there and preserve the checked-in reference files. The training output is `Manuscript_Router/models/rebuilt.joblib` and `validation.json`. Allow extra time for training and route enumeration. The runner verifies input hashes, packet accounting and the detailed trace. It reports whether the counters match the reference after line-ending normalization.
 
 For a minimal packet replay, copy [sim.cpp](Routing_Study/PacketStudy/sim.cpp) and [events.in](Routing_Study/PacketStudy/events.in) into an empty folder, compile with `g++ -O3 -std=c++14 sim.cpp -o packet` and run `./packet` or `.\packet.exe` in that folder. This writes `sim_counts.csv` and `trace.csv` using only the C++ standard library.
+
+## Where the router spends time
+
+[Read the research plan](docs/optimization-plan.md) or [download the PDF](docs/optimization-plan.pdf). In an isolated test, skipping MiniLM for explicit service names saved 20.8% of encoder tokens on 400 constructed requests. Reusing destination graphs within a request cut p95 routing time from 902 to 686 ms on 48 sampled requests. These experiments leave the live routing policy unchanged.
+
+| Run after [setup](#quick-start) | Output |
+| --- | --- |
+| `python tools/profile_routing.py --output local-profile.json` | Measure language and routing separately. Compare with the [reference run](docs/profile.json). |
+| `python tools/diagnose_deadlines.py --figure deadline-diagnostic.png` | Check the saved packet counters and reproduce the [deadline chart](docs/deadline-diagnostic.png). |
+
+To export the plan after editing the Markdown, install `markdown-it-py` and `playwright`, run `python -m playwright install chromium` and then `python tools/render_plan.py`. Use `--channel chrome` to print with an installed Chrome browser.
 
 ## Reference results
 
