@@ -6,7 +6,7 @@
 
 ### New optimization study
 
-**[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html)** · [Six-page report](docs/optimization-results.pdf) · [Run the simulations](Routing_Study/Optimized/README.md) · [Results and code](Routing_Study/Optimized/)
+**[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html)** · [Framework, formulas and results (PDF)](docs/framework-report.pdf) · [Six-page overview](docs/optimization-results.pdf) · [Run the simulations](Routing_Study/Optimized/README.md) · [Results and code](Routing_Study/Optimized/)
 
 On the 400 constructed requests, the optimized app completed 367 first routes versus 315 previously. On the fixed hybrid network with known service classes, on-time delivery rose from 88.09% to 97.61%. Minimum airtime reached 97.59%. In the separate RF-only study the optimized policy reached 58.05%, behind the DPCI-GPSR adaptation at 77.54%. The study documents the limits of the protocol adaptations and the additional mechanism controls.
 

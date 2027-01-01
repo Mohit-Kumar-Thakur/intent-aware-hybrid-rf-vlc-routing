@@ -1,6 +1,6 @@
 # Optimized Proposed Framework
 
-[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html) · [Simulation report](../../docs/optimization-results.pdf) · [All counters by method](results/summary.csv) · [Service and load breakdown](results/service.csv) · [Paired comparisons](results/paired.csv) · [Hard-limit audit](results/compliance.csv)
+[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html) · [Framework and formulas (PDF)](../../docs/framework-report.pdf) · [Rebuild the report](../../tools/framework_report/) · [Simulation overview](../../docs/optimization-results.pdf) · [All counters by method](results/summary.csv) · [Service and load breakdown](results/service.csv) · [Paired comparisons](results/paired.csv) · [Hard-limit audit](results/compliance.csv)
 
 ## Reproduce
 
