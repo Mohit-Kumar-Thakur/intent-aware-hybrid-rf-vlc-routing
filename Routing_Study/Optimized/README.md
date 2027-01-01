@@ -14,6 +14,7 @@ python Routing_Study/Optimized/mechanisms.py
 python Routing_Study/Optimized/episodes.py
 python Routing_Study/Optimized/analyze.py
 python Routing_Study/Optimized/contention.py
+python Routing_Study/Optimized/buffers.py
 python Routing_Study/Optimized/panels.py
 ```
 
@@ -26,6 +27,14 @@ python Routing_Study/Optimized/panels.py
 ## Optical contention experiment
 
 The [sensitivity runner](contention.py) holds all hybrid paths fixed and assigns optical transmitters to 103, 8, 2 or 1 FIFO queues using the zero-based source index modulo the pool count. The shared RF resource remains separate. These are stress tests of queue independence. They do not model physical interference. Recompile and replay all 1,304 jobs at each setting. The 103-queue delivery, loss and late counts must match the original. See [summary](results/optical_summary.csv), [routes](results/optical_routes.csv) and [per-seed counters](results/optical_counts.csv.gz). With one optical queue, minimum airtime delivered 93.03% on time, the optimized policy 92.14% and the previous framework 79.44%. The panels command produces the vector figures and regenerates the interactive optical comparison.
+
+## Separating buffer size from traffic
+
+[Buffer experiment](buffers.py) · [Summary](results/buffer_summary.csv) · [Routes](results/buffer_routes.csv) · [Per-seed counts](results/buffer_counts.csv.gz)
+
+Select the six policies on the high-load hybrid snapshot. Freeze their paths and packet sources, then cross 10%, 35% and 60% background traffic with capacities of 20, 40 and 50 frames. Only the simulator's background rate and queue capacity change. Route eligibility and the controller's estimated load stay fixed. Each setting uses 160 cases per policy, 563 distinct case–path jobs across the six policies, 20 seeds and 1.2 million offered packets per policy. Run after simulate.py with the same compiler. The script compares 11 counters per job and seed at 60% and 50 frames against the main run, checks conservation and regenerates the interactive queue table. Join these files by their own job column. The original_job column links back to the main study.
+
+At 60% background traffic, increasing capacity from 20 to 50 frames reduced queue losses for the previous policy from 61,553 to 56,368 but increased late receipts from 108,011 to 137,263. On-time delivery fell from 82.53% to 80.52%. It rose from 97.24% to 97.31% for the proposed policy. Across the nine settings the observed difference between the proposed policy and minimum airtime stayed below 0.06 percentage points. The experiment isolates queue settings on one set of paths. It does not measure adaptation to changing congestion.
 
 ## What changed
 
