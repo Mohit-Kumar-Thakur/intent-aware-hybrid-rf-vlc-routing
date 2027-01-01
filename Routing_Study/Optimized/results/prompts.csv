@@ -1,0 +1,1001 @@
+id,group,kind,method,service,branch,tokens,calls,parse_ms,exact,label,path,links,status,completed
+0-00-0,valid,Class named,original,Safety,MiniLM · checked locally,10,1,38.3408,1.0,1.0,V3>V42,RF,ok,1.0
+0-00-0,valid,Class named,optimized,Safety,Direct service,0,0,1.6333,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+0-00-1,valid,Class named,original,Safety,Rules · MiniLM uncertain,17,1,30.2903,1.0,1.0,V30>V82,RF,ok,1.0
+0-00-1,valid,Class named,optimized,Safety,Direct service,0,0,0.5673,1.0,1.0,V30>V80>V98>V13>V82,VLC>VLC>VLC>VLC,ok,1.0
+0-00-2,valid,Class named,original,Safety,Rules · MiniLM uncertain,18,1,28.7732,1.0,1.0,V95>V75>V64,RF>RF,ok,1.0
+0-00-2,valid,Class named,optimized,Safety,Direct service,0,0,0.5609,1.0,1.0,V95>V43>V12>V75>V44>V63>V23>V64,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-00-3,valid,Class named,original,Safety,MiniLM · checked locally,20,1,29.0936,1.0,1.0,V61>V13>U2>V10>V75,RF>RF>RF>RF,ok,1.0
+0-00-3,valid,Class named,optimized,Safety,Direct service,0,0,0.6052,1.0,1.0,V61>V21>U2>V40>V75,VLC>RF>RF>VLC,ok,1.0
+0-01-0,valid,Class named,original,Safety,MiniLM · checked locally,9,1,27.8808,1.0,1.0,V68>V38,RF,ok,1.0
+0-01-0,valid,Class named,optimized,Safety,Direct service,0,0,0.4122,1.0,1.0,V68>V70>V38,VLC>VLC,ok,1.0
+0-01-1,valid,Class named,original,Safety,MiniLM · checked locally,16,1,28.4391,1.0,1.0,V22>V90>V56,RF>RF,ok,1.0
+0-01-1,valid,Class named,optimized,Safety,Direct service,0,0,0.6734,1.0,1.0,V22>V94>V34>V92>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-01-2,valid,Class named,original,Safety,MiniLM · checked locally,17,1,28.8596,1.0,1.0,V25>V81,RF,ok,1.0
+0-01-2,valid,Class named,optimized,Safety,Direct service,0,0,0.4522,1.0,1.0,V25>V43>V12>V81,VLC>VLC>VLC,ok,1.0
+0-01-3,valid,Class named,original,Safety,MiniLM · checked locally,19,1,28.0652,1.0,1.0,V62>V5>U2>V41>V71,RF>RF>RF>RF,ok,1.0
+0-01-3,valid,Class named,optimized,Safety,Direct service,0,0,0.7075,1.0,1.0,V62>V54>V1>V18>V30>U2>V87>V2>V71,VLC>VLC>VLC>VLC>RF>RF>VLC>VLC,ok,1.0
+0-02-0,valid,Class named,original,Safety,MiniLM · checked locally,12,1,28.0497,1.0,1.0,V49>V93>V9,RF>RF,ok,1.0
+0-02-0,valid,Class named,optimized,Safety,Direct service,0,0,0.5565,1.0,1.0,V49>V69>V89>V79>V31>V25>V43>V12>V75>V40>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-02-1,valid,Class named,original,Safety,MiniLM · checked locally,19,1,29.6971,1.0,1.0,V59>V22>V78,RF>RF,ok,1.0
+0-02-1,valid,Class named,optimized,Safety,Direct service,0,0,0.7562,1.0,1.0,V59>V25>V43>V34>V94>V50>V78,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-02-2,valid,Class named,original,Safety,MiniLM · checked locally,20,1,31.0185,1.0,1.0,V14>V27,RF,ok,1.0
+0-02-2,valid,Class named,optimized,Safety,Direct service,0,0,1.1136,1.0,1.0,V14>V59>V25>V43>V27,VLC>VLC>VLC>VLC,ok,1.0
+0-02-3,valid,Class named,original,Safety,MiniLM · checked locally,22,1,29.1721,1.0,1.0,V63>V76>U2>V40>V53,RF>RF>RF>RF,ok,1.0
+0-02-3,valid,Class named,optimized,Safety,Direct service,0,0,0.7627,1.0,1.0,V63>U2>V10>V52>V53,RF>RF>VLC>VLC,ok,1.0
+0-03-0,valid,Class named,original,Safety,MiniLM · checked locally,11,1,26.7357,1.0,1.0,V51>V29,RF,ok,1.0
+0-03-0,valid,Class named,optimized,Safety,Direct service,0,0,0.4157,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+0-03-1,valid,Class named,original,Safety,MiniLM · checked locally,18,1,27.9816,1.0,1.0,V94>V16,RF,ok,1.0
+0-03-1,valid,Class named,optimized,Safety,Direct service,0,0,0.6646,1.0,1.0,V94>V33>V12>V16,VLC>VLC>VLC,ok,1.0
+0-03-2,valid,Class named,original,Safety,MiniLM · checked locally,19,1,28.6508,1.0,1.0,V21>V37,RF,ok,1.0
+0-03-2,valid,Class named,optimized,Safety,Direct service,0,0,0.6086,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+0-03-3,valid,Class named,original,Safety,MiniLM · checked locally,21,1,30.6429,1.0,1.0,V57>V21>U2>V87>V96>V95>V69,RF>RF>RF>RF>RF>RF,ok,1.0
+0-03-3,valid,Class named,optimized,Safety,Direct service,0,0,0.7355,1.0,1.0,V57>V2>U2>V41>V33>V12>V43>V25>V89>V69,VLC>RF>RF>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-04-0,valid,Class named,original,Safety,MiniLM · checked locally,11,1,25.4329,1.0,1.0,V33>V12>V99,VLC>RF,ok,1.0
+0-04-0,valid,Class named,optimized,Safety,Direct service,0,0,0.4077,1.0,1.0,V33>V12>V43>V99,VLC>VLC>RF,ok,1.0
+0-04-1,valid,Class named,original,Safety,MiniLM · checked locally,18,1,30.0421,1.0,1.0,V88>V2,RF,ok,1.0
+0-04-1,valid,Class named,optimized,Safety,Direct service,0,0,0.5711,1.0,1.0,V88>V76>V52>V40>V2,VLC>VLC>VLC>VLC,ok,1.0
+0-04-2,valid,Class named,original,Safety,MiniLM · checked locally,19,1,29.9675,1.0,1.0,V90>V34,RF,ok,1.0
+0-04-2,valid,Class named,optimized,Safety,Direct service,0,0,0.4851,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+0-04-3,valid,Class named,original,Safety,MiniLM · checked locally,21,1,31.4257,1.0,1.0,V3>V2>U2>V42,RF>RF>RF,ok,1.0
+0-04-3,valid,Class named,optimized,Safety,Direct service,0,0,0.6542,1.0,1.0,V3>V1>V18>V30>U2>V42,VLC>VLC>VLC>RF>RF,ok,1.0
+0-05-0,valid,Keyword,original,Safety,MiniLM · checked locally,9,1,22.5291,1.0,1.0,V12>V80,RF,ok,1.0
+0-05-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4633,1.0,1.0,V12>V33>V94>V80,VLC>VLC>VLC,ok,1.0
+0-05-1,valid,Keyword,original,Safety,MiniLM · checked locally,16,1,27.3996,1.0,1.0,V11>V44>V84,RF>RF,ok,1.0
+0-05-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.8121,1.0,1.0,V11>V81>V87>V82>V84,VLC>VLC>VLC>VLC,ok,1.0
+0-05-2,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,27.496,1.0,1.0,V96>V52,RF,ok,1.0
+0-05-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7315,1.0,1.0,V96>V93>V92>V34>V53>V52,VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-05-3,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,30.9176,1.0,1.0,,,infeasible,0.0
+0-05-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.456,1.0,1.0,,,search_limit,0.0
+0-06-0,valid,Keyword,original,Safety,MiniLM · checked locally,9,1,24.6897,1.0,1.0,V32>V35,RF,ok,1.0
+0-06-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.2855,1.0,1.0,V32>V49>V69>V89>V25>V43>V34>V35,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-06-1,valid,Keyword,original,Safety,MiniLM · checked locally,16,1,28.5583,1.0,1.0,V8>V5>V72,RF>RF,ok,1.0
+0-06-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.5277,1.0,1.0,V8>V13>V98>V75>V12>V33>V72,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-06-2,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,29.7797,1.0,1.0,V79>V90>V40,VLC>RF,ok,1.0
+0-06-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.8785,1.0,1.0,V79>V31>V25>V43>V12>V75>V40,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-06-3,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,29.8214,1.0,1.0,V49>V31>V25>V1>V5>U2>V10>V9,RF>VLC>RF>RF>RF>RF>RF,ok,1.0
+0-06-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7326,1.0,1.0,V49>V69>V89>V25>V43>V12>V33>V41>U2>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>RF>RF,ok,1.0
+0-07-0,valid,Keyword,original,Safety,MiniLM · checked locally,11,1,25.0528,1.0,1.0,V30>V82,RF,ok,1.0
+0-07-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4904,1.0,1.0,V30>V80>V98>V13>V82,VLC>VLC>VLC>VLC,ok,1.0
+0-07-1,valid,Keyword,original,Safety,MiniLM · checked locally,18,1,27.7185,1.0,1.0,V95>V75>V64,RF>RF,ok,1.0
+0-07-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.5746,1.0,1.0,V95>V43>V12>V75>V44>V63>V23>V64,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-07-2,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,29.0951,1.0,1.0,V61>V75,RF,ok,1.0
+0-07-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7708,1.0,1.0,V61>V75,VLC,ok,1.0
+0-07-3,valid,Keyword,original,Safety,MiniLM · checked locally,21,1,29.5318,1.0,1.0,V51>V46>V2>U2>V41>V93>V27>V29,RF>VLC>RF>RF>RF>VLC>RF,ok,1.0
+0-07-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7552,1.0,1.0,,,search_limit,0.0
+0-08-0,valid,Keyword,original,Safety,MiniLM · checked locally,9,1,23.6711,1.0,1.0,V22>V56,RF,ok,1.0
+0-08-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4707,1.0,1.0,V22>V94>V34>V92>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-08-1,valid,Keyword,original,Safety,MiniLM · checked locally,16,1,27.6362,1.0,1.0,V25>V81,RF,ok,1.0
+0-08-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.6493,1.0,1.0,V25>V43>V12>V81,VLC>VLC>VLC,ok,1.0
+0-08-2,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,25.9168,1.0,1.0,V62>V71,RF,ok,1.0
+0-08-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7313,1.0,1.0,V62>V54>V15>V11>V46>V71,VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-08-3,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,25.4707,1.0,1.0,,,search_limit,0.0
+0-08-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7433,1.0,1.0,V33>V41>V66>U2>V21>V61>V12>V43>V25>V55>V99,VLC>VLC>RF>RF>VLC>VLC>VLC>VLC>VLC>RF,ok,1.0
+0-09-0,valid,Keyword,original,Safety,MiniLM · checked locally,9,1,26.5938,1.0,1.0,V59>V78,RF,ok,1.0
+0-09-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.3953,1.0,1.0,V59>V25>V43>V34>V94>V50>V78,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-09-1,valid,Keyword,original,Safety,MiniLM · checked locally,16,1,26.1734,1.0,1.0,V14>V27,RF,ok,1.0
+0-09-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4212,1.0,1.0,V14>V59>V25>V43>V27,VLC>VLC>VLC>VLC,ok,1.0
+0-09-2,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,29.6282,1.0,1.0,V63>V77>V53,VLC>RF,ok,1.0
+0-09-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.76,1.0,1.0,V63>V10>V52>V53,VLC>VLC>VLC,ok,1.0
+0-09-3,valid,Keyword,original,Safety,Rules · MiniLM uncertain,19,1,29.025,1.0,1.0,V12>V2>U2>V41>V80,RF>RF>RF>RF,ok,1.0
+0-09-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.6677,1.0,1.0,V12>V33>V41>U2>V80,VLC>VLC>RF>RF,ok,1.0
+0-10-0,valid,Keyword,original,Safety,MiniLM · checked locally,12,1,25.4349,1.0,1.0,V94>V16,RF,ok,1.0
+0-10-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4666,1.0,1.0,V94>V33>V12>V16,VLC>VLC>VLC,ok,1.0
+0-10-1,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,30.058,1.0,1.0,V21>V37,RF,ok,1.0
+0-10-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.8095,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+0-10-2,valid,Keyword,original,Safety,MiniLM · checked locally,20,1,26.9348,1.0,1.0,V57>V37>V69,RF>RF,ok,1.0
+0-10-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.5672,1.0,1.0,V57>V61>V12>V43>V25>V89>V69,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-10-3,valid,Keyword,original,Safety,MiniLM · checked locally,22,1,29.1866,1.0,1.0,,,search_limit,0.0
+0-10-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7358,1.0,1.0,,,search_limit,0.0
+0-11-0,valid,Keyword,original,Safety,MiniLM · checked locally,10,1,25.6174,1.0,1.0,V88>V2,RF,ok,1.0
+0-11-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.3248,1.0,1.0,V88>V76>V52>V40>V2,VLC>VLC>VLC>VLC,ok,1.0
+0-11-1,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,31.3973,1.0,1.0,V90>V34,RF,ok,1.0
+0-11-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.5003,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+0-11-2,valid,Keyword,original,Safety,MiniLM · checked locally,18,1,28.0354,1.0,1.0,V3>V42,RF,ok,1.0
+0-11-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.8784,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+0-11-3,valid,Keyword,original,Safety,MiniLM · checked locally,20,1,32.5293,1.0,1.0,V30>V4>U2>V67>V82,RF>RF>RF>RF,ok,1.0
+0-11-3,valid,Keyword,optimized,Safety,Service keywords,0,0,1.0372,1.0,1.0,V30>V80>V98>U2>V87>V82,VLC>VLC>RF>RF>VLC,ok,1.0
+0-12-0,valid,Keyword,original,Safety,MiniLM · checked locally,9,1,24.8798,1.0,1.0,V11>V84,RF,ok,1.0
+0-12-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.3773,1.0,1.0,V11>V81>V87>V82>V84,VLC>VLC>VLC>VLC,ok,1.0
+0-12-1,valid,Keyword,original,Safety,MiniLM · checked locally,16,1,29.9441,1.0,1.0,V96>V52,RF,ok,1.0
+0-12-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.6158,1.0,1.0,V96>V93>V92>V34>V53>V52,VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-12-2,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,29.0421,1.0,1.0,V68>V38,RF,ok,1.0
+0-12-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.7368,1.0,1.0,V68>V70>V38,VLC>VLC,ok,1.0
+0-12-3,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,29.4682,1.0,1.0,V22>V2>U2>V41>V93>V56,RF>RF>RF>RF>RF,ok,1.0
+0-12-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.8057,1.0,1.0,V22>V2>U2>V30>V18>V1>V92>V93>V79>V29>V56,VLC>RF>RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-13-0,valid,Keyword,original,Safety,MiniLM · checked locally,12,1,25.2876,1.0,1.0,V8>V72,RF,ok,1.0
+0-13-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.3124,1.0,1.0,V8>V13>V98>V75>V12>V33>V72,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-13-1,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,27.8652,1.0,1.0,V79>V90>V40,VLC>RF,ok,1.0
+0-13-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4639,1.0,1.0,V79>V31>V25>V43>V12>V75>V40,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-13-2,valid,Keyword,original,Safety,MiniLM · checked locally,20,1,30.7488,1.0,1.0,V49>V27>V81>V82>V9,RF>RF>RF>RF,ok,1.0
+0-13-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.8056,1.0,1.0,V49>V69>V89>V25>V43>V12>V75>V40>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-13-3,valid,Keyword,original,Safety,MiniLM · checked locally,22,1,29.4405,1.0,1.0,V59>V1>V5>U2>V67>V78,RF>RF>RF>RF>RF,ok,1.0
+0-13-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.6746,1.0,1.0,V59>V25>V43>V12>V33>V41>U2>V78,VLC>VLC>VLC>VLC>VLC>RF>RF,ok,1.0
+0-14-0,valid,Keyword,original,Safety,MiniLM · checked locally,9,1,26.448,1.0,1.0,V95>V88>V64,RF>RF,ok,1.0
+0-14-0,valid,Keyword,optimized,Safety,Service keywords,0,0,0.4118,1.0,1.0,V95>V43>V12>V75>V44>V63>V23>V64,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-14-1,valid,Keyword,original,Safety,MiniLM · checked locally,16,1,27.1337,1.0,1.0,V61>V75,RF,ok,1.0
+0-14-1,valid,Keyword,optimized,Safety,Service keywords,0,0,0.6287,1.0,1.0,V61>V75,VLC,ok,1.0
+0-14-2,valid,Keyword,original,Safety,MiniLM · checked locally,17,1,26.4052,1.0,1.0,V51>V29,RF,ok,1.0
+0-14-2,valid,Keyword,optimized,Safety,Service keywords,0,0,0.6475,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+0-14-3,valid,Keyword,original,Safety,MiniLM · checked locally,19,1,28.6684,1.0,1.0,V94>V5>U2>V40>V46>V16,RF>RF>RF>RF>RF,ok,1.0
+0-14-3,valid,Keyword,optimized,Safety,Service keywords,0,0,0.5628,1.0,1.0,V94>V21>U2>V41>V33>V12>V16,VLC>RF>RF>VLC>VLC>VLC,ok,1.0
+0-15-0,valid,Paraphrase,original,,clarify,14,1,25.2835,0.0,0.0,,,clarify,0.0
+0-15-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,25.7812,1.0,1.0,V25>V43>V12>V81,VLC>VLC>VLC,ok,1.0
+0-15-1,valid,Paraphrase,original,,clarify,21,1,29.4945,0.0,0.0,,,clarify,0.0
+0-15-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,23.946,1.0,1.0,V62>V54>V15>V11>V46>V71,VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-15-2,valid,Paraphrase,original,,clarify,22,1,27.9031,0.0,0.0,,,clarify,0.0
+0-15-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,22.0003,1.0,1.0,V33>V12>V43>V25>V55>V99,VLC>VLC>VLC>VLC>RF,ok,1.0
+0-15-3,valid,Paraphrase,original,Safety,MiniLM · inferred class,24,1,34.8544,1.0,1.0,V88>V5>U2>V87>V2,RF>RF>RF>VLC,ok,1.0
+0-15-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,22.5546,1.0,1.0,V88>V66>U2>V2,VLC>RF>RF,ok,1.0
+0-16-0,valid,Paraphrase,original,,clarify,14,1,29.6476,0.0,0.0,,,clarify,0.0
+0-16-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,23.7433,1.0,1.0,V14>V59>V25>V43>V27,VLC>VLC>VLC>VLC,ok,1.0
+0-16-1,valid,Paraphrase,original,,clarify,21,1,29.9317,0.0,0.0,,,clarify,0.0
+0-16-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,24.8058,1.0,1.0,V63>V10>V52>V53,VLC>VLC>VLC,ok,1.0
+0-16-2,valid,Paraphrase,original,,clarify,22,1,28.6531,0.0,0.0,,,clarify,0.0
+0-16-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,26.3642,1.0,1.0,V12>V33>V94>V80,VLC>VLC>VLC,ok,1.0
+0-16-3,valid,Paraphrase,original,Safety,MiniLM · inferred class,24,1,30.6475,1.0,1.0,V11>V1>V5>U2>V87>V84,RF>RF>RF>RF>RF,ok,1.0
+0-16-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,23.9719,1.0,1.0,V11>V81>V87>U2>V66>V82>V84,VLC>VLC>RF>RF>VLC>VLC,ok,1.0
+0-17-0,valid,Paraphrase,original,Safety,MiniLM · inferred class,15,1,27.3753,1.0,1.0,V21>V37,RF,ok,1.0
+0-17-0,valid,Paraphrase,optimized,,clarify,8,1,24.0909,0.0,0.0,,,clarify,0.0
+0-17-1,valid,Paraphrase,original,,clarify,22,1,31.942,0.0,0.0,,,clarify,0.0
+0-17-1,valid,Paraphrase,optimized,,clarify,8,1,22.6204,0.0,0.0,,,clarify,0.0
+0-17-2,valid,Paraphrase,original,,clarify,23,1,31.7814,0.0,0.0,,,clarify,0.0
+0-17-2,valid,Paraphrase,optimized,,clarify,8,1,24.1285,0.0,0.0,,,clarify,0.0
+0-17-3,valid,Paraphrase,original,,clarify,25,1,37.1921,0.0,0.0,,,clarify,0.0
+0-17-3,valid,Paraphrase,optimized,,clarify,8,1,24.9167,0.0,0.0,,,clarify,0.0
+0-18-0,valid,Paraphrase,original,Safety,MiniLM · inferred class,12,1,27.94,1.0,1.0,V90>V34,RF,ok,1.0
+0-18-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,22.8506,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+0-18-1,valid,Paraphrase,original,Safety,MiniLM · inferred class,19,1,28.9916,1.0,1.0,V3>V42,RF,ok,1.0
+0-18-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,25.6608,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+0-18-2,valid,Paraphrase,original,Safety,MiniLM · inferred class,20,1,31.5282,1.0,1.0,V30>V82,RF,ok,1.0
+0-18-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,21.017,1.0,1.0,V30>V80>V98>V13>V82,VLC>VLC>VLC>VLC,ok,1.0
+0-18-3,valid,Paraphrase,original,Safety,MiniLM · inferred class,22,1,31.3598,1.0,1.0,V95>V75>V5>U2>V4>V64,RF>RF>RF>RF>RF,ok,1.0
+0-18-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,7,1,23.1459,1.0,1.0,V95>V43>V12>V33>V41>U2>V64,VLC>VLC>VLC>VLC>RF>RF,ok,1.0
+0-19-0,valid,Paraphrase,original,,clarify,13,1,29.3325,0.0,0.0,,,clarify,0.0
+0-19-0,valid,Paraphrase,optimized,,clarify,7,1,22.2388,0.0,0.0,,,clarify,0.0
+0-19-1,valid,Paraphrase,original,,clarify,20,1,31.8947,0.0,0.0,,,clarify,0.0
+0-19-1,valid,Paraphrase,optimized,,clarify,7,1,23.9138,0.0,0.0,,,clarify,0.0
+0-19-2,valid,Paraphrase,original,,clarify,21,1,31.5809,0.0,0.0,,,clarify,0.0
+0-19-2,valid,Paraphrase,optimized,,clarify,7,1,25.2294,0.0,0.0,,,clarify,0.0
+0-19-3,valid,Paraphrase,original,,clarify,23,1,30.9076,0.0,0.0,,,clarify,0.0
+0-19-3,valid,Paraphrase,optimized,,clarify,7,1,25.3116,0.0,0.0,,,clarify,0.0
+0-20-0,valid,Paraphrase,original,Safety,MiniLM · inferred class,14,1,26.942,1.0,1.0,V79>V90>V40,VLC>RF,ok,1.0
+0-20-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,5,1,22.3134,1.0,1.0,V79>V31>V25>V43>V12>V75>V40,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-20-1,valid,Paraphrase,original,Safety,MiniLM · inferred class,21,1,32.1679,1.0,1.0,V49>V27>V81>V82>V9,RF>RF>RF>RF,ok,1.0
+0-20-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,5,1,22.2376,1.0,1.0,V49>V69>V89>V25>V43>V12>V75>V40>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-20-2,valid,Paraphrase,original,Safety,MiniLM · inferred class,22,1,35.6656,1.0,1.0,V59>V22>V78,RF>RF,ok,1.0
+0-20-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,5,1,22.6715,1.0,1.0,V59>V25>V43>V34>V94>V50>V78,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-20-3,valid,Paraphrase,original,Safety,MiniLM · inferred class,24,1,38.1961,1.0,1.0,V14>V46>V21>U2>V87>V96>V93>V27,RF>RF>RF>RF>RF>VLC>VLC,ok,1.0
+0-20-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,5,1,22.6727,1.0,1.0,,,search_limit,0.0
+0-21-0,valid,Paraphrase,original,,clarify,13,1,29.9316,0.0,0.0,,,clarify,0.0
+0-21-0,valid,Paraphrase,optimized,,clarify,7,1,26.5517,0.0,0.0,,,clarify,0.0
+0-21-1,valid,Paraphrase,original,,clarify,20,1,33.7654,0.0,0.0,,,clarify,0.0
+0-21-1,valid,Paraphrase,optimized,,clarify,7,1,24.9405,0.0,0.0,,,clarify,0.0
+0-21-2,valid,Paraphrase,original,,clarify,21,1,32.4635,0.0,0.0,,,clarify,0.0
+0-21-2,valid,Paraphrase,optimized,,clarify,7,1,23.1275,0.0,0.0,,,clarify,0.0
+0-21-3,valid,Paraphrase,original,,clarify,23,1,30.8621,0.0,0.0,,,clarify,0.0
+0-21-3,valid,Paraphrase,optimized,,clarify,7,1,25.627,0.0,0.0,,,clarify,0.0
+0-22-0,valid,Paraphrase,original,Safety,MiniLM · inferred class,13,1,27.0014,1.0,1.0,V62>V71,RF,ok,1.0
+0-22-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,22.2231,1.0,1.0,V62>V54>V15>V11>V46>V71,VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-22-1,valid,Paraphrase,original,,clarify,20,1,33.6543,0.0,0.0,,,clarify,0.0
+0-22-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,22.8487,1.0,1.0,V33>V12>V43>V25>V55>V99,VLC>VLC>VLC>VLC>RF,ok,1.0
+0-22-2,valid,Paraphrase,original,,clarify,21,1,33.1684,0.0,0.0,,,clarify,0.0
+0-22-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,24.0398,1.0,1.0,V88>V76>V52>V40>V2,VLC>VLC>VLC>VLC,ok,1.0
+0-22-3,valid,Paraphrase,original,,clarify,23,1,33.9109,0.0,0.0,,,clarify,0.0
+0-22-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,22.6522,1.0,1.0,V90>V25>V43>V12>V61>V21>U2>V52>V53>V34,VLC>VLC>VLC>VLC>VLC>RF>RF>VLC>VLC,ok,1.0
+0-23-0,valid,Paraphrase,original,Safety,MiniLM · inferred class,10,1,25.0057,1.0,1.0,V63>V77>V53,VLC>RF,ok,1.0
+0-23-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,24.659,1.0,1.0,V63>V10>V52>V53,VLC>VLC>VLC,ok,1.0
+0-23-1,valid,Paraphrase,original,Safety,MiniLM · inferred class,17,1,31.8529,1.0,1.0,V12>V80,RF,ok,1.0
+0-23-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,21.8185,1.0,1.0,V12>V33>V94>V80,VLC>VLC>VLC,ok,1.0
+0-23-2,valid,Paraphrase,original,,clarify,18,1,33.6785,0.0,0.0,,,clarify,0.0
+0-23-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,24.5764,1.0,1.0,V11>V81>V87>V82>V84,VLC>VLC>VLC>VLC,ok,1.0
+0-23-3,valid,Paraphrase,original,Safety,MiniLM · inferred class,20,1,34.4209,1.0,1.0,V96>V87>U2>V10>V52,RF>RF>RF>VLC,ok,1.0
+0-23-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,25.0321,1.0,1.0,V96>V15>V11>V46>V2>U2>V10>V52,VLC>VLC>VLC>VLC>RF>RF>VLC,ok,1.0
+0-24-0,valid,Paraphrase,original,Safety,MiniLM · inferred class,11,1,31.5905,1.0,1.0,V57>V69,RF,ok,1.0
+0-24-0,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,23.8396,1.0,1.0,V57>V61>V12>V43>V25>V89>V69,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-24-1,valid,Paraphrase,original,Safety,MiniLM · inferred class,18,1,31.3474,1.0,1.0,V32>V55>V35,RF>RF,ok,1.0
+0-24-1,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,24.6765,1.0,1.0,V32>V49>V69>V89>V25>V43>V34>V35,VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-24-2,valid,Paraphrase,original,Safety,MiniLM · inferred class,19,1,30.3664,1.0,1.0,V8>V5>V72,RF>RF,ok,1.0
+0-24-2,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,22.1158,1.0,1.0,V8>V84>V78>V50>V94>V33>V72,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+0-24-3,valid,Paraphrase,original,Safety,MiniLM · inferred class,21,1,32.7008,1.0,1.0,V79>V16>V34>V5>U2>V40,RF>RF>RF>RF>RF,ok,1.0
+0-24-3,valid,Paraphrase,optimized,Safety,MiniLM · service phrase,6,1,24.9879,1.0,1.0,V79>V93>V92>V1>V18>V30>U2>V40,VLC>VLC>VLC>VLC>VLC>RF>RF,ok,1.0
+1-00-0,valid,Class named,original,Emergency,MiniLM · checked locally,12,1,27.0002,1.0,1.0,V51>V29,RF,ok,1.0
+1-00-0,valid,Class named,optimized,Emergency,Direct service,0,0,0.5147,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+1-00-1,valid,Class named,original,Emergency,MiniLM · checked locally,19,1,31.3682,1.0,1.0,V94>V16,RF,ok,1.0
+1-00-1,valid,Class named,optimized,Emergency,Direct service,0,0,0.664,1.0,1.0,V94>V33>V12>V16,VLC>VLC>VLC,ok,1.0
+1-00-2,valid,Class named,original,Emergency,MiniLM · checked locally,20,1,30.3133,1.0,1.0,V21>V37,RF,ok,1.0
+1-00-2,valid,Class named,optimized,Emergency,Direct service,0,0,0.5553,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+1-00-3,valid,Class named,original,Emergency,MiniLM · checked locally,22,1,30.3762,1.0,1.0,V57>V21>U2>V87>V96>V95>V69,RF>RF>RF>RF>RF>RF,ok,1.0
+1-00-3,valid,Class named,optimized,Emergency,Direct service,0,0,0.686,1.0,1.0,V57>V2>U2>V87>V96>V93>V79>V69,VLC>RF>RF>VLC>VLC>VLC>VLC,ok,1.0
+1-01-0,valid,Class named,original,Emergency,MiniLM · checked locally,12,1,28.2846,1.0,1.0,V33>V12>V99,VLC>RF,ok,1.0
+1-01-0,valid,Class named,optimized,Emergency,Direct service,0,0,0.3843,1.0,1.0,V33>V12>V43>V25>V31>V45>V99,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-01-1,valid,Class named,original,Emergency,MiniLM · checked locally,19,1,29.7124,1.0,1.0,V88>V2,RF,ok,1.0
+1-01-1,valid,Class named,optimized,Emergency,Direct service,0,0,0.7905,1.0,1.0,V88>V52>V40>V2,VLC>VLC>VLC,ok,1.0
+1-01-2,valid,Class named,original,Emergency,MiniLM · checked locally,20,1,30.5608,1.0,1.0,V90>V34,RF,ok,1.0
+1-01-2,valid,Class named,optimized,Emergency,Direct service,0,0,0.852,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+1-01-3,valid,Class named,original,Emergency,MiniLM · checked locally,22,1,31.3062,1.0,1.0,V3>V2>U2>V42,RF>RF>RF,ok,1.0
+1-01-3,valid,Class named,optimized,Emergency,Direct service,0,0,0.7878,1.0,1.0,V3>V83>V87>U2>V42,VLC>VLC>RF>RF,ok,1.0
+1-02-0,valid,Class named,original,Emergency,MiniLM · checked locally,9,1,29.7912,1.0,1.0,V12>V80,RF,ok,1.0
+1-02-0,valid,Class named,optimized,Emergency,Direct service,0,0,0.4828,1.0,1.0,V12>V33>V94>V80,VLC>VLC>VLC,ok,1.0
+1-02-1,valid,Class named,original,Emergency,MiniLM · checked locally,16,1,31.0333,1.0,1.0,V11>V81>V78>V84,VLC>RF>VLC,ok,1.0
+1-02-1,valid,Class named,optimized,Emergency,Direct service,0,0,0.6128,1.0,1.0,V11>V81>V50>V78>V84,VLC>VLC>VLC>VLC,ok,1.0
+1-02-2,valid,Class named,original,Emergency,MiniLM · checked locally,17,1,31.2468,1.0,1.0,V96>V52,RF,ok,1.0
+1-02-2,valid,Class named,optimized,Emergency,Direct service,0,0,0.7047,1.0,1.0,V96>V94>V52,VLC>VLC,ok,1.0
+1-02-3,valid,Class named,original,Emergency,MiniLM · checked locally,19,1,32.1911,1.0,1.0,,,search_limit,0.0
+1-02-3,valid,Class named,optimized,Emergency,Direct service,0,0,0.7285,1.0,1.0,,,search_limit,0.0
+1-03-0,valid,Class named,original,Emergency,MiniLM · checked locally,9,1,25.6449,1.0,1.0,V32>V35,RF,ok,1.0
+1-03-0,valid,Class named,optimized,Emergency,Direct service,0,0,0.6063,1.0,1.0,V32>V45>V31>V25>V43>V35,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-03-1,valid,Class named,original,Emergency,MiniLM · checked locally,16,1,26.8749,1.0,1.0,V8>V53>V72,RF>RF,ok,1.0
+1-03-1,valid,Class named,optimized,Emergency,Direct service,0,0,0.6845,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+1-03-2,valid,Class named,original,Emergency,MiniLM · checked locally,17,1,33.2565,1.0,1.0,V79>V90>V40,VLC>RF,ok,1.0
+1-03-2,valid,Class named,optimized,Emergency,Direct service,0,0,0.7856,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+1-03-3,valid,Class named,original,Emergency,MiniLM · checked locally,19,1,29.7088,1.0,1.0,V49>V85>V93>V5>U2>V10>V9,RF>RF>RF>RF>RF>RF,ok,1.0
+1-03-3,valid,Class named,optimized,Emergency,Direct service,0,0,0.6645,1.0,1.0,V49>V69>V79>V93>V71>V2>U2>V9,VLC>VLC>VLC>VLC>VLC>RF>RF,ok,1.0
+1-04-0,valid,Class named,original,Emergency,MiniLM · checked locally,12,1,28.8356,1.0,1.0,V30>V82,RF,ok,1.0
+1-04-0,valid,Class named,optimized,Emergency,Direct service,0,0,0.5639,1.0,1.0,V30>V18>V82,VLC>VLC,ok,1.0
+1-04-1,valid,Class named,original,Emergency,MiniLM · checked locally,19,1,30.8726,1.0,1.0,V95>V13>V64,RF>RF,ok,1.0
+1-04-1,valid,Class named,optimized,Emergency,Direct service,0,0,0.7958,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+1-04-2,valid,Class named,original,Emergency,MiniLM · checked locally,20,1,34.1524,1.0,1.0,V61>V75,RF,ok,1.0
+1-04-2,valid,Class named,optimized,Emergency,Direct service,0,0,0.5562,1.0,1.0,V61>V75,VLC,ok,1.0
+1-04-3,valid,Class named,original,Emergency,MiniLM · checked locally,22,1,28.8887,1.0,1.0,V51>V83>V82>U2>V41>V93>V79>V29,RF>RF>RF>RF>RF>RF>VLC,ok,1.0
+1-04-3,valid,Class named,optimized,Emergency,Direct service,0,0,0.7566,1.0,1.0,V51>V72>V21>U2>V2>V71>V93>V79>V29,VLC>VLC>RF>RF>VLC>VLC>VLC>VLC,ok,1.0
+1-05-0,valid,Keyword,original,Emergency,MiniLM · checked locally,8,1,27.6983,1.0,1.0,V22>V56,RF,ok,1.0
+1-05-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4025,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-05-1,valid,Keyword,original,Emergency,MiniLM · checked locally,15,1,29.2414,1.0,1.0,V25>V81,RF,ok,1.0
+1-05-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.6511,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+1-05-2,valid,Keyword,original,Emergency,MiniLM · checked locally,16,1,24.886,1.0,1.0,V62>V57>V71,RF>RF,ok,1.0
+1-05-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7459,1.0,1.0,V62>V92>V93>V71,VLC>VLC>VLC,ok,1.0
+1-05-3,valid,Keyword,original,Emergency,MiniLM · checked locally,18,1,29.789,1.0,1.0,,,search_limit,0.0
+1-05-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7356,1.0,1.0,V33>V41>U2>V2>V71>V93>V79>V69>V45>V99,VLC>RF>RF>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-06-0,valid,Keyword,original,Emergency,MiniLM · checked locally,12,1,25.1452,1.0,1.0,V59>V78,RF,ok,1.0
+1-06-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7093,1.0,1.0,V59>V25>V43>V34>V18>V78,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-06-1,valid,Keyword,original,Emergency,MiniLM · checked locally,19,1,31.7823,1.0,1.0,V14>V27,RF,ok,1.0
+1-06-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7086,1.0,1.0,V14>V25>V43>V27,VLC>VLC>VLC,ok,1.0
+1-06-2,valid,Keyword,original,Emergency,MiniLM · checked locally,20,1,27.591,1.0,1.0,V63>V53,RF,ok,1.0
+1-06-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7774,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+1-06-3,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,22,1,31.5225,1.0,1.0,V12>V2>U2>V41>V80,RF>RF>RF>RF,ok,1.0
+1-06-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7509,1.0,1.0,V12>V33>V41>U2>V30>V80,VLC>VLC>RF>RF>VLC,ok,1.0
+1-07-0,valid,Keyword,original,Emergency,MiniLM · checked locally,10,1,22.768,1.0,1.0,V94>V16,RF,ok,1.0
+1-07-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4418,1.0,1.0,V94>V33>V12>V16,VLC>VLC>VLC,ok,1.0
+1-07-1,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,17,1,28.3315,1.0,1.0,V21>V37,RF,ok,1.0
+1-07-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.6764,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+1-07-2,valid,Keyword,original,Emergency,MiniLM · checked locally,18,1,26.5114,1.0,1.0,V57>V95>V69,RF>RF,ok,1.0
+1-07-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7268,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+1-07-3,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,20,1,29.0734,1.0,1.0,V32>V91>V85>V93>V83>V82>U2>V40>V35,RF>RF>RF>RF>RF>RF>RF>RF,ok,1.0
+1-07-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.597,1.0,1.0,,,search_limit,0.0
+1-08-0,valid,Keyword,original,Emergency,MiniLM · checked locally,12,1,28.2297,1.0,1.0,V88>V2,RF,ok,1.0
+1-08-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.5121,1.0,1.0,V88>V52>V40>V2,VLC>VLC>VLC,ok,1.0
+1-08-1,valid,Keyword,original,Emergency,MiniLM · checked locally,19,1,26.7456,1.0,1.0,V90>V34,RF,ok,1.0
+1-08-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7171,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+1-08-2,valid,Keyword,original,Emergency,MiniLM · checked locally,20,1,32.3681,1.0,1.0,V3>V42,RF,ok,1.0
+1-08-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.8008,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+1-08-3,valid,Keyword,original,Emergency,MiniLM · checked locally,22,1,28.3374,1.0,1.0,V30>U2>V40>V82,RF>RF>RF,ok,1.0
+1-08-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.909,1.0,1.0,V30>U2>V82,RF>RF,ok,1.0
+1-09-0,valid,Keyword,original,Emergency,MiniLM · checked locally,12,1,26.8206,1.0,1.0,V11>V84,RF,ok,1.0
+1-09-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4426,1.0,1.0,V11>V81>V50>V78>V84,VLC>VLC>VLC>VLC,ok,1.0
+1-09-1,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,19,1,28.1731,1.0,1.0,V96>V52,RF,ok,1.0
+1-09-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.6212,1.0,1.0,V96>V94>V52,VLC>VLC,ok,1.0
+1-09-2,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,20,1,29.452,1.0,1.0,V68>V38,RF,ok,1.0
+1-09-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7508,1.0,1.0,V68>V38,VLC,ok,1.0
+1-09-3,valid,Keyword,original,,clarify,22,1,39.1854,0.0,0.0,,,clarify,0.0
+1-09-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.487,1.0,1.0,V22>V2>U2>V87>V96>V93>V79>V29>V56,VLC>RF>RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-10-0,valid,Keyword,original,Emergency,MiniLM · checked locally,9,1,24.1855,1.0,1.0,V8>V72,RF,ok,1.0
+1-10-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4409,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+1-10-1,valid,Keyword,original,Emergency,MiniLM · checked locally,16,1,29.7758,1.0,1.0,V79>V90>V40,VLC>RF,ok,1.0
+1-10-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.5905,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+1-10-2,valid,Keyword,original,Emergency,MiniLM · checked locally,17,1,29.1772,1.0,1.0,V49>V27>V81>V82>V9,RF>RF>RF>RF,ok,1.0
+1-10-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.5379,1.0,1.0,V49>V69>V79>V93>V3>V50>V9,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-10-3,valid,Keyword,original,Emergency,MiniLM · checked locally,19,1,31.0111,1.0,1.0,V59>V22>V2>U2>V67>V78,RF>RF>RF>RF>RF,ok,1.0
+1-10-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7251,1.0,1.0,V59>V37>V61>V21>U2>V78,VLC>VLC>VLC>RF>RF,ok,1.0
+1-11-0,valid,Keyword,original,Emergency,MiniLM · checked locally,9,1,25.032,1.0,1.0,V95>V64,RF,ok,1.0
+1-11-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.5028,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+1-11-1,valid,Keyword,original,Emergency,MiniLM · checked locally,16,1,34.5571,1.0,1.0,V61>V75,RF,ok,1.0
+1-11-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.6532,1.0,1.0,V61>V75,VLC,ok,1.0
+1-11-2,valid,Keyword,original,Emergency,MiniLM · checked locally,17,1,32.951,1.0,1.0,V51>V29,RF,ok,1.0
+1-11-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.9931,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+1-11-3,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,19,1,30.5689,1.0,1.0,V94>V5>U2>V41>V46>V16,RF>RF>RF>RF>RF,ok,1.0
+1-11-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4632,1.0,1.0,V94>V80>U2>V21>V61>V16,VLC>RF>RF>VLC>VLC,ok,1.0
+1-12-0,valid,Keyword,original,Emergency,MiniLM · checked locally,10,1,26.0401,1.0,1.0,V25>V81,RF,ok,1.0
+1-12-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4828,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+1-12-1,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,17,1,29.6055,1.0,1.0,V62>V71,RF,ok,1.0
+1-12-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.8101,1.0,1.0,V62>V92>V93>V71,VLC>VLC>VLC,ok,1.0
+1-12-2,valid,Keyword,original,Emergency,MiniLM · checked locally,18,1,33.2643,1.0,1.0,V33>V12>V79>V29>V99,VLC>RF>VLC>RF,ok,1.0
+1-12-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,1.4577,1.0,1.0,V33>V12>V43>V25>V31>V45>V99,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-12-3,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,20,1,49.4428,1.0,1.0,V88>V76>U2>V87>V2,RF>RF>RF>VLC,ok,1.0
+1-12-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7497,1.0,1.0,V88>V66>U2>V87>V2,VLC>RF>RF>VLC,ok,1.0
+1-13-0,valid,Keyword,original,Emergency,MiniLM · checked locally,12,1,31.8885,1.0,1.0,V14>V27,RF,ok,1.0
+1-13-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4921,1.0,1.0,V14>V25>V43>V27,VLC>VLC>VLC,ok,1.0
+1-13-1,valid,Keyword,original,Emergency,MiniLM · checked locally,19,1,32.2835,1.0,1.0,V63>V53,RF,ok,1.0
+1-13-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7278,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+1-13-2,valid,Keyword,original,Emergency,MiniLM · checked locally,20,1,33.9447,1.0,1.0,V12>V80,RF,ok,1.0
+1-13-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7748,1.0,1.0,V12>V33>V94>V80,VLC>VLC>VLC,ok,1.0
+1-13-3,valid,Keyword,original,Emergency,MiniLM · checked locally,22,1,30.1848,1.0,1.0,V11>V81>V82>U2>V40>V84,VLC>RF>RF>RF>RF,ok,1.0
+1-13-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7051,1.0,1.0,V11>V46>V2>U2>V78>V84,VLC>VLC>RF>RF>VLC,ok,1.0
+1-14-0,valid,Keyword,original,Emergency,MiniLM · checked locally,9,1,25.3455,1.0,1.0,V21>V37,RF,ok,1.0
+1-14-0,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.4443,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+1-14-1,valid,Keyword,original,Emergency,MiniLM · checked locally,16,1,29.1367,1.0,1.0,V57>V95>V69,RF>RF,ok,1.0
+1-14-1,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.584,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+1-14-2,valid,Keyword,original,Emergency,MiniLM · checked locally,17,1,38.397,1.0,1.0,V32>V55>V35,RF>RF,ok,1.0
+1-14-2,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7599,1.0,1.0,V32>V45>V17>V55>V73>V35,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-14-3,valid,Keyword,original,Emergency,Rules · MiniLM uncertain,19,1,68.2664,1.0,1.0,V8>V67>U2>V21>V72,RF>RF>RF>RF,ok,1.0
+1-14-3,valid,Keyword,optimized,Emergency,Service keywords,0,0,0.7803,1.0,1.0,V8>V13>U2>V21>V72,VLC>RF>RF>VLC,ok,1.0
+1-15-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,11,1,24.0534,1.0,1.0,V90>V34,RF,ok,1.0
+1-15-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,17.8114,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+1-15-1,valid,Paraphrase,original,Emergency,MiniLM · inferred class,18,1,26.1268,1.0,1.0,V3>V42,RF,ok,1.0
+1-15-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,22.4507,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+1-15-2,valid,Paraphrase,original,Emergency,MiniLM · inferred class,19,1,28.2603,1.0,1.0,V30>V82,RF,ok,1.0
+1-15-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,23.7716,1.0,1.0,V30>V18>V82,VLC>VLC,ok,1.0
+1-15-3,valid,Paraphrase,original,Emergency,MiniLM · inferred class,21,1,28.213,1.0,1.0,V95>V2>U2>V13>V64,RF>RF>RF>RF,ok,1.0
+1-15-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,25.4629,1.0,1.0,V95>V81>V87>U2>V64,VLC>VLC>RF>RF,ok,1.0
+1-16-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,13,1,25.6814,1.0,1.0,V96>V52,RF,ok,1.0
+1-16-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,20.9205,1.0,1.0,V96>V94>V52,VLC>VLC,ok,1.0
+1-16-1,valid,Paraphrase,original,Emergency,MiniLM · inferred class,20,1,30.2641,1.0,1.0,V68>V38,RF,ok,1.0
+1-16-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,22.9951,1.0,1.0,V68>V38,VLC,ok,1.0
+1-16-2,valid,Paraphrase,original,Emergency,MiniLM · inferred class,21,1,30.6691,1.0,1.0,V22>V29>V56,RF>VLC,ok,1.0
+1-16-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,22.8201,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-16-3,valid,Paraphrase,original,Emergency,MiniLM · inferred class,23,1,29.398,1.0,1.0,V25>V96>V87>U2>V41>V81,RF>RF>RF>RF>RF,ok,1.0
+1-16-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,24.5058,1.0,1.0,V25>V43>V34>V2>U2>V87>V81,VLC>VLC>VLC>RF>RF>VLC,ok,1.0
+1-17-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,14,1,29.8854,1.0,1.0,V79>V40,RF,ok,1.0
+1-17-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,8,1,25.556,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+1-17-1,valid,Paraphrase,original,,clarify,21,1,29.8331,0.0,0.0,,,clarify,0.0
+1-17-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,8,1,23.0984,1.0,1.0,V49>V69>V79>V93>V3>V50>V9,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-17-2,valid,Paraphrase,original,,clarify,22,1,33.4924,0.0,0.0,,,clarify,0.0
+1-17-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,8,1,23.472,1.0,1.0,V59>V25>V43>V34>V18>V78,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-17-3,valid,Paraphrase,original,,clarify,24,1,34.5878,0.0,0.0,,,clarify,0.0
+1-17-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,8,1,21.7677,1.0,1.0,,,search_limit,0.0
+1-18-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,15,1,26.867,1.0,1.0,V61>V75,RF,ok,1.0
+1-18-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,7,1,23.5744,1.0,1.0,V61>V75,VLC,ok,1.0
+1-18-1,valid,Paraphrase,original,,clarify,22,1,30.094,0.0,0.0,,,clarify,0.0
+1-18-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,7,1,24.1712,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+1-18-2,valid,Paraphrase,original,,clarify,23,1,30.2752,0.0,0.0,,,clarify,0.0
+1-18-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,7,1,23.197,1.0,1.0,V94>V33>V12>V16,VLC>VLC>VLC,ok,1.0
+1-18-3,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,25,1,31.3867,0.0,0.0,V21>U2>V41>V46>V37,RF>RF>RF>RF,ok,0.0
+1-18-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,7,1,22.5368,1.0,1.0,V21>U2>V98>V75>V61>V37,RF>RF>VLC>VLC>VLC,ok,1.0
+1-19-0,valid,Paraphrase,original,,clarify,12,1,25.1449,0.0,0.0,,,clarify,0.0
+1-19-0,valid,Paraphrase,optimized,,clarify,6,1,20.7832,0.0,0.0,,,clarify,0.0
+1-19-1,valid,Paraphrase,original,,clarify,19,1,29.7889,0.0,0.0,,,clarify,0.0
+1-19-1,valid,Paraphrase,optimized,,clarify,6,1,23.4005,0.0,0.0,,,clarify,0.0
+1-19-2,valid,Paraphrase,original,,clarify,20,1,27.3109,0.0,0.0,,,clarify,0.0
+1-19-2,valid,Paraphrase,optimized,,clarify,6,1,22.6862,0.0,0.0,,,clarify,0.0
+1-19-3,valid,Paraphrase,original,,clarify,22,1,29.2077,0.0,0.0,,,clarify,0.0
+1-19-3,valid,Paraphrase,optimized,,clarify,6,1,21.0933,0.0,0.0,,,clarify,0.0
+1-20-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,11,1,26.279,1.0,1.0,V63>V53,RF,ok,1.0
+1-20-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,19.8154,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+1-20-1,valid,Paraphrase,original,,clarify,18,1,29.4542,0.0,0.0,,,clarify,0.0
+1-20-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,21.7935,1.0,1.0,V12>V33>V94>V80,VLC>VLC>VLC,ok,1.0
+1-20-2,valid,Paraphrase,original,,clarify,19,1,28.2193,0.0,0.0,,,clarify,0.0
+1-20-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,22.9798,1.0,1.0,V11>V81>V50>V78>V84,VLC>VLC>VLC>VLC,ok,1.0
+1-20-3,valid,Paraphrase,original,,clarify,21,1,26.8246,0.0,0.0,,,clarify,0.0
+1-20-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,23.2046,1.0,1.0,V96>V87>U2>V52,VLC>RF>RF,ok,1.0
+1-21-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,11,1,25.9673,1.0,1.0,V57>V69,RF,ok,1.0
+1-21-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,22.6824,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+1-21-1,valid,Paraphrase,original,Emergency,MiniLM · inferred class,18,1,30.7693,1.0,1.0,V32>V55>V35,RF>RF,ok,1.0
+1-21-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,20.4845,1.0,1.0,V32>V45>V31>V25>V43>V35,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-21-2,valid,Paraphrase,original,Emergency,MiniLM · inferred class,19,1,26.9513,1.0,1.0,V8>V5>V72,RF>RF,ok,1.0
+1-21-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,23.1946,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+1-21-3,valid,Paraphrase,original,Emergency,MiniLM · inferred class,21,1,28.4115,1.0,1.0,V79>V62>V46>V21>U2>V40,RF>RF>RF>RF>RF,ok,1.0
+1-21-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,22.7249,1.0,1.0,V79>V93>V71>V2>U2>V40,VLC>VLC>VLC>RF>RF,ok,1.0
+1-22-0,valid,Paraphrase,original,,clarify,12,1,25.5051,0.0,0.0,,,clarify,0.0
+1-22-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,22.6189,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+1-22-1,valid,Paraphrase,original,,clarify,19,1,28.8779,0.0,0.0,,,clarify,0.0
+1-22-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,21.3934,1.0,1.0,V30>V18>V82,VLC>VLC,ok,1.0
+1-22-2,valid,Paraphrase,original,,clarify,20,1,28.7393,0.0,0.0,,,clarify,0.0
+1-22-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,21.9862,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+1-22-3,valid,Paraphrase,original,,clarify,22,1,27.2851,0.0,0.0,,,clarify,0.0
+1-22-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,21.2774,1.0,1.0,V61>V21>U2>V40>V75,VLC>RF>RF>VLC,ok,1.0
+1-23-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,12,1,24.05,1.0,1.0,V68>V38,RF,ok,1.0
+1-23-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,20.3413,1.0,1.0,V68>V38,VLC,ok,1.0
+1-23-1,valid,Paraphrase,original,Emergency,MiniLM · inferred class,19,1,29.3201,1.0,1.0,V22>V29>V56,RF>VLC,ok,1.0
+1-23-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,19.9301,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-23-2,valid,Paraphrase,original,Emergency,MiniLM · inferred class,20,1,27.077,1.0,1.0,V25>V96>V81,RF>RF,ok,1.0
+1-23-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,22.425,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+1-23-3,valid,Paraphrase,original,Emergency,MiniLM · inferred class,22,1,31.4274,1.0,1.0,V62>V5>U2>V87>V2>V71,RF>RF>RF>VLC>VLC,ok,1.0
+1-23-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,6,1,24.9322,1.0,1.0,V62>V12>V33>V41>U2>V2>V71,VLC>VLC>VLC>RF>RF>VLC,ok,1.0
+1-24-0,valid,Paraphrase,original,Emergency,MiniLM · inferred class,11,1,24.1627,1.0,1.0,V49>V27>V9,RF>RF,ok,1.0
+1-24-0,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,22.3009,1.0,1.0,V49>V69>V79>V93>V3>V50>V9,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-24-1,valid,Paraphrase,original,Emergency,MiniLM · inferred class,18,1,30.0238,1.0,1.0,V59>V22>V78,RF>RF,ok,1.0
+1-24-1,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,20.4492,1.0,1.0,V59>V25>V43>V34>V18>V78,VLC>VLC>VLC>VLC>VLC,ok,1.0
+1-24-2,valid,Paraphrase,original,Emergency,MiniLM · inferred class,19,1,26.3454,1.0,1.0,V14>V27,RF,ok,1.0
+1-24-2,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,21.9091,1.0,1.0,V14>V25>V43>V27,VLC>VLC>VLC,ok,1.0
+1-24-3,valid,Paraphrase,original,,clarify,21,1,28.7519,0.0,0.0,,,clarify,0.0
+1-24-3,valid,Paraphrase,optimized,Emergency,MiniLM · service phrase,5,1,22.2569,1.0,1.0,V63>U2>V41>V53,RF>RF>VLC,ok,1.0
+2-00-0,valid,Class named,original,Infotainment,Explicit class · MiniLM suggested Emergency,10,1,23.3743,1.0,1.0,V32>V35,RF,ok,1.0
+2-00-0,valid,Class named,optimized,Infotainment,Direct service,0,0,0.5153,1.0,1.0,V32>V58>V36>V25>V43>V35,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-00-1,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,17,1,29.6339,1.0,1.0,V8>V13>V94>V22>V72,VLC>VLC>VLC>VLC,ok,1.0
+2-00-1,valid,Class named,optimized,Infotainment,Direct service,0,0,0.6503,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+2-00-2,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,18,1,31.0807,1.0,1.0,V79>V93>V71>V46>V5>V40,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-00-2,valid,Class named,optimized,Infotainment,Direct service,0,0,0.791,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+2-00-3,valid,Class named,original,Infotainment,Explicit class · MiniLM suggested Telemetry,20,1,27.4376,1.0,1.0,V49>V16>V61>U2>V9,VLC>VLC>RF>VLC,ok,1.0
+2-00-3,valid,Class named,optimized,Infotainment,Direct service,0,0,0.8239,1.0,1.0,V49>V60>V29>V79>V93>V96>V87>U2>V66>V9,VLC>VLC>VLC>VLC>VLC>VLC>RF>VLC>VLC,ok,1.0
+2-01-0,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,14,1,27.3503,1.0,1.0,V30>V18>V82,VLC>VLC,ok,1.0
+2-01-0,valid,Class named,optimized,Infotainment,Direct service,0,0,0.332,1.0,1.0,V30>V82,VLC,ok,1.0
+2-01-1,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,21,1,25.9106,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+2-01-1,valid,Class named,optimized,Infotainment,Direct service,0,0,0.7915,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+2-01-2,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,22,1,31.0553,1.0,1.0,V61>V57>V75,VLC>VLC,ok,1.0
+2-01-2,valid,Class named,optimized,Infotainment,Direct service,0,0,0.7486,1.0,1.0,V61>V75,VLC,ok,1.0
+2-01-3,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,24,1,26.9482,1.0,1.0,V51>V12>V61>U2>V2>V71>V93>V27>V59>V89>V79>V29,VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-01-3,valid,Class named,optimized,Infotainment,Direct service,0,0,0.7569,1.0,1.0,V51>V11>V81>V87>U2>V41>V71>V93>V79>V29,VLC>VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-02-0,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,10,1,24.9536,1.0,1.0,V22>V71>V93>V27>V59>V89>V85>V74>V56,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-02-0,valid,Class named,optimized,Infotainment,Direct service,0,0,0.4393,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-02-1,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,17,1,27.8752,1.0,1.0,V25>V51>V1>V18>V81,VLC>VLC>VLC>VLC,ok,1.0
+2-02-1,valid,Class named,optimized,Infotainment,Direct service,0,0,0.5602,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+2-02-2,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,18,1,28.6395,1.0,1.0,V62>V54>V1>V18>V2>V71,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-02-2,valid,Class named,optimized,Infotainment,Direct service,0,0,0.6725,1.0,1.0,V62>V46>V71,VLC>VLC,ok,1.0
+2-02-3,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,20,1,29.5252,1.0,1.0,V33>V12>V61>U2>V2>V71>V93>V27>V59>V89>V85>V47>V68>V6>V99,VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-02-3,valid,Class named,optimized,Infotainment,Direct service,0,0,0.6398,1.0,1.0,V33>V41>V66>U2>V87>V96>V93>V79>V99,VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-03-0,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,10,1,22.2847,1.0,1.0,V59>V78,RF,ok,1.0
+2-03-0,valid,Class named,optimized,Infotainment,Direct service,0,0,0.463,1.0,1.0,V59>V25>V43>V34>V18>V78,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-03-1,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,17,1,28.6375,1.0,1.0,V14>V28>V73>V37>V93>V27,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-03-1,valid,Class named,optimized,Infotainment,Direct service,0,0,0.9232,1.0,1.0,V14>V59>V27,VLC>VLC,ok,1.0
+2-03-2,valid,Class named,original,Infotainment,MiniLM · checked locally,18,1,28.1881,1.0,1.0,V63>V77>V50>V52>V53,VLC>VLC>VLC>VLC,ok,1.0
+2-03-2,valid,Class named,optimized,Infotainment,Direct service,0,0,0.7398,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+2-03-3,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,20,1,28.8156,1.0,1.0,V12>V61>U2>V66>V42>V50>V94>V22>V46>V5>V98>V80,VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-03-3,valid,Class named,optimized,Infotainment,Direct service,0,0,0.5233,1.0,1.0,V12>V61>V21>U2>V41>V80,VLC>VLC>RF>VLC>VLC,ok,1.0
+2-04-0,valid,Class named,original,Infotainment,MiniLM · checked locally,12,1,23.5347,1.0,1.0,V94>V22>V12>V61>V16,VLC>VLC>VLC>VLC,ok,1.0
+2-04-0,valid,Class named,optimized,Infotainment,Direct service,0,0,0.475,1.0,1.0,V94>V12>V16,VLC>VLC,ok,1.0
+2-04-1,valid,Class named,original,Infotainment,MiniLM · checked locally,19,1,29.0357,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+2-04-1,valid,Class named,optimized,Infotainment,Direct service,0,0,0.6331,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+2-04-2,valid,Class named,original,Infotainment,MiniLM · checked locally,20,1,29.7458,1.0,1.0,V57>V3>V93>V27>V17>V45>V69,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-04-2,valid,Class named,optimized,Infotainment,Direct service,0,0,0.8414,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+2-04-3,valid,Class named,original,Infotainment,Rules · MiniLM uncertain,22,1,28.897,1.0,1.0,,,search_limit,0.0
+2-04-3,valid,Class named,optimized,Infotainment,Direct service,0,0,0.7001,1.0,1.0,V32>V45>V85>V93>V96>V87>U2>V30>V18>V34>V35,VLC>VLC>VLC>VLC>VLC>RF>VLC>VLC>VLC>VLC,ok,1.0
+2-05-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,11,1,26.8114,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+2-05-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.4508,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+2-05-1,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,26.7929,1.0,1.0,V90>V79>V93>V27>V92>V34,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-05-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7803,1.0,1.0,V90>V27>V43>V34,VLC>VLC>VLC,ok,1.0
+2-05-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,19,1,30.5038,1.0,1.0,V3>V57>V75>V44>V63>V77>V42,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-05-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.5472,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+2-05-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,21,1,30.4521,1.0,1.0,V30>V88>V66>U2>V9>V82,VLC>VLC>RF>VLC>VLC,ok,1.0
+2-05-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6158,1.0,1.0,V30>V5>U2>V82,VLC>RF>VLC,ok,1.0
+2-06-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,8,1,25.9619,1.0,1.0,V11>V81>V1>V18>V78>V84,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-06-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.4396,1.0,1.0,V11>V81>V82>V84,VLC>VLC>VLC,ok,1.0
+2-06-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,27.1077,1.0,1.0,V96>V1>V18>V65>V10>V52,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-06-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.5988,1.0,1.0,V96>V53>V52,VLC>VLC,ok,1.0
+2-06-2,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,16,1,27.6357,1.0,1.0,V68>V6>V70>V38,VLC>VLC>VLC,ok,1.0
+2-06-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7938,1.0,1.0,V68>V38,VLC,ok,1.0
+2-06-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,26.8577,1.0,1.0,V22>U2>V83>V72>V51>V25>V36>V29>V79>V89>V85>V74>V56,RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-06-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.626,1.0,1.0,V22>V5>U2>V87>V96>V93>V79>V29>V56,VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-07-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,8,1,24.0209,1.0,1.0,V8>V13>V94>V22>V72,VLC>VLC>VLC>VLC,ok,1.0
+2-07-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.3959,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+2-07-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,28.904,1.0,1.0,V79>V93>V71>V46>V5>V40,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-07-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.726,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+2-07-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,25.1978,1.0,1.0,V49>V58>V36>V25>V51>V1>V18>V78>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-07-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6925,1.0,1.0,V49>V58>V36>V25>V43>V12>V75>V40>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-07-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,28.285,1.0,1.0,V59>V37>V61>U2>V66>V42>V13>V78,VLC>VLC>RF>VLC>VLC>VLC>VLC,ok,1.0
+2-07-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7374,1.0,1.0,V59>V86>V96>V87>U2>V10>V78,VLC>VLC>VLC>RF>VLC>VLC,ok,1.0
+2-08-0,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,8,1,21.8978,1.0,1.0,V95>V62>V64,VLC>RF,ok,1.0
+2-08-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.4571,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+2-08-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,23.682,1.0,1.0,V61>V57>V75,VLC>VLC,ok,1.0
+2-08-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.5635,1.0,1.0,V61>V75,VLC,ok,1.0
+2-08-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,27.7653,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+2-08-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.9794,1.0,1.0,V51>V25>V29,VLC>VLC,ok,1.0
+2-08-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,27.6721,1.0,1.0,V94>V22>U2>V21>V61>V16,VLC>RF>VLC>VLC>VLC,ok,1.0
+2-08-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6984,1.0,1.0,V94>V5>U2>V41>V33>V12>V16,VLC>RF>VLC>VLC>VLC>VLC,ok,1.0
+2-09-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,8,1,24.0669,1.0,1.0,V25>V51>V1>V18>V81,VLC>VLC>VLC>VLC,ok,1.0
+2-09-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.703,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+2-09-1,valid,Keyword,original,Infotainment,MiniLM · checked locally,15,1,28.4574,1.0,1.0,V62>V54>V1>V18>V2>V71,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-09-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.384,1.0,1.0,V62>V46>V71,VLC>VLC,ok,1.0
+2-09-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,25.7647,1.0,1.0,V33>V12>V74>V56>V17>V45>V32>V91>V99,VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-09-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6085,1.0,1.0,V33>V12>V93>V79>V99,VLC>VLC>VLC>VLC,ok,1.0
+2-09-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,27.4805,1.0,1.0,V88>V66>U2>V2,VLC>RF>VLC,ok,1.0
+2-09-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6466,1.0,1.0,V88>V66>U2>V87>V2,VLC>RF>VLC>VLC,ok,1.0
+2-10-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,8,1,23.4954,1.0,1.0,V14>V28>V73>V37>V93>V27,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-10-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.3534,1.0,1.0,V14>V59>V27,VLC>VLC,ok,1.0
+2-10-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,29.2225,1.0,1.0,V63>V77>V50>V52>V53,VLC>VLC>VLC>VLC,ok,1.0
+2-10-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.5868,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+2-10-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,27.4327,1.0,1.0,V12>V11>V46>V5>V98>V80,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-10-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7696,1.0,1.0,V12>V61>V53>V80,VLC>VLC>VLC,ok,1.0
+2-10-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,32.335,1.0,1.0,V11>V46>V5>U2>V66>V42>V13>V78>V84,VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-10-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6524,1.0,1.0,V11>V81>V87>U2>V82>V84,VLC>VLC>RF>VLC>VLC,ok,1.0
+2-11-0,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,8,1,23.8429,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+2-11-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.3891,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+2-11-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,27.5894,1.0,1.0,V57>V3>V93>V27>V17>V45>V69,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-11-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7854,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+2-11-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,27.716,1.0,1.0,V32>V58>V36>V55>V73>V35,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-11-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7142,1.0,1.0,V32>V45>V85>V93>V35,VLC>VLC>VLC>VLC,ok,1.0
+2-11-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,27.1524,1.0,1.0,V8>V67>U2>V66>V42>V50>V94>V22>V72,VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-11-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.701,1.0,1.0,V8>V13>U2>V41>V33>V72,VLC>RF>VLC>VLC>VLC,ok,1.0
+2-12-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,8,1,27.5938,1.0,1.0,V90>V79>V93>V27>V92>V34,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-12-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.4353,1.0,1.0,V90>V27>V43>V34,VLC>VLC>VLC,ok,1.0
+2-12-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,27.5465,1.0,1.0,V3>V57>V75>V44>V63>V77>V42,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-12-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6322,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+2-12-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,28.7254,1.0,1.0,V30>V88>V9>V82,VLC>VLC>VLC,ok,1.0
+2-12-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7238,1.0,1.0,V30>V82,VLC,ok,1.0
+2-12-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,27.4323,1.0,1.0,V95>V43>V12>V61>U2>V9>V64,VLC>VLC>VLC>RF>VLC>VLC,ok,1.0
+2-12-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.673,1.0,1.0,V95>V96>V87>U2>V66>V88>V64,VLC>VLC>RF>VLC>VLC>VLC,ok,1.0
+2-13-0,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,8,1,21.1965,1.0,1.0,V96>V1>V18>V65>V10>V52,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-13-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.5168,1.0,1.0,V96>V53>V52,VLC>VLC,ok,1.0
+2-13-1,valid,Keyword,original,Infotainment,Rules · MiniLM uncertain,15,1,27.7199,1.0,1.0,V68>V6>V70>V38,VLC>VLC>VLC,ok,1.0
+2-13-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6193,1.0,1.0,V68>V38,VLC,ok,1.0
+2-13-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,24.1277,1.0,1.0,V22>V72>V51>V25>V36>V29>V79>V89>V85>V74>V56,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-13-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.848,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-13-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,29.2037,1.0,1.0,V25>V43>V12>V61>U2>V87>V81,VLC>VLC>VLC>RF>VLC>VLC,ok,1.0
+2-13-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6617,1.0,1.0,V25>V43>V83>V82>U2>V87>V81,VLC>VLC>VLC>RF>VLC>VLC,ok,1.0
+2-14-0,valid,Keyword,original,Infotainment,MiniLM · checked locally,8,1,23.3171,1.0,1.0,V79>V75>V40,RF>VLC,ok,1.0
+2-14-0,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.687,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+2-14-1,valid,Keyword,original,Infotainment,MiniLM · checked locally,15,1,27.7481,1.0,1.0,V49>V58>V36>V25>V51>V1>V18>V78>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-14-1,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.6147,1.0,1.0,V49>V58>V36>V25>V43>V12>V75>V40>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-14-2,valid,Keyword,original,Infotainment,MiniLM · checked locally,16,1,27.9794,1.0,1.0,V59>V18>V78,RF>VLC,ok,1.0
+2-14-2,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.7531,1.0,1.0,V59>V92>V1>V18>V78,VLC>VLC>VLC>VLC,ok,1.0
+2-14-3,valid,Keyword,original,Infotainment,MiniLM · checked locally,18,1,28.3656,1.0,1.0,V14>V28>V16>V61>U2>V87>V2>V71>V93>V27,VLC>VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-14-3,valid,Keyword,optimized,Infotainment,Service keywords,0,0,0.9538,1.0,1.0,V14>V28>V11>V81>V87>U2>V41>V71>V93>V27,VLC>VLC>VLC>VLC>RF>VLC>VLC>VLC>VLC,ok,1.0
+2-15-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,8,1,24.6971,1.0,1.0,V61>V57>V75,VLC>VLC,ok,1.0
+2-15-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,21.1048,1.0,1.0,V61>V75,VLC,ok,1.0
+2-15-1,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,15,1,26.269,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+2-15-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,24.0756,1.0,1.0,V51>V25>V29,VLC>VLC,ok,1.0
+2-15-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,16,1,26.4758,1.0,1.0,V94>V22>V12>V61>V16,VLC>VLC>VLC>VLC,ok,1.0
+2-15-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,23.0565,1.0,1.0,V94>V12>V16,VLC>VLC,ok,1.0
+2-15-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,18,1,28.1482,1.0,1.0,V21>U2>V66>V42>V50>V3>V61>V37,RF>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-15-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,25.0419,1.0,1.0,V21>U2>V41>V33>V12>V61>V37,RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-16-0,valid,Paraphrase,original,,clarify,9,1,23.8471,0.0,0.0,,,clarify,0.0
+2-16-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,19.7368,1.0,1.0,V62>V46>V71,VLC>VLC,ok,1.0
+2-16-1,valid,Paraphrase,original,,clarify,16,1,26.9711,0.0,0.0,,,clarify,0.0
+2-16-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,20.8183,1.0,1.0,V33>V12>V93>V79>V99,VLC>VLC>VLC>VLC,ok,1.0
+2-16-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,17,1,28.7149,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+2-16-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.8764,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+2-16-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,19,1,29.4032,1.0,1.0,V90>V37>V61>U2>V41>V53>V34,VLC>VLC>RF>VLC>VLC>VLC,ok,1.0
+2-16-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,24.7156,1.0,1.0,V90>V93>V96>V87>U2>V30>V18>V34,VLC>VLC>VLC>RF>VLC>VLC>VLC,ok,1.0
+2-17-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,9,1,23.3423,1.0,1.0,V63>V77>V50>V52>V53,VLC>VLC>VLC>VLC,ok,1.0
+2-17-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,21.228,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+2-17-1,valid,Paraphrase,original,,clarify,16,1,27.7046,0.0,0.0,,,clarify,0.0
+2-17-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.562,1.0,1.0,V12>V61>V53>V80,VLC>VLC>VLC,ok,1.0
+2-17-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,17,1,28.2256,1.0,1.0,V11>V46>V5>V98>V13>V78>V84,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-17-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.8683,1.0,1.0,V11>V81>V82>V84,VLC>VLC>VLC,ok,1.0
+2-17-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,19,1,29.5012,1.0,1.0,V96>V1>V18>V82>U2>V66>V42>V50>V52,VLC>VLC>VLC>RF>VLC>VLC>VLC>VLC,ok,1.0
+2-17-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.2924,1.0,1.0,V96>V87>U2>V10>V52,VLC>RF>VLC>VLC,ok,1.0
+2-18-0,valid,Paraphrase,original,,clarify,10,1,24.0364,0.0,0.0,,,clarify,0.0
+2-18-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,21.5241,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+2-18-1,valid,Paraphrase,original,,clarify,17,1,28.5011,0.0,0.0,,,clarify,0.0
+2-18-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,20.4553,1.0,1.0,V32>V45>V85>V93>V35,VLC>VLC>VLC>VLC,ok,1.0
+2-18-2,valid,Paraphrase,original,,clarify,18,1,27.7899,0.0,0.0,,,clarify,0.0
+2-18-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,23.7543,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+2-18-3,valid,Paraphrase,original,,clarify,20,1,28.2121,0.0,0.0,,,clarify,0.0
+2-18-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,21.9475,1.0,1.0,V79>V93>V96>V87>U2>V66>V40,VLC>VLC>VLC>RF>VLC>VLC,ok,1.0
+2-19-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,9,1,25.4693,1.0,1.0,V3>V57>V75>V44>V63>V77>V42,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-19-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,20.1751,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+2-19-1,valid,Paraphrase,original,,clarify,16,1,23.1012,0.0,0.0,,,clarify,0.0
+2-19-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,20.5694,1.0,1.0,V30>V82,VLC,ok,1.0
+2-19-2,valid,Paraphrase,original,,clarify,17,1,28.3841,0.0,0.0,,,clarify,0.0
+2-19-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.5769,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+2-19-3,valid,Paraphrase,original,,clarify,19,1,28.383,0.0,0.0,,,clarify,0.0
+2-19-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,21.1253,1.0,1.0,V61>V81>V87>U2>V40>V75,VLC>VLC>RF>VLC>VLC,ok,1.0
+2-20-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,11,1,26.9861,1.0,1.0,V68>V6>V70>V38,VLC>VLC>VLC,ok,1.0
+2-20-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,6,1,21.8182,1.0,1.0,V68>V38,VLC,ok,1.0
+2-20-1,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,18,1,29.3196,1.0,1.0,V22>V72>V51>V25>V36>V29>V79>V89>V85>V74>V56,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-20-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,6,1,21.4856,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-20-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,19,1,26.5487,1.0,1.0,V25>V43>V12>V61>V81,VLC>VLC>VLC>VLC,ok,1.0
+2-20-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,6,1,22.9792,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+2-20-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,21,1,29.49,1.0,1.0,V62>V12>V61>U2>V87>V2>V71,VLC>VLC>RF>VLC>VLC>VLC,ok,1.0
+2-20-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,6,1,21.0213,1.0,1.0,V62>V83>V87>U2>V41>V71,VLC>VLC>RF>VLC>VLC,ok,1.0
+2-21-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,8,1,26.4404,1.0,1.0,V49>V58>V36>V9,VLC>VLC>RF,ok,1.0
+2-21-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,19.8323,1.0,1.0,V49>V58>V36>V25>V43>V12>V75>V40>V9,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-21-1,valid,Paraphrase,original,,clarify,15,1,28.5447,0.0,0.0,,,clarify,0.0
+2-21-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,21.0964,1.0,1.0,V59>V92>V1>V18>V78,VLC>VLC>VLC>VLC,ok,1.0
+2-21-2,valid,Paraphrase,original,,clarify,16,1,24.2069,0.0,0.0,,,clarify,0.0
+2-21-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,20.2609,1.0,1.0,V14>V59>V27,VLC>VLC,ok,1.0
+2-21-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,18,1,29.3951,1.0,1.0,V63>V76>U2>V41>V53,VLC>RF>VLC>VLC,ok,1.0
+2-21-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,4,1,22.8646,1.0,1.0,V63>V76>U2>V41>V53,VLC>RF>VLC>VLC,ok,1.0
+2-22-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,9,1,23.151,1.0,1.0,V51>V25>V36>V29,VLC>VLC>VLC,ok,1.0
+2-22-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,19.7643,1.0,1.0,V51>V25>V29,VLC>VLC,ok,1.0
+2-22-1,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,16,1,28.7992,1.0,1.0,V94>V22>V12>V61>V16,VLC>VLC>VLC>VLC,ok,1.0
+2-22-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,23.128,1.0,1.0,V94>V12>V16,VLC>VLC,ok,1.0
+2-22-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,17,1,32.394,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+2-22-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,20.0955,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+2-22-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,19,1,28.2295,1.0,1.0,V57>V61>U2>V2>V71>V93>V27>V59>V89>V85>V74>V56>V17>V45>V69,VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-22-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.4946,1.0,1.0,V57>V2>V87>U2>V41>V71>V93>V79>V69,VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-23-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,10,1,23.7371,1.0,1.0,V33>V99,RF,ok,1.0
+2-23-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,20.6368,1.0,1.0,V33>V12>V93>V79>V99,VLC>VLC>VLC>VLC,ok,1.0
+2-23-1,valid,Paraphrase,original,,clarify,17,1,29.3395,0.0,0.0,,,clarify,0.0
+2-23-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,19.778,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+2-23-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,18,1,27.6606,1.0,1.0,V90>V79>V93>V27>V92>V34,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-23-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.0076,1.0,1.0,V90>V25>V43>V34,VLC>VLC>VLC,ok,1.0
+2-23-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,20,1,28.7954,1.0,1.0,V3>V61>U2>V66>V42,VLC>RF>VLC>VLC,ok,1.0
+2-23-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,21.2904,1.0,1.0,V3>V83>V87>U2>V66>V42,VLC>VLC>RF>VLC>VLC,ok,1.0
+2-24-0,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,10,1,22.7575,1.0,1.0,V12>V11>V46>V5>V98>V80,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-24-0,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,21.3994,1.0,1.0,V12>V61>V53>V80,VLC>VLC>VLC,ok,1.0
+2-24-1,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,17,1,28.5141,1.0,1.0,V11>V46>V5>V98>V13>V78>V84,VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-24-1,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,19.826,1.0,1.0,V11>V81>V82>V84,VLC>VLC>VLC,ok,1.0
+2-24-2,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,18,1,26.1359,1.0,1.0,V96>V1>V18>V65>V10>V52,VLC>VLC>VLC>VLC>VLC,ok,1.0
+2-24-2,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,22.8424,1.0,1.0,V96>V53>V52,VLC>VLC,ok,1.0
+2-24-3,valid,Paraphrase,original,Infotainment,MiniLM · inferred class,20,1,25.5105,1.0,1.0,,,search_limit,0.0
+2-24-3,valid,Paraphrase,optimized,Infotainment,MiniLM · service phrase,5,1,24.2735,1.0,1.0,V68>V6>V58>V36>V25>V43>V12>V61>V21>U2>V87>V96>V93>V79>V29>V56>V38,VLC>VLC>VLC>VLC>VLC>VLC>VLC>VLC>RF>VLC>VLC>VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-00-0,valid,Class named,original,Telemetry,MiniLM · checked locally,11,1,23.4198,1.0,1.0,V59>V78,RF,ok,1.0
+3-00-0,valid,Class named,optimized,Telemetry,Direct service,0,0,0.3997,1.0,1.0,V59>V92>V1>V18>V78,VLC>VLC>VLC>VLC,ok,1.0
+3-00-1,valid,Class named,original,Telemetry,MiniLM · checked locally,18,1,25.6268,1.0,1.0,V14>V27,RF,ok,1.0
+3-00-1,valid,Class named,optimized,Telemetry,Direct service,0,0,0.4603,1.0,1.0,V14>V59>V27,VLC>VLC,ok,1.0
+3-00-2,valid,Class named,original,Telemetry,MiniLM · checked locally,19,1,27.2274,1.0,1.0,V63>V72>V53,RF>RF,ok,1.0
+3-00-2,valid,Class named,optimized,Telemetry,Direct service,0,0,0.7827,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+3-00-3,valid,Class named,original,Telemetry,MiniLM · checked locally,21,1,26.9227,1.0,1.0,V12>V2>U2>V41>V80,RF>RF>RF>RF,ok,1.0
+3-00-3,valid,Class named,optimized,Telemetry,Direct service,0,0,0.5006,1.0,1.0,V12>V33>V41>U2>V80,VLC>VLC>RF>RF,ok,1.0
+3-01-0,valid,Class named,original,Telemetry,MiniLM · checked locally,11,1,27.5747,1.0,1.0,V94>V22>V16,VLC>RF,ok,1.0
+3-01-0,valid,Class named,optimized,Telemetry,Direct service,0,0,0.487,1.0,1.0,V94>V12>V16,VLC>VLC,ok,1.0
+3-01-1,valid,Class named,original,Telemetry,MiniLM · checked locally,18,1,28.6445,1.0,1.0,V21>V37,RF,ok,1.0
+3-01-1,valid,Class named,optimized,Telemetry,Direct service,0,0,0.6044,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+3-01-2,valid,Class named,original,Telemetry,MiniLM · checked locally,19,1,29.8802,1.0,1.0,V57>V95>V69,RF>RF,ok,1.0
+3-01-2,valid,Class named,optimized,Telemetry,Direct service,0,0,0.6821,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+3-01-3,valid,Class named,original,Telemetry,MiniLM · checked locally,21,1,29.5148,1.0,1.0,,,search_limit,0.0
+3-01-3,valid,Class named,optimized,Telemetry,Direct service,0,0,0.7066,1.0,1.0,,,search_limit,0.0
+3-02-0,valid,Class named,original,Telemetry,MiniLM · checked locally,11,1,23.7663,1.0,1.0,V88>V2,RF,ok,1.0
+3-02-0,valid,Class named,optimized,Telemetry,Direct service,0,0,0.4392,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+3-02-1,valid,Class named,original,Telemetry,MiniLM · checked locally,18,1,29.872,1.0,1.0,V90>V34,RF,ok,1.0
+3-02-1,valid,Class named,optimized,Telemetry,Direct service,0,0,0.4911,1.0,1.0,V90>V62>V34,VLC>VLC,ok,1.0
+3-02-2,valid,Class named,original,Telemetry,MiniLM · checked locally,19,1,29.604,1.0,1.0,V3>V50>V42,RF>VLC,ok,1.0
+3-02-2,valid,Class named,optimized,Telemetry,Direct service,0,0,0.6754,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+3-02-3,valid,Class named,original,Telemetry,MiniLM · checked locally,21,1,28.3813,1.0,1.0,V30>U2>V40>V82,RF>RF>RF,ok,1.0
+3-02-3,valid,Class named,optimized,Telemetry,Direct service,0,0,0.5967,1.0,1.0,V30>U2>V66>V82,RF>RF>VLC,ok,1.0
+3-03-0,valid,Class named,original,Telemetry,MiniLM · checked locally,11,1,21.0736,1.0,1.0,V11>V81>V78>V84,VLC>RF>VLC,ok,1.0
+3-03-0,valid,Class named,optimized,Telemetry,Direct service,0,0,0.3921,1.0,1.0,V11>V81>V82>V84,VLC>VLC>VLC,ok,1.0
+3-03-1,valid,Class named,original,Telemetry,MiniLM · checked locally,18,1,31.2336,1.0,1.0,V96>V52,RF,ok,1.0
+3-03-1,valid,Class named,optimized,Telemetry,Direct service,0,0,0.7305,1.0,1.0,V96>V53>V52,VLC>VLC,ok,1.0
+3-03-2,valid,Class named,original,Telemetry,MiniLM · checked locally,19,1,28.5107,1.0,1.0,V68>V38,RF,ok,1.0
+3-03-2,valid,Class named,optimized,Telemetry,Direct service,0,0,0.7083,1.0,1.0,V68>V38,VLC,ok,1.0
+3-03-3,valid,Class named,original,Telemetry,MiniLM · checked locally,21,1,28.7332,1.0,1.0,V22>V2>U2>V21>V61>V79>V29>V56,RF>RF>RF>VLC>RF>VLC>VLC,ok,1.0
+3-03-3,valid,Class named,optimized,Telemetry,Direct service,0,0,0.724,1.0,1.0,V22>V2>U2>V80>V93>V79>V29>V56,VLC>RF>RF>VLC>VLC>VLC>VLC,ok,1.0
+3-04-0,valid,Class named,original,Telemetry,MiniLM · checked locally,13,1,27.5221,1.0,1.0,V8>V72,RF,ok,1.0
+3-04-0,valid,Class named,optimized,Telemetry,Direct service,0,0,0.5052,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+3-04-1,valid,Class named,original,Telemetry,MiniLM · checked locally,20,1,29.1394,1.0,1.0,V79>V27>V40,RF>RF,ok,1.0
+3-04-1,valid,Class named,optimized,Telemetry,Direct service,0,0,0.8953,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+3-04-2,valid,Class named,original,Telemetry,MiniLM · checked locally,21,1,27.4467,1.0,1.0,V49>V27>V81>V82>V9,RF>RF>RF>VLC,ok,1.0
+3-04-2,valid,Class named,optimized,Telemetry,Direct service,0,0,0.6716,1.0,1.0,V49>V69>V79>V93>V80>V9,VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-04-3,valid,Class named,original,Telemetry,MiniLM · checked locally,23,1,30.2975,1.0,1.0,V59>V71>V2>U2>V67>V78,RF>VLC>RF>RF>RF,ok,1.0
+3-04-3,valid,Class named,optimized,Telemetry,Direct service,0,0,0.5479,1.0,1.0,V59>V37>V61>V21>U2>V78,VLC>VLC>VLC>RF>RF,ok,1.0
+3-05-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,7,1,21.6002,1.0,1.0,V95>V13>V64,RF>RF,ok,1.0
+3-05-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.422,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+3-05-1,valid,Keyword,original,Telemetry,MiniLM · checked locally,14,1,24.4289,1.0,1.0,V61>V75,VLC,ok,1.0
+3-05-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5292,1.0,1.0,V61>V75,VLC,ok,1.0
+3-05-2,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,15,1,27.6365,1.0,1.0,V51>V29,RF,ok,1.0
+3-05-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.7417,1.0,1.0,V51>V25>V29,VLC>VLC,ok,1.0
+3-05-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,17,1,26.0538,1.0,1.0,V94>V67>U2>V21>V61>V16,RF>RF>RF>VLC>VLC,ok,1.0
+3-05-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6427,1.0,1.0,V94>V80>U2>V21>V61>V16,VLC>RF>RF>VLC>VLC,ok,1.0
+3-06-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,8,1,21.596,1.0,1.0,V25>V81,RF,ok,1.0
+3-06-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.4185,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+3-06-1,valid,Keyword,original,Telemetry,MiniLM · checked locally,15,1,28.5614,1.0,1.0,V62>V54>V71,VLC>RF,ok,1.0
+3-06-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.589,1.0,1.0,V62>V46>V71,VLC>VLC,ok,1.0
+3-06-2,valid,Keyword,original,Telemetry,MiniLM · checked locally,16,1,27.5936,1.0,1.0,V33>V12>V79>V99,VLC>RF>RF,ok,1.0
+3-06-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.698,1.0,1.0,V33>V12>V93>V79>V99,VLC>VLC>VLC>VLC,ok,1.0
+3-06-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,18,1,30.4525,1.0,1.0,V88>V66>U2>V87>V2,VLC>RF>RF>VLC,ok,1.0
+3-06-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5946,1.0,1.0,V88>V66>U2>V2,VLC>RF>RF,ok,1.0
+3-07-0,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,8,1,21.9556,1.0,1.0,V14>V27,RF,ok,1.0
+3-07-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.3753,1.0,1.0,V14>V59>V27,VLC>VLC,ok,1.0
+3-07-1,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,15,1,25.9197,1.0,1.0,V63>V72>V53,RF>RF,ok,1.0
+3-07-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6659,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+3-07-2,valid,Keyword,original,Telemetry,MiniLM · checked locally,16,1,28.4289,1.0,1.0,V12>V80,RF,ok,1.0
+3-07-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5695,1.0,1.0,V12>V94>V80,VLC>VLC,ok,1.0
+3-07-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,18,1,23.5328,1.0,1.0,V11>V81>V82>U2>V78>V84,VLC>RF>RF>RF>VLC,ok,1.0
+3-07-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.588,1.0,1.0,V11>V46>V2>U2>V78>V84,VLC>VLC>RF>RF>VLC,ok,1.0
+3-08-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,8,1,23.4282,1.0,1.0,V21>V37,RF,ok,1.0
+3-08-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.4983,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+3-08-1,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,15,1,24.4066,1.0,1.0,V57>V95>V69,RF>RF,ok,1.0
+3-08-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.47,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+3-08-2,valid,Keyword,original,Telemetry,MiniLM · checked locally,16,1,26.7515,1.0,1.0,V32>V55>V35,RF>RF,ok,1.0
+3-08-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6527,1.0,1.0,V32>V45>V85>V93>V35,VLC>VLC>VLC>VLC,ok,1.0
+3-08-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,18,1,28.2511,1.0,1.0,V8>V67>U2>V40>V72,RF>RF>RF>RF,ok,1.0
+3-08-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5211,1.0,1.0,V8>V13>U2>V21>V72,VLC>RF>RF>VLC,ok,1.0
+3-09-0,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,7,1,19.9448,1.0,1.0,V90>V34,RF,ok,1.0
+3-09-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.3772,1.0,1.0,V90>V62>V34,VLC>VLC,ok,1.0
+3-09-1,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,14,1,27.4485,1.0,1.0,V3>V50>V42,RF>VLC,ok,1.0
+3-09-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.4089,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+3-09-2,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,15,1,26.1658,1.0,1.0,V30>V82,RF,ok,1.0
+3-09-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6981,1.0,1.0,V30>V82,VLC,ok,1.0
+3-09-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,17,1,26.9977,1.0,1.0,V95>V2>U2>V13>V64,RF>RF>RF>RF,ok,1.0
+3-09-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6794,1.0,1.0,V95>V81>V87>U2>V64,VLC>VLC>RF>RF,ok,1.0
+3-10-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,8,1,25.3481,1.0,1.0,V96>V52,RF,ok,1.0
+3-10-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.377,1.0,1.0,V96>V53>V52,VLC>VLC,ok,1.0
+3-10-1,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,15,1,24.1138,1.0,1.0,V68>V38,RF,ok,1.0
+3-10-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.629,1.0,1.0,V68>V38,VLC,ok,1.0
+3-10-2,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,16,1,26.8785,1.0,1.0,V22>V29>V56,RF>VLC,ok,1.0
+3-10-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.8001,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-10-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,18,1,25.7042,1.0,1.0,V25>V71>V2>U2>V41>V81,RF>VLC>RF>RF>RF,ok,1.0
+3-10-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5964,1.0,1.0,V25>V43>V34>V2>U2>V87>V81,VLC>VLC>VLC>RF>RF>VLC,ok,1.0
+3-11-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,8,1,23.594,1.0,1.0,V79>V27>V40,RF>RF,ok,1.0
+3-11-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.4217,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+3-11-1,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,15,1,29.2406,1.0,1.0,V49>V27>V81>V82>V9,RF>RF>RF>VLC,ok,1.0
+3-11-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6347,1.0,1.0,V49>V69>V79>V93>V80>V9,VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-11-2,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,16,1,23.6475,1.0,1.0,V59>V22>V78,RF>RF,ok,1.0
+3-11-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5318,1.0,1.0,V59>V92>V1>V18>V78,VLC>VLC>VLC>VLC,ok,1.0
+3-11-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,18,1,27.871,1.0,1.0,V14>V46>V5>U2>V41>V93>V27,RF>VLC>RF>RF>RF>VLC,ok,1.0
+3-11-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5631,1.0,1.0,,,search_limit,0.0
+3-12-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,9,1,22.2545,1.0,1.0,V61>V75,VLC,ok,1.0
+3-12-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.3898,1.0,1.0,V61>V75,VLC,ok,1.0
+3-12-1,valid,Keyword,original,Telemetry,MiniLM · checked locally,16,1,25.3221,1.0,1.0,V51>V29,RF,ok,1.0
+3-12-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6539,1.0,1.0,V51>V25>V29,VLC>VLC,ok,1.0
+3-12-2,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,17,1,30.1789,1.0,1.0,V94>V16,RF,ok,1.0
+3-12-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6737,1.0,1.0,V94>V12>V16,VLC>VLC,ok,1.0
+3-12-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,19,1,26.8717,1.0,1.0,V21>U2>V87>V2>V71>V37,RF>RF>VLC>VLC>RF,ok,1.0
+3-12-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.8186,1.0,1.0,V21>U2>V2>V57>V37,RF>RF>VLC>VLC,ok,1.0
+3-13-0,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,9,1,26.0605,1.0,1.0,V62>V54>V71,VLC>RF,ok,1.0
+3-13-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5151,1.0,1.0,V62>V46>V71,VLC>VLC,ok,1.0
+3-13-1,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,16,1,26.3786,1.0,1.0,V33>V12>V79>V99,VLC>RF>RF,ok,1.0
+3-13-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.671,1.0,1.0,V33>V12>V93>V79>V99,VLC>VLC>VLC>VLC,ok,1.0
+3-13-2,valid,Keyword,original,Telemetry,Rules · MiniLM uncertain,17,1,28.7991,1.0,1.0,V88>V87>V2,RF>VLC,ok,1.0
+3-13-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.838,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+3-13-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,19,1,27.7171,1.0,1.0,V90>V71>V2>U2>V21>V34,RF>VLC>RF>RF>RF,ok,1.0
+3-13-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5381,1.0,1.0,V90>V93>V80>U2>V2>V34,VLC>VLC>RF>RF>VLC,ok,1.0
+3-14-0,valid,Keyword,original,Telemetry,MiniLM · checked locally,8,1,23.671,1.0,1.0,V63>V72>V53,RF>RF,ok,1.0
+3-14-0,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.3281,1.0,1.0,V63>V10>V53,VLC>VLC,ok,1.0
+3-14-1,valid,Keyword,original,Telemetry,MiniLM · checked locally,15,1,27.9771,1.0,1.0,V12>V80,RF,ok,1.0
+3-14-1,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.6667,1.0,1.0,V12>V94>V80,VLC>VLC,ok,1.0
+3-14-2,valid,Keyword,original,Telemetry,MiniLM · checked locally,16,1,25.3317,1.0,1.0,V11>V81>V78>V84,VLC>RF>VLC,ok,1.0
+3-14-2,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.7052,1.0,1.0,V11>V81>V82>V84,VLC>VLC>VLC,ok,1.0
+3-14-3,valid,Keyword,original,Telemetry,MiniLM · checked locally,18,1,31.2341,1.0,1.0,V96>V87>U2>V10>V52,RF>RF>RF>VLC,ok,1.0
+3-14-3,valid,Keyword,optimized,Telemetry,Service keywords,0,0,0.5476,1.0,1.0,V96>V87>U2>V10>V52,VLC>RF>RF>VLC,ok,1.0
+3-15-0,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,10,1,23.3516,1.0,1.0,V57>V69,RF,ok,1.0
+3-15-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,22.3067,1.0,1.0,V57>V3>V93>V79>V69,VLC>VLC>VLC>VLC,ok,1.0
+3-15-1,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,17,1,26.6753,1.0,1.0,V32>V55>V35,RF>RF,ok,1.0
+3-15-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.6915,1.0,1.0,V32>V45>V85>V93>V35,VLC>VLC>VLC>VLC,ok,1.0
+3-15-2,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,18,1,28.1393,1.0,1.0,V8>V53>V72,RF>RF,ok,1.0
+3-15-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.9148,1.0,1.0,V8>V52>V50>V72,VLC>VLC>VLC,ok,1.0
+3-15-3,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,20,1,32.9776,1.0,1.0,V79>V93>V5>U2>V40,VLC>RF>RF>RF,ok,1.0
+3-15-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,22.0174,1.0,1.0,V79>V93>V80>U2>V40,VLC>VLC>RF>RF,ok,1.0
+3-16-0,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,11,1,24.5157,1.0,1.0,V3>V50>V42,RF>VLC,ok,1.0
+3-16-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,7,1,23.5168,1.0,1.0,V3>V50>V42,VLC>VLC,ok,1.0
+3-16-1,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,18,1,28.9187,1.0,1.0,V30>V82,RF,ok,1.0
+3-16-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,7,1,22.7647,1.0,1.0,V30>V82,VLC,ok,1.0
+3-16-2,valid,Paraphrase,original,,clarify,19,1,28.2108,0.0,0.0,,,clarify,0.0
+3-16-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,7,1,20.489,1.0,1.0,V95>V81>V77>V64,VLC>VLC>VLC,ok,1.0
+3-16-3,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,21,1,31.4502,1.0,1.0,V61>V21>U2>V10>V75,VLC>RF>RF>RF,ok,1.0
+3-16-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,7,1,21.3444,1.0,1.0,V61>V21>U2>V98>V75,VLC>RF>RF>VLC,ok,1.0
+3-17-0,valid,Paraphrase,original,,clarify,9,1,23.0636,0.0,0.0,,,clarify,0.0
+3-17-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.4022,1.0,1.0,V68>V38,VLC,ok,1.0
+3-17-1,valid,Paraphrase,original,,clarify,16,1,27.1018,0.0,0.0,,,clarify,0.0
+3-17-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,19.447,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-17-2,valid,Paraphrase,original,,clarify,17,1,28.5994,0.0,0.0,,,clarify,0.0
+3-17-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,20.8529,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+3-17-3,valid,Paraphrase,original,,clarify,19,1,27.8606,0.0,0.0,,,clarify,0.0
+3-17-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.315,1.0,1.0,V62>V83>V87>U2>V2>V71,VLC>VLC>RF>RF>VLC,ok,1.0
+3-18-0,valid,Paraphrase,original,,clarify,11,1,23.5945,0.0,0.0,,,clarify,0.0
+3-18-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,23.0951,1.0,1.0,V49>V69>V79>V93>V80>V9,VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-18-1,valid,Paraphrase,original,,clarify,18,1,26.4004,0.0,0.0,,,clarify,0.0
+3-18-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.3631,1.0,1.0,V59>V92>V1>V18>V78,VLC>VLC>VLC>VLC,ok,1.0
+3-18-2,valid,Paraphrase,original,,clarify,19,1,32.3038,0.0,0.0,,,clarify,0.0
+3-18-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.6023,1.0,1.0,V14>V59>V27,VLC>VLC,ok,1.0
+3-18-3,valid,Paraphrase,original,,clarify,21,1,32.2741,0.0,0.0,,,clarify,0.0
+3-18-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.7914,1.0,1.0,V63>U2>V41>V53,RF>RF>VLC,ok,1.0
+3-19-0,valid,Paraphrase,original,,clarify,9,1,24.5622,0.0,0.0,,,clarify,0.0
+3-19-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,22.7888,1.0,1.0,V51>V25>V29,VLC>VLC,ok,1.0
+3-19-1,valid,Paraphrase,original,,clarify,16,1,24.5135,0.0,0.0,,,clarify,0.0
+3-19-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,23.5864,1.0,1.0,V94>V12>V16,VLC>VLC,ok,1.0
+3-19-2,valid,Paraphrase,original,,clarify,17,1,28.963,0.0,0.0,,,clarify,0.0
+3-19-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,22.7649,1.0,1.0,V21>V61>V37,VLC>VLC,ok,1.0
+3-19-3,valid,Paraphrase,original,,clarify,19,1,31.1721,0.0,0.0,,,clarify,0.0
+3-19-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.7379,1.0,1.0,V57>V2>U2>V80>V93>V79>V69,VLC>RF>RF>VLC>VLC>VLC,ok,1.0
+3-20-0,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,8,1,24.3538,1.0,1.0,V33>V12>V99,VLC>RF,ok,1.0
+3-20-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.557,1.0,1.0,V33>V12>V93>V79>V99,VLC>VLC>VLC>VLC,ok,1.0
+3-20-1,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,15,1,25.0805,1.0,1.0,V88>V87>V2,RF>VLC,ok,1.0
+3-20-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.3006,1.0,1.0,V88>V87>V2,VLC>VLC,ok,1.0
+3-20-2,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,16,1,27.435,1.0,1.0,V90>V34,RF,ok,1.0
+3-20-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,20.125,1.0,1.0,V90>V62>V34,VLC>VLC,ok,1.0
+3-20-3,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,18,1,30.062,1.0,1.0,V3>V2>U2>V42,RF>RF>RF,ok,1.0
+3-20-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.5677,1.0,1.0,V3>V41>U2>V42,VLC>RF>RF,ok,1.0
+3-21-0,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,14,1,26.4822,1.0,1.0,V12>V80,RF,ok,1.0
+3-21-0,valid,Paraphrase,optimized,,clarify,0,0,0.2735,0.0,0.0,,,clarify,0.0
+3-21-1,valid,Paraphrase,original,,clarify,21,1,28.8473,0.0,0.0,,,clarify,0.0
+3-21-1,valid,Paraphrase,optimized,,clarify,0,0,0.2482,0.0,0.0,,,clarify,0.0
+3-21-2,valid,Paraphrase,original,,clarify,22,1,31.4952,0.0,0.0,,,clarify,0.0
+3-21-2,valid,Paraphrase,optimized,,clarify,0,0,0.3778,0.0,0.0,,,clarify,0.0
+3-21-3,valid,Paraphrase,original,,clarify,24,1,33.354,0.0,0.0,,,clarify,0.0
+3-21-3,valid,Paraphrase,optimized,,clarify,0,0,0.4319,0.0,0.0,,,clarify,0.0
+3-22-0,valid,Paraphrase,original,,clarify,11,1,22.7312,0.0,0.0,,,clarify,0.0
+3-22-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,20.863,1.0,1.0,V32>V45>V85>V93>V35,VLC>VLC>VLC>VLC,ok,1.0
+3-22-1,valid,Paraphrase,original,,clarify,18,1,27.1955,0.0,0.0,,,clarify,0.0
+3-22-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.7501,1.0,1.0,V8>V52>V21>V72,VLC>VLC>VLC,ok,1.0
+3-22-2,valid,Paraphrase,original,,clarify,19,1,28.9159,0.0,0.0,,,clarify,0.0
+3-22-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,21.4524,1.0,1.0,V79>V93>V71>V2>V40,VLC>VLC>VLC>VLC,ok,1.0
+3-22-3,valid,Paraphrase,original,,clarify,21,1,31.6608,0.0,0.0,,,clarify,0.0
+3-22-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,6,1,20.1479,1.0,1.0,V49>V69>V79>V93>V80>U2>V9,VLC>VLC>VLC>VLC>RF>RF,ok,1.0
+3-23-0,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,11,1,24.5451,1.0,1.0,V30>V82,RF,ok,1.0
+3-23-0,valid,Paraphrase,optimized,,clarify,0,0,0.2354,0.0,0.0,,,clarify,0.0
+3-23-1,valid,Paraphrase,original,,clarify,18,1,29.3791,0.0,0.0,,,clarify,0.0
+3-23-1,valid,Paraphrase,optimized,,clarify,0,0,0.2327,0.0,0.0,,,clarify,0.0
+3-23-2,valid,Paraphrase,original,,clarify,19,1,27.7659,0.0,0.0,,,clarify,0.0
+3-23-2,valid,Paraphrase,optimized,,clarify,0,0,0.3078,0.0,0.0,,,clarify,0.0
+3-23-3,valid,Paraphrase,original,,clarify,21,1,36.1773,0.0,0.0,,,clarify,0.0
+3-23-3,valid,Paraphrase,optimized,,clarify,0,0,0.31,0.0,0.0,,,clarify,0.0
+3-24-0,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,9,1,21.4404,1.0,1.0,V22>V29>V56,RF>VLC,ok,1.0
+3-24-0,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,23.5091,1.0,1.0,V22>V71>V93>V79>V29>V56,VLC>VLC>VLC>VLC>VLC,ok,1.0
+3-24-1,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,16,1,32.276,1.0,1.0,V25>V43>V81,VLC>RF,ok,1.0
+3-24-1,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,21.1512,1.0,1.0,V25>V95>V81,VLC>VLC,ok,1.0
+3-24-2,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,17,1,31.0063,1.0,1.0,V62>V54>V71,VLC>RF,ok,1.0
+3-24-2,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,20.84,1.0,1.0,V62>V46>V71,VLC>VLC,ok,1.0
+3-24-3,valid,Paraphrase,original,Telemetry,MiniLM · inferred class,19,1,31.5589,1.0,1.0,,,search_limit,0.0
+3-24-3,valid,Paraphrase,optimized,Telemetry,MiniLM · service phrase,5,1,20.4215,1.0,1.0,V33>V41>U2>V80>V93>V79>V99,VLC>RF>RF>VLC>VLC>VLC,ok,1.0
+X0,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.7266,,,,,ok,
+X0,ambiguous,,optimized,,clarify,0,0,0.3694,,,,,clarify,
+X1,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.6399,,,,,ok,
+X1,ambiguous,,optimized,,clarify,0,0,0.2274,,,,,clarify,
+X2,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,18.7156,,,,,ok,
+X2,ambiguous,,optimized,,clarify,0,0,0.3875,,,,,clarify,
+X3,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.485,,,,,ok,
+X3,ambiguous,,optimized,,clarify,0,0,0.2296,,,,,clarify,
+X4,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,20.581,,,,,ok,
+X4,ambiguous,,optimized,,clarify,0,0,0.3,,,,,clarify,
+X5,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,25.1202,,,,,ok,
+X5,ambiguous,,optimized,,clarify,0,0,0.3309,,,,,clarify,
+X6,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.5387,,,,,ok,
+X6,ambiguous,,optimized,,clarify,0,0,0.3321,,,,,clarify,
+X7,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,21.3676,,,,,ok,
+X7,ambiguous,,optimized,,clarify,0,0,0.2564,,,,,clarify,
+X8,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,20.0439,,,,,ok,
+X8,ambiguous,,optimized,,clarify,0,0,0.2343,,,,,clarify,
+X9,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.5987,,,,,ok,
+X9,ambiguous,,optimized,,clarify,0,0,0.3389,,,,,clarify,
+X10,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,20.3541,,,,,ok,
+X10,ambiguous,,optimized,,clarify,0,0,0.3343,,,,,clarify,
+X11,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,20.8245,,,,,ok,
+X11,ambiguous,,optimized,,clarify,0,0,0.362,,,,,clarify,
+X12,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,24.4943,,,,,ok,
+X12,ambiguous,,optimized,,clarify,0,0,0.3196,,,,,clarify,
+X13,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,20.9207,,,,,ok,
+X13,ambiguous,,optimized,,clarify,0,0,0.3301,,,,,clarify,
+X14,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,21.5996,,,,,ok,
+X14,ambiguous,,optimized,,clarify,0,0,0.2504,,,,,clarify,
+X15,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,21.3239,,,,,ok,
+X15,ambiguous,,optimized,,clarify,0,0,0.2262,,,,,clarify,
+X16,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,21.6391,,,,,ok,
+X16,ambiguous,,optimized,,clarify,0,0,0.2486,,,,,clarify,
+X17,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,21.7262,,,,,ok,
+X17,ambiguous,,optimized,,clarify,0,0,0.3877,,,,,clarify,
+X18,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,23.3134,,,,,ok,
+X18,ambiguous,,optimized,,clarify,0,0,0.4218,,,,,clarify,
+X19,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.3023,,,,,ok,
+X19,ambiguous,,optimized,,clarify,0,0,0.3704,,,,,clarify,
+X20,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,25.8067,,,,,ok,
+X20,ambiguous,,optimized,,clarify,0,0,0.2789,,,,,clarify,
+X21,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,22.3793,,,,,ok,
+X21,ambiguous,,optimized,,clarify,0,0,0.3685,,,,,clarify,
+X22,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,23.3022,,,,,ok,
+X22,ambiguous,,optimized,,clarify,0,0,0.2807,,,,,clarify,
+X23,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,20.5533,,,,,ok,
+X23,ambiguous,,optimized,,clarify,0,0,0.3056,,,,,clarify,
+X24,ambiguous,,original,Emergency,MiniLM · inferred class,5,1,24.0213,,,,,ok,
+X24,ambiguous,,optimized,,clarify,0,0,0.3134,,,,,clarify,
+X25,ambiguous,,original,,clarify,6,1,25.0551,,,,,clarify,
+X25,ambiguous,,optimized,,clarify,0,0,0.3642,,,,,clarify,
+X26,ambiguous,,original,,clarify,6,1,20.3668,,,,,clarify,
+X26,ambiguous,,optimized,,clarify,0,0,0.3418,,,,,clarify,
+X27,ambiguous,,original,,clarify,6,1,25.2022,,,,,clarify,
+X27,ambiguous,,optimized,,clarify,0,0,0.2974,,,,,clarify,
+X28,ambiguous,,original,,clarify,6,1,22.9427,,,,,clarify,
+X28,ambiguous,,optimized,,clarify,0,0,0.3149,,,,,clarify,
+X29,ambiguous,,original,,clarify,6,1,22.6541,,,,,clarify,
+X29,ambiguous,,optimized,,clarify,0,0,0.3139,,,,,clarify,
+X30,ambiguous,,original,,clarify,6,1,22.2405,,,,,clarify,
+X30,ambiguous,,optimized,,clarify,0,0,0.4905,,,,,clarify,
+X31,ambiguous,,original,,clarify,6,1,22.3387,,,,,clarify,
+X31,ambiguous,,optimized,,clarify,0,0,0.3142,,,,,clarify,
+X32,ambiguous,,original,,clarify,6,1,21.2273,,,,,clarify,
+X32,ambiguous,,optimized,,clarify,0,0,0.3566,,,,,clarify,
+X33,ambiguous,,original,,clarify,6,1,23.13,,,,,clarify,
+X33,ambiguous,,optimized,,clarify,0,0,0.3264,,,,,clarify,
+X34,ambiguous,,original,,clarify,6,1,23.5209,,,,,clarify,
+X34,ambiguous,,optimized,,clarify,0,0,0.2875,,,,,clarify,
+X35,ambiguous,,original,,clarify,6,1,21.4206,,,,,clarify,
+X35,ambiguous,,optimized,,clarify,0,0,0.3758,,,,,clarify,
+X36,ambiguous,,original,,clarify,6,1,36.0301,,,,,clarify,
+X36,ambiguous,,optimized,,clarify,0,0,0.3149,,,,,clarify,
+X37,ambiguous,,original,,clarify,6,1,21.7236,,,,,clarify,
+X37,ambiguous,,optimized,,clarify,0,0,0.3571,,,,,clarify,
+X38,ambiguous,,original,,clarify,6,1,23.438,,,,,clarify,
+X38,ambiguous,,optimized,,clarify,0,0,0.2974,,,,,clarify,
+X39,ambiguous,,original,,clarify,6,1,21.2389,,,,,clarify,
+X39,ambiguous,,optimized,,clarify,0,0,0.331,,,,,clarify,
+X40,ambiguous,,original,,clarify,6,1,20.8349,,,,,clarify,
+X40,ambiguous,,optimized,,clarify,0,0,0.2246,,,,,clarify,
+X41,ambiguous,,original,,clarify,6,1,19.6385,,,,,clarify,
+X41,ambiguous,,optimized,,clarify,0,0,0.3521,,,,,clarify,
+X42,ambiguous,,original,,clarify,6,1,21.9074,,,,,clarify,
+X42,ambiguous,,optimized,,clarify,0,0,0.3562,,,,,clarify,
+X43,ambiguous,,original,,clarify,6,1,19.0881,,,,,clarify,
+X43,ambiguous,,optimized,,clarify,0,0,0.5188,,,,,clarify,
+X44,ambiguous,,original,,clarify,6,1,24.2768,,,,,clarify,
+X44,ambiguous,,optimized,,clarify,0,0,0.4046,,,,,clarify,
+X45,ambiguous,,original,,clarify,6,1,25.0576,,,,,clarify,
+X45,ambiguous,,optimized,,clarify,0,0,0.2947,,,,,clarify,
+X46,ambiguous,,original,,clarify,6,1,23.5881,,,,,clarify,
+X46,ambiguous,,optimized,,clarify,0,0,0.244,,,,,clarify,
+X47,ambiguous,,original,,clarify,6,1,22.1687,,,,,clarify,
+X47,ambiguous,,optimized,,clarify,0,0,0.3409,,,,,clarify,
+X48,ambiguous,,original,,clarify,6,1,21.5951,,,,,clarify,
+X48,ambiguous,,optimized,,clarify,0,0,0.3638,,,,,clarify,
+X49,ambiguous,,original,,clarify,6,1,21.3757,,,,,clarify,
+X49,ambiguous,,optimized,,clarify,0,0,0.2936,,,,,clarify,
+X50,impossible,,original,Infotainment,MiniLM · checked locally,13,1,29.7327,,,,,unavailable,
+X50,impossible,,optimized,Infotainment,Service keywords,0,0,0.7007,,,,,unavailable,
+X51,impossible,,original,Infotainment,MiniLM · checked locally,13,1,29.0811,,,,,unavailable,
+X51,impossible,,optimized,Infotainment,Service keywords,0,0,0.5623,,,,,unavailable,
+X52,impossible,,original,Infotainment,MiniLM · checked locally,13,1,28.5842,,,,,unavailable,
+X52,impossible,,optimized,Infotainment,Service keywords,0,0,0.6738,,,,,unavailable,
+X53,impossible,,original,Infotainment,MiniLM · checked locally,13,1,26.3082,,,,,unavailable,
+X53,impossible,,optimized,Infotainment,Service keywords,0,0,0.5956,,,,,unavailable,
+X54,impossible,,original,Infotainment,MiniLM · checked locally,13,1,31.8855,,,,,unavailable,
+X54,impossible,,optimized,Infotainment,Service keywords,0,0,0.5077,,,,,unavailable,
+X55,impossible,,original,Infotainment,MiniLM · checked locally,13,1,25.8802,,,,,unavailable,
+X55,impossible,,optimized,Infotainment,Service keywords,0,0,0.625,,,,,unavailable,
+X56,impossible,,original,Infotainment,MiniLM · checked locally,13,1,30.2035,,,,,unavailable,
+X56,impossible,,optimized,Infotainment,Service keywords,0,0,0.421,,,,,unavailable,
+X57,impossible,,original,Infotainment,MiniLM · checked locally,13,1,24.3681,,,,,unavailable,
+X57,impossible,,optimized,Infotainment,Service keywords,0,0,0.4646,,,,,unavailable,
+X58,impossible,,original,Infotainment,MiniLM · checked locally,13,1,27.8594,,,,,unavailable,
+X58,impossible,,optimized,Infotainment,Service keywords,0,0,0.5536,,,,,unavailable,
+X59,impossible,,original,Infotainment,MiniLM · checked locally,13,1,26.1725,,,,,unavailable,
+X59,impossible,,optimized,Infotainment,Service keywords,0,0,0.3711,,,,,unavailable,
+X60,impossible,,original,Infotainment,MiniLM · checked locally,13,1,25.5758,,,,,unavailable,
+X60,impossible,,optimized,Infotainment,Service keywords,0,0,0.5393,,,,,unavailable,
+X61,impossible,,original,Infotainment,MiniLM · checked locally,13,1,26.2233,,,,,unavailable,
+X61,impossible,,optimized,Infotainment,Service keywords,0,0,0.5856,,,,,unavailable,
+X62,impossible,,original,Infotainment,MiniLM · checked locally,13,1,29.534,,,,,unavailable,
+X62,impossible,,optimized,Infotainment,Service keywords,0,0,0.6324,,,,,unavailable,
+X63,impossible,,original,Infotainment,MiniLM · checked locally,13,1,26.2301,,,,,unavailable,
+X63,impossible,,optimized,Infotainment,Service keywords,0,0,0.577,,,,,unavailable,
+X64,impossible,,original,Infotainment,MiniLM · checked locally,13,1,30.8829,,,,,unavailable,
+X64,impossible,,optimized,Infotainment,Service keywords,0,0,0.488,,,,,unavailable,
+X65,impossible,,original,Infotainment,MiniLM · checked locally,13,1,24.8262,,,,,unavailable,
+X65,impossible,,optimized,Infotainment,Service keywords,0,0,0.5299,,,,,unavailable,
+X66,impossible,,original,Infotainment,MiniLM · checked locally,13,1,27.8888,,,,,unavailable,
+X66,impossible,,optimized,Infotainment,Service keywords,0,0,0.7531,,,,,unavailable,
+X67,impossible,,original,Infotainment,MiniLM · checked locally,13,1,30.3177,,,,,unavailable,
+X67,impossible,,optimized,Infotainment,Service keywords,0,0,0.6109,,,,,unavailable,
+X68,impossible,,original,Infotainment,MiniLM · checked locally,13,1,25.6436,,,,,unavailable,
+X68,impossible,,optimized,Infotainment,Service keywords,0,0,0.6113,,,,,unavailable,
+X69,impossible,,original,Infotainment,MiniLM · checked locally,13,1,29.3079,,,,,unavailable,
+X69,impossible,,optimized,Infotainment,Service keywords,0,0,0.4294,,,,,unavailable,
+X70,impossible,,original,Infotainment,MiniLM · checked locally,13,1,29.2629,,,,,unavailable,
+X70,impossible,,optimized,Infotainment,Service keywords,0,0,0.5663,,,,,unavailable,
+X71,impossible,,original,Infotainment,MiniLM · checked locally,13,1,27.5879,,,,,unavailable,
+X71,impossible,,optimized,Infotainment,Service keywords,0,0,0.4534,,,,,unavailable,
+X72,impossible,,original,Infotainment,MiniLM · checked locally,13,1,25.9757,,,,,unavailable,
+X72,impossible,,optimized,Infotainment,Service keywords,0,0,0.634,,,,,unavailable,
+X73,impossible,,original,Infotainment,MiniLM · checked locally,13,1,23.7695,,,,,unavailable,
+X73,impossible,,optimized,Infotainment,Service keywords,0,0,0.5216,,,,,unavailable,
+X74,impossible,,original,Infotainment,MiniLM · checked locally,13,1,26.3642,,,,,unavailable,
+X74,impossible,,optimized,Infotainment,Service keywords,0,0,0.5496,,,,,unavailable,
+X75,impossible,,original,Telemetry,MiniLM · checked locally,10,1,27.095,,,,,unavailable,
+X75,impossible,,optimized,Telemetry,Direct service,0,0,0.4336,,,,,unavailable,
+X76,impossible,,original,Telemetry,MiniLM · checked locally,10,1,27.26,,,,,unavailable,
+X76,impossible,,optimized,Telemetry,Direct service,0,0,0.5442,,,,,unavailable,
+X77,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.686,,,,,unavailable,
+X77,impossible,,optimized,Telemetry,Direct service,0,0,0.3548,,,,,unavailable,
+X78,impossible,,original,Telemetry,MiniLM · checked locally,10,1,23.2738,,,,,unavailable,
+X78,impossible,,optimized,Telemetry,Direct service,0,0,0.6395,,,,,unavailable,
+X79,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.7312,,,,,unavailable,
+X79,impossible,,optimized,Telemetry,Direct service,0,0,0.5032,,,,,unavailable,
+X80,impossible,,original,Telemetry,MiniLM · checked locally,10,1,23.0438,,,,,unavailable,
+X80,impossible,,optimized,Telemetry,Direct service,0,0,0.4423,,,,,unavailable,
+X81,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.4582,,,,,unavailable,
+X81,impossible,,optimized,Telemetry,Direct service,0,0,0.5269,,,,,unavailable,
+X82,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.2329,,,,,unavailable,
+X82,impossible,,optimized,Telemetry,Direct service,0,0,0.3622,,,,,unavailable,
+X83,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.1409,,,,,unavailable,
+X83,impossible,,optimized,Telemetry,Direct service,0,0,0.4655,,,,,unavailable,
+X84,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.0185,,,,,unavailable,
+X84,impossible,,optimized,Telemetry,Direct service,0,0,0.5479,,,,,unavailable,
+X85,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.7207,,,,,unavailable,
+X85,impossible,,optimized,Telemetry,Direct service,0,0,0.4938,,,,,unavailable,
+X86,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.356,,,,,unavailable,
+X86,impossible,,optimized,Telemetry,Direct service,0,0,0.4115,,,,,unavailable,
+X87,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.8577,,,,,unavailable,
+X87,impossible,,optimized,Telemetry,Direct service,0,0,0.3492,,,,,unavailable,
+X88,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.1764,,,,,unavailable,
+X88,impossible,,optimized,Telemetry,Direct service,0,0,0.6487,,,,,unavailable,
+X89,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.4018,,,,,unavailable,
+X89,impossible,,optimized,Telemetry,Direct service,0,0,0.4783,,,,,unavailable,
+X90,impossible,,original,Telemetry,MiniLM · checked locally,10,1,27.4338,,,,,unavailable,
+X90,impossible,,optimized,Telemetry,Direct service,0,0,0.5295,,,,,unavailable,
+X91,impossible,,original,Telemetry,MiniLM · checked locally,10,1,23.6191,,,,,unavailable,
+X91,impossible,,optimized,Telemetry,Direct service,0,0,0.4677,,,,,unavailable,
+X92,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.4211,,,,,unavailable,
+X92,impossible,,optimized,Telemetry,Direct service,0,0,0.4608,,,,,unavailable,
+X93,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.6061,,,,,unavailable,
+X93,impossible,,optimized,Telemetry,Direct service,0,0,0.4495,,,,,unavailable,
+X94,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.8655,,,,,unavailable,
+X94,impossible,,optimized,Telemetry,Direct service,0,0,0.4786,,,,,unavailable,
+X95,impossible,,original,Telemetry,MiniLM · checked locally,10,1,25.082,,,,,unavailable,
+X95,impossible,,optimized,Telemetry,Direct service,0,0,0.3705,,,,,unavailable,
+X96,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.0018,,,,,unavailable,
+X96,impossible,,optimized,Telemetry,Direct service,0,0,0.3881,,,,,unavailable,
+X97,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.2289,,,,,unavailable,
+X97,impossible,,optimized,Telemetry,Direct service,0,0,0.5531,,,,,unavailable,
+X98,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.1296,,,,,unavailable,
+X98,impossible,,optimized,Telemetry,Direct service,0,0,0.5589,,,,,unavailable,
+X99,impossible,,original,Telemetry,MiniLM · checked locally,10,1,24.6129,,,,,unavailable,
+X99,impossible,,optimized,Telemetry,Direct service,0,0,0.3831,,,,,unavailable,

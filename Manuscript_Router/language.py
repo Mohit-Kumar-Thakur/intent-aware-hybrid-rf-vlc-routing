@@ -36,13 +36,19 @@ def parse(text,default='High',online=False):
     if level not in ['High','Medium','Low']:raise ValueError('Invalid congestion level.')
     hits=[i for i,v in INTENTS.items() if re.search(r'\b(?:'+v+r')\b',s)]
     explicit=[i for i in INTENTS if re.search(r'\b'+i.lower()+r'\b',s)]
+    selective_mode=online in ('selective','direct')
+    if selective_mode:
+        import selective
+        selective.guard(s,explicit,hits)
     if len(explicit)>1:raise ValueError('Choose one service class per request.')
     if len(explicit)==1:hits=explicit
     if len(hits)>1:raise ValueError('Several traffic types detected. Specify one explicit traffic class.')
     limits,operators,phrases=parse_limits(original)
     backend='Local rules'
     model=None
-    if online:
+    if selective_mode:
+        hits,backend,model=selective.resolve(s,hits,explicit,phrases,online=='selective')
+    elif online:
         model=dict(name=local_model.MODEL,revision=local_model.REVISION,fallback=False)
         try:
             guess,score=local_model.classify(s)

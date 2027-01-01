@@ -1,7 +1,7 @@
 """Replay a locally saved result from its structured plan without calling MiniLM."""
 import argparse,json
 from pathlib import Path
-from engine import execute
+from adaptive import execute
 if __name__=='__main__':
     args=argparse.ArgumentParser()
     args.add_argument('result',type=Path,help='JSON from Save result')

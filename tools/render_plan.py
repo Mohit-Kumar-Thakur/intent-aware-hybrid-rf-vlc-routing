@@ -47,20 +47,26 @@ pre {background:#16384f;color:#f4fbff;padding:.78em .95em;white-space:pre-wrap}
 """
 
 
-def document():
-    raw = (DOCS / "optimization-plan.md").read_text(encoding="utf-8")
+def document(stem):
+    raw = (DOCS / (stem+'.md')).read_text(encoding="utf-8")
     pages = re.split(r"\n(?=## )", raw)
     md = MarkdownIt().enable("table")
     out = ['<!doctype html><meta charset="utf-8"><title>Faster intent-aware routing</title>',
            f"<style>{STYLE}</style>"]
-    plot = base64.b64encode((DOCS / "deadline-diagnostic.png").read_bytes()).decode()
+    def embed(match):
+        path = (DOCS / match[1]).resolve()
+        if not path.is_relative_to(DOCS.parent) or path.suffix != '.png':
+            raise ValueError("Only local PNG figures are supported")
+        payload = base64.b64encode(path.read_bytes()).decode()
+        return f'src="data:image/png;base64,{payload}"'
+    title = 'Simulation results' if stem=='optimization-results' else 'Research plan'
     for i, content in enumerate(pages, 1):
-        body = md.render(content).replace('src="deadline-diagnostic.png"', f'src="data:image/png;base64,{plot}"')
+        body = re.sub(r'src="([^"]+)"',embed,md.render(content))
         body = re.sub(r'href="([^"]+)"', lambda m: f'href="{urljoin(BASE, m[1])}"', body)
         out.append(f"""
         <article>
-          <header><a href="{BASE}optimization-plan.md">Proposed Framework &nbsp; / &nbsp; RF + VLC</a>
-                  <span>Research plan &nbsp; • &nbsp; 01 Jan 2027</span></header>
+          <header><a href="{BASE}{stem}.md">Proposed Framework &nbsp; / &nbsp; RF + VLC</a>
+                  <span>{title} &nbsp; • &nbsp; 01 Jan 2027</span></header>
           <main>{body}</main>
           <footer><span>Intent-aware routing &nbsp; / &nbsp; Vehicles and UAVs</span>
                   <span>{i:02d} &nbsp; / &nbsp; {len(pages):02d}</span></footer>
@@ -68,12 +74,12 @@ def document():
     return "".join(out)
 
 
-def render(channel):
+def render(channel,stem):
     with sync_playwright() as pw:
         browser = pw.chromium.launch(channel=channel)
         page = browser.new_page()
         page.emulate_media(media="print")
-        page.set_content(document())
+        page.set_content(document(stem))
         page.evaluate("document.fonts.ready")
         sizes = page.locator("article").evaluate_all("""pages => pages.map(page => {
           const main = page.querySelector('main'), footer = page.querySelector('footer');
@@ -85,7 +91,7 @@ def render(channel):
           throw Error("Page overflow: " + main.firstElementChild.textContent);
         })""")
         print("Body type sizes in points", sizes)
-        page.pdf(path=str(DOCS / "optimization-plan.pdf"), print_background=True,
+        page.pdf(path=str(DOCS / (stem+'.pdf')), print_background=True,
                  prefer_css_page_size=True, tagged=True, outline=True)
         browser.close()
 
@@ -93,4 +99,6 @@ def render(channel):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--channel", help="Installed Chrome channel, e.g. chrome or msedge")
-    render(parser.parse_args().channel)
+    parser.add_argument("--results",action="store_true",help="Print the implementation results")
+    args = parser.parse_args()
+    render(args.channel,'optimization-results' if args.results else 'optimization-plan')

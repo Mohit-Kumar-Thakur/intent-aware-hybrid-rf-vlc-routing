@@ -4,6 +4,14 @@
 
 **[▶ Play Sky Relay](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)** · [Run locally](#quick-start) · [Reproduce experiments](#reproduce-the-experiments) · [Results](#reference-results) · [Report](docs/packet-study.pdf) · [Optimization plan](docs/optimization-plan.md) · [PDF](docs/optimization-plan.pdf)
 
+### New optimization study
+
+**[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html)** · [Six-page report](docs/optimization-results.pdf) · [Run the simulations](Routing_Study/Optimized/README.md) · [Results and code](Routing_Study/Optimized/)
+
+On the 400 constructed requests, the optimized app completed 367 first routes versus 315 previously. On the fixed hybrid network with known service classes, on-time delivery rose from 88.09% to 97.61%. Minimum airtime reached 97.59%. In the separate RF-only study the optimized policy reached 58.05%, behind the DPCI-GPSR adaptation at 77.54%. The study documents the limits of the protocol adaptations and the additional mechanism controls.
+
+The local interface starts in **Optimized** mode. Select **Previous** for the original demonstration and results below. Clear service names and keywords can bypass MiniLM in optimized mode. The interface displays planning estimates. The interactive study displays simulated packet outcomes.
+
 > “Stream video from V64 to V85 via U2 in high congestion.”
 
 The router turns that sentence into a path through cars and a drone. MiniLM identifies the service, rules extract the constraints, and a search chooses radio (RF) or visible light (VLC) for each hop. The packet simulator then tests what gets through.
@@ -106,7 +114,7 @@ On Windows the optional [Setup.cmd](Manuscript_Router/Setup.cmd) creates an app-
 
 ### Try the video case
 
-1. Run the default video request with the 90% delivery checkbox clear. The manuscript policy returns V64 → U2 → V90 → V79 → V89 → V85.
+1. Choose **Previous** and run the default video request with the 90% delivery checkbox clear. The manuscript policy returns V64 → U2 → V90 → V79 → V89 → V85.
 2. Enable **Require PDR ≥ 90%**, review and search again. The original route misses the estimated delivery floor. The constrained search returns ten hops, using RF to U2 and VLC for the remaining hops.
 3. Choose **Block U2 → V83**. The engine starts again at V64 and returns an eight-hop path through U2 and V41. [See the rerouting screen](docs/blocked.png).
 
@@ -141,6 +149,8 @@ For a minimal packet replay, copy [sim.cpp](Routing_Study/PacketStudy/sim.cpp) a
 To export the plan after editing the Markdown, install `markdown-it-py` and `playwright`, run `python -m playwright install chromium` and then `python tools/render_plan.py`. Use `--channel chrome` to print with an installed Chrome browser.
 
 ## Reference results
+
+These are the original experiments. See the [optimized study](Routing_Study/Optimized/README.md) for the new comparison.
 
 ### Language and routing
 

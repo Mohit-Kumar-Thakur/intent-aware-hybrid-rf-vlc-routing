@@ -1,6 +1,7 @@
 from flask import Flask,request,jsonify,send_from_directory,abort
 from pathlib import Path
-from engine import prepare,execute,validation
+from engine import prepare,validation
+from adaptive import execute,prepare as optimized_plan
 import secrets,json,datetime,collections
 import os,webbrowser,threading,sys
 app=Flask(__name__,static_folder=None)
@@ -43,7 +44,8 @@ def route():
         else:
             if not isinstance(data.get('text'),str) or not isinstance(data.get('level','High'),str):
                 return jsonify(error='Enter a text request.'),400
-            plan=prepare(data['text'],data.get('level','High'),data.get('model',data.get('online',False)) is True,data.get('floor') is True)
+            planner=optimized_plan if data.get('optimized') is True else prepare
+            plan=planner(data['text'],data.get('level','High'),data.get('model',data.get('online',False)) is True,data.get('floor') is True)
         if request.path=='/preview':
             ticket=secrets.token_urlsafe(24)
             with guard:
@@ -65,6 +67,8 @@ def route():
             result['log_error']=True
         return jsonify(result)
     except ValueError as e:return jsonify(error=str(e),reason='clarification'),400
+    except (ImportError,OSError):
+        return jsonify(error='The local model could not load. Use the project environment or specify a service explicitly.',reason='model_unavailable'),503
 if __name__=='__main__':
     port=int(os.environ.get('ROUTER_PORT','8765'))
     if '--open' in sys.argv:threading.Timer(1,lambda:webbrowser.open('http://127.0.0.1:'+str(port))).start()
