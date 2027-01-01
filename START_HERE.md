@@ -2,6 +2,8 @@
 
 This folder contains the natural-language routing app, earlier manuscript code, the optimized controller and the simulator. Extract the **entire** folder before opening anything. Use a short writable path such as `D:\Routing`. Keep the subfolders together.
 
+[Search the team ZIP file guide](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/team-files.html) or [read the PDF](docs/team-files.pdf). The guide describes revision `c9a48ea` and identifies the extra files in the team edition. For a new request, start with notebook 03. For the earlier manuscript, run notebook 02 from the notebooks folder.
+
 ## First ten minutes
 
 1. **Understand the work.** Open [the illustrated report](docs/framework-report.pdf). Pages 2–3 show the workflow and interface. Pages 4–7 explain the formulas and worked route. Pages 8–13 cover the packet results and limits.

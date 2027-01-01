@@ -8,6 +8,8 @@
 
 [Team setup and code map](START_HERE.md) · [Current controller](notebooks/03_proposed_framework.ipynb) · [Earlier manuscript](notebooks/02_hybrid_routing_framework.ipynb) · [Data generation](notebooks/01_tihan_extended_dataset_generation.ipynb)
 
+[Search all 239 files in the team ZIP](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/team-files.html) · [Download the file guide (PDF)](docs/team-files.pdf). The guide covers the team edition at `c9a48ea`. It distinguishes public source files from bundled weights, archived notebooks and offline previews.
+
 ### New optimization study
 
 **[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html)** · [Framework, formulas and results (PDF)](docs/framework-report.pdf) · [Six-page overview](docs/optimization-results.pdf) · [Run the simulations](Routing_Study/Optimized/README.md) · [Results and code](Routing_Study/Optimized/)
