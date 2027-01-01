@@ -13,6 +13,8 @@ python Routing_Study/Optimized/prompts.py
 python Routing_Study/Optimized/mechanisms.py
 python Routing_Study/Optimized/episodes.py
 python Routing_Study/Optimized/analyze.py
+python Routing_Study/Optimized/contention.py
+python Routing_Study/Optimized/panels.py
 ```
 
 - For the original full study use `python reproduce.py replay`. This also runs the small controlled simulator checks. The optimized runner reads only case identities, paths and link types from the previous schedules for routing. It recompiles the same [packet simulator](../PacketStudy/sim.cpp) and reruns the original and new routes. It compares the prior counters after simulation. Identical routes for the same request share one event run. Rerun `simulate.py --saved` for the archived optimized schedules. See [input hashes](results/manifest.json).
@@ -20,6 +22,10 @@ python Routing_Study/Optimized/analyze.py
 - Run `episodes.py --saved` to reuse archived controller delays instead of retiming them. In the additional studies the original simulator is compiled in a temporary directory with three documented changes. Packets wait for the controller release time, strict per-request deadlines replace default ones where given, and the first packet's timely arrival is counted. In each study join a schedule to its own compressed counters by `job`. Counters are indexed by job and seed. Files named `counts.csv.gz` correspond to `schedule.csv`. Other pairs share the same stem.
 - `analyze.py` audits packet conservation, 20 seeds per job, endpoint and waypoint identity, route simplicity, link metrics and hard feasibility. It regenerates figures, the summary tables and `docs/optimized.js`. The original explorer continues to use the previous snapshot. Timing samples vary with machine, thread contention and power settings. For quiet latency trials run `prompts.py` alone.
 - The reference run used Windows, 64-bit Python 3.12, the pinned project environment for MiniLM and MinGW GCC. Other standard libraries may draw different random variates. Use the same build for every method.
+
+## Optical contention experiment
+
+The [sensitivity runner](contention.py) holds all hybrid paths fixed and assigns optical transmitters to 103, 8, 2 or 1 FIFO queues using the zero-based source index modulo the pool count. The shared RF resource remains separate. These are stress tests of queue independence. They do not model physical interference. Recompile and replay all 1,304 jobs at each setting. The 103-queue delivery, loss and late counts must match the original. See [summary](results/optical_summary.csv), [routes](results/optical_routes.csv) and [per-seed counters](results/optical_counts.csv.gz). With one optical queue, minimum airtime delivered 93.03% on time, the optimized policy 92.14% and the previous framework 79.44%. The panels command produces the vector figures and regenerates the interactive optical comparison.
 
 ## What changed
 

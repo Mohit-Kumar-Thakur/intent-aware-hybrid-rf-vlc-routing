@@ -47,12 +47,13 @@ th{background:#153b52;color:white}summary{cursor:pointer;font-weight:700;color:#
 <small>Teal marks the optimized policy. Orange marks the earlier policy. Purple identifies locally defined mechanism controls. Simulations of paper-derived methods are adaptations. PDR includes late receipts. Delay averages only delivered packets. Time to deadline starts at packet generation.</small>
 <details open><summary>Packet counts</summary><div class="scroll"><table><thead><tr><th>Policy</th><th>Offered</th><th>Delivered</th><th>Full queue</th><th>No route</th><th>On time (%)</th></tr></thead><tbody id="counters"></tbody></table></div></details>
 </section>
+<section><h2>What if optical senders share queues?</h2><p>The same paths carry 3.6 million packets per method. Each optical transmitter normally has its own queue. Pooling transmitters changes contention without changing the selected routes.</p><label>Optical queues<select id="pool"><option>103</option><option>8</option><option>2</option><option>1</option></select></label><div class="scroll"><table><thead><tr><th>Policy</th><th>On time (%)</th><th>Mean delay (ms)</th><th>Queue drops</th></tr></thead><tbody id="pooled"></tbody></table></div></section>
 <section><h2>Prompt and controller performance</h2><p>400 constructed prompts in four sentence frames. These benchmark results do not establish accuracy for new authors. Route p95 uses 48 warmed structured requests, repeated three times per version on a shared CPU.</p>
 <div class="scroll"><table><thead><tr><th>Policy</th><th>Exact intent</th><th>Correct route</th><th>MiniLM calls</th><th>Input tokens</th><th>Route p95</th></tr></thead><tbody id="timing"></tbody></table></div>
 <p><a href="optimization-plan.pdf">Original research plan</a> · <a href="https://github.com/Mohit-Kumar-Thakur/intent-aware-hybrid-rf-vlc-routing/blob/main/Routing_Study/Optimized/results/paired.csv">Paired differences</a></p>
 </section>
 </main>
-<script src="optimized.js"></script>
+<script src="optical.js"></script><script src="optimized.js"></script>
 <script>
 const $=id=>document.getElementById(id),{labels,results,language}=studyV2;
 const fmt=x=>x.toLocaleString('en-US'),pc=x=>x.toFixed(2)+'%',now=language.optimized,old=language.original;
@@ -60,6 +61,7 @@ $('cards').innerHTML=[['Correct first route',pc(now.completed/4),'Previously '+p
 $('timing').innerHTML=[['Previous',old],['Optimized',now]].map(([k,v])=>'<tr><td>'+k+'</td><td>'+v.label+'</td><td>'+v.completed+'</td><td>'+v.calls+'</td><td>'+fmt(v.tokens)+'</td><td>'+v.route_p95.toFixed(1)+' ms</td></tr>').join('');
 const note={Hybrid:'40 endpoint pairs per service and load. The proposed policies require a 90% modeled delivery floor. Earlier sweep and geographic methods have different constraints.',RF:'75 vehicle pairs per service and load. The no-default-floor control keeps class limits and removes only the optional 90% modeled delivery floor.',Requests:'Packets are offered for all valid requests. Incorrect interpretations and missing routes count as failures. Paths are installed before the burst.',Recovery:'First optical hop blocked before a burst. Only eligible optimized paths enter this test. Controller time contributes to packet delay.',Emergency:'The RF-first control tests a unicast relay idea. Broadcast coverage and road congestion control are outside this experiment.','Restricted RF':'Earlier RF restrictions on the 40 hybrid pairs. These differ from the separate 75-pair RF study.'};
 function render(){
+ $('pooled').innerHTML=opticalStudy.filter(r=>r.pools===Number($('pool').value)).sort((a,b)=>b.on_time-a.on_time).map(r=>'<tr><td>'+labels[r.method]+'</td><td>'+r.on_time.toFixed(2)+'</td><td>'+r.delay.toFixed(2)+'</td><td>'+fmt(r.queue_drop)+'</td></tr>').join('');
  const track=$('track').value,m=$('metric').value;
  $('service').disabled=track==='Emergency';if($('service').disabled)$('service').value='Emergency';
  const rows=results.filter(r=>r.track===track&&r.scenario===$('load').value&&r.intent===$('service').value);
