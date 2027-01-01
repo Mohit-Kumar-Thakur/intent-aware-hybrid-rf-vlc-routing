@@ -4,6 +4,10 @@
 
 **[▶ Play Sky Relay](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/)** · [Run locally](#quick-start) · [Reproduce experiments](#reproduce-the-experiments) · [Results](#reference-results) · [Report](docs/packet-study.pdf) · [Optimization plan](docs/optimization-plan.md) · [PDF](docs/optimization-plan.pdf)
 
+### Getting started with the notebooks
+
+[Team setup and code map](START_HERE.md) · [Current controller](notebooks/03_proposed_framework.ipynb) · [Earlier manuscript](notebooks/02_hybrid_routing_framework.ipynb) · [Data generation](notebooks/01_tihan_extended_dataset_generation.ipynb)
+
 ### New optimization study
 
 **[Interactive results](https://mohit-kumar-thakur.github.io/intent-aware-hybrid-rf-vlc-routing/optimized.html)** · [Framework, formulas and results (PDF)](docs/framework-report.pdf) · [Six-page overview](docs/optimization-results.pdf) · [Run the simulations](Routing_Study/Optimized/README.md) · [Results and code](Routing_Study/Optimized/)
@@ -197,7 +201,7 @@ The [pilot](Routing_Study/Pilot) contains 240 unrestricted requests and 120 requ
 ## Data, models and licensing
 
 - Project code uses the [MIT license](LICENSE). The six [generated files](Manuscript_Router/data) retain the original [CC BY 4.0 notice](LICENSE-DATA). See the [data dictionary](docs/DATA_DICTIONARY.md). Credit the authors listed in the license and cite the [TIHAN C-V2X source](https://doi.org/10.21227/f2kd-9g03) when using the calibration.
-- The [archived notebooks](notebooks) document the earlier pipeline, including AODV and DSDV. Outputs were cleared and file lookup was adapted. To explore them, install `jupyterlab` in the environment and run `jupyter lab notebooks`. Notebook 01 needs a separately obtained `FinalV2V_Dataset.csv` in that folder. Its historical propagation fit differs from the frozen calibration. It writes to `generated_datasets/`. The current experiments use the included graph and fitted parameters. Notebook 02 skips its optional raw-data plot when the field file is absent.
+- [Notebooks 01 and 02](notebooks) document the earlier pipeline, including AODV and DSDV. Outputs were cleared and file lookup was adapted. To explore them, install `jupyterlab` in the environment and run `jupyter lab notebooks`. Notebook 01 needs a separately obtained `FinalV2V_Dataset.csv` in that folder. Its historical propagation fit differs from the frozen calibration. It writes to `generated_datasets/`. The current experiments use the included graph and fitted parameters. Notebook 02 skips its optional raw-data plot when the field file is absent. Its final 200-trial sweep is opt-in. Notebook 03 imports the current app and checks a published example against the packet counters.
 - The included [MLP checkpoint](Manuscript_Router/models) was reconstructed from the archived training procedure. Only load joblib files from a trusted source. [Training](Manuscript_Router/fit.py) and [validation](Manuscript_Router/models/validation.json) include shared holdout checks. The graph is static and all congestion levels use related links.
 - The sentence encoder is [all-MiniLM-L6-v2 at revision c9745ed](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/c9745ed1d9f207416be6d2e6f8de32d1f16199bf). Setup verifies the [download hashes](Manuscript_Router/models/encoder.json) and stores the files locally. See the [Apache 2.0 license](LICENSE-MiniLM). On an offline machine, copy the verified `Manuscript_Router/models/all-MiniLM-L6-v2/` directory from a prepared install.
 
